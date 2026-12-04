@@ -26,6 +26,13 @@ GraalPy: 10/10 benchmarks passed for each runtime on each architecture. `bench`,
 (creating `benchmark-data`) and `deploy` succeeded; the site is at
 <https://deronnax.github.io/pyperformance-arena/>. Duration: about 12 min (ARM64), 18 min (x86-64).
 
+[Run 47368264862](https://github.com/deronnax/pyperformance-arena/actions/runs/47368264862)
+(`smoke` with `include_expensive_build_variants`, exploratory): CPython `default`, `pgo`, `lto`
+and `pgo-lto` built and passed flag verification on both architectures; all six runtimes passed
+10/10 benchmarks on both. About 46 min (x86-64) and 49 min (ARM64). The host CPUs differed from the
+first run (x86-64: Xeon 6975P-C, then EPYC 9V45; ARM64: Neoverse-V3, then Neoverse-N2), which
+illustrates why only same-job ratios are compared.
+
 ## Exercised locally
 
 The local runs were made while the laptop carried other heavy work: **all their timings are void**
@@ -47,7 +54,6 @@ and none are published. Only the functional outcomes below are retained.
 
 ## Not verified
 
-* CPython PGO/LTO builds on x86-64, and any timing of the PGO/LTO variants.
 * The weekly schedule, and history across several comparable runs.
 * The `full` selection with normal pyperf settings.
 * RustPython: deferred, not investigated.
