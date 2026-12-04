@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-04T16:34:27Z",
+ "generated_at_utc": "2026-12-04T18:00:50Z",
  "baseline_id": "cpython-default",
  "thresholds": {
   "min_common_benchmarks": 5,
@@ -8,6 +8,48 @@
   "unstable_relative_stdev": 0.1
  },
  "runs": [
+  {
+   "run_id": "47382380471-1-x86_64",
+   "created_at_utc": "2026-12-04T17:02:05Z",
+   "architecture": "x86_64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "full",
+   "reliability": "indicative",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/47382380471/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+   "suite_version": "1.14.0",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "has_comparison": true,
+   "results_path": "results/47382380471-1-x86_64.json",
+   "comparisons_path": "comparisons/47382380471-1-x86_64.json"
+  },
+  {
+   "run_id": "47382380471-1-aarch64",
+   "created_at_utc": "2026-12-04T17:02:00Z",
+   "architecture": "aarch64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "full",
+   "reliability": "indicative",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/47382380471/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "ARM Neoverse-V3",
+   "suite_version": "1.14.0",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "has_comparison": true,
+   "results_path": "results/47382380471-1-aarch64.json",
+   "comparisons_path": "comparisons/47382380471-1-aarch64.json"
+  },
   {
    "run_id": "47368264862-1-aarch64",
    "created_at_utc": "2026-12-04T15:45:43Z",
@@ -24,6 +66,7 @@
    "cpu_model": "ARM Neoverse-N2",
    "suite_version": "1.14.0",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "has_comparison": true,
    "results_path": "results/47368264862-1-aarch64.json",
    "comparisons_path": "comparisons/47368264862-1-aarch64.json"
@@ -44,6 +87,7 @@
    "cpu_model": "AMD EPYC 9V45 96-Core Processor",
    "suite_version": "1.14.0",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "has_comparison": true,
    "results_path": "results/47368264862-1-x86_64.json",
    "comparisons_path": "comparisons/47368264862-1-x86_64.json"
@@ -64,6 +108,7 @@
    "cpu_model": "Intel(R) Xeon(R) 6975P-C",
    "suite_version": "1.14.0",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "has_comparison": true,
    "results_path": "results/47361922306-1-x86_64.json",
    "comparisons_path": "comparisons/47361922306-1-x86_64.json"
@@ -84,6 +129,7 @@
    "cpu_model": "ARM Neoverse-V3",
    "suite_version": "1.14.0",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "has_comparison": true,
    "results_path": "results/47361922306-1-aarch64.json",
    "comparisons_path": "comparisons/47361922306-1-aarch64.json"
@@ -97,6 +143,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "pypy-official-jit",
    "baseline_id": "cpython-default",
    "points": [
@@ -129,6 +176,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "graalpy-native-community",
    "baseline_id": "cpython-default",
    "points": [
@@ -161,6 +209,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "pypy-official-jit",
    "baseline_id": "cpython-default",
    "points": [
@@ -193,6 +242,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "graalpy-native-community",
    "baseline_id": "cpython-default",
    "points": [
@@ -225,6 +275,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "cpython-pgo",
    "baseline_id": "cpython-default",
    "points": [
@@ -247,6 +298,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "cpython-lto",
    "baseline_id": "cpython-default",
    "points": [
@@ -269,6 +321,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "cpython-pgo-lto",
    "baseline_id": "cpython-default",
    "points": [
@@ -291,6 +344,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "cpython-pgo",
    "baseline_id": "cpython-default",
    "points": [
@@ -313,6 +367,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "cpython-lto",
    "baseline_id": "cpython-default",
    "points": [
@@ -335,6 +390,7 @@
    "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
    "mode": "smoke",
    "selection_id": "smoke-4e4a6c9810d2",
+   "measurement_id": "affinity=None;loops=calibrated",
    "runtime_id": "cpython-pgo-lto",
    "baseline_id": "cpython-default",
    "points": [
@@ -347,6 +403,98 @@
      "version": "3.14.10",
      "baseline_version": "3.14.10",
      "cpu_model": "ARM Neoverse-N2"
+    }
+   ]
+  },
+  {
+   "architecture": "aarch64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "full",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "runtime_id": "pypy-official-jit",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47382380471-1-aarch64",
+     "created_at_utc": "2026-12-04T17:02:00Z",
+     "speedup": 8.711142870156083,
+     "common": 28,
+     "selected": 28,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-V3"
+    }
+   ]
+  },
+  {
+   "architecture": "aarch64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "full",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "runtime_id": "graalpy-native-community",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47382380471-1-aarch64",
+     "created_at_utc": "2026-12-04T17:02:00Z",
+     "speedup": 6.550244922316534,
+     "common": 28,
+     "selected": 28,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-V3"
+    }
+   ]
+  },
+  {
+   "architecture": "x86_64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "full",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "runtime_id": "pypy-official-jit",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47382380471-1-x86_64",
+     "created_at_utc": "2026-12-04T17:02:05Z",
+     "speedup": 9.794417041774997,
+     "common": 28,
+     "selected": 28,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "AMD EPYC 9V74 80-Core Processor"
+    }
+   ]
+  },
+  {
+   "architecture": "x86_64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "full",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "runtime_id": "graalpy-native-community",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47382380471-1-x86_64",
+     "created_at_utc": "2026-12-04T17:02:05Z",
+     "speedup": 7.504693790265027,
+     "common": 28,
+     "selected": 28,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "AMD EPYC 9V74 80-Core Processor"
     }
    ]
   }

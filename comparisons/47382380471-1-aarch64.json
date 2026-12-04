@@ -1,0 +1,4464 @@
+{
+ "run_id": "47382380471-1-aarch64",
+ "thresholds": {
+  "min_common_benchmarks": 5,
+  "min_common_fraction": 0.5,
+  "unstable_relative_stdev": 0.1
+ },
+ "coverage": {
+  "cpython-default": {
+   "passed": 28,
+   "selected": 28,
+   "by_status": {
+    "passed": 28
+   }
+  },
+  "cpython-pgo": {
+   "passed": 0,
+   "selected": 28,
+   "by_status": {
+    "skipped": 28
+   }
+  },
+  "cpython-lto": {
+   "passed": 0,
+   "selected": 28,
+   "by_status": {
+    "skipped": 28
+   }
+  },
+  "cpython-pgo-lto": {
+   "passed": 0,
+   "selected": 28,
+   "by_status": {
+    "skipped": 28
+   }
+  },
+  "pypy-official-jit": {
+   "passed": 28,
+   "selected": 28,
+   "by_status": {
+    "passed": 28
+   }
+  },
+  "graalpy-native-community": {
+   "passed": 28,
+   "selected": 28,
+   "by_status": {
+    "passed": 28
+   }
+  }
+ },
+ "pairs": [
+  {
+   "baseline": "cpython-default",
+   "candidate": "cpython-pgo",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "cpython-default",
+   "candidate": "cpython-lto",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "cpython-default",
+   "candidate": "cpython-pgo-lto",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "cpython-default",
+   "candidate": "pypy-official-jit",
+   "common": 28,
+   "selected": 28,
+   "aggregate_speedup": 8.711142870156083,
+   "insufficient_reason": null,
+   "min_speedup": 0.7555318289479555,
+   "max_speedup": 170.33543584423973,
+   "unstable_count": 6,
+   "not_significant_count": 1,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 10.6342508421203,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 11.882176517289771,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 4.203842194357195,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 27.022397706262446,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 26.675209696023835,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 11.328779355929727,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 3.714660744490948,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.9182321075130095,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 12.927290695108862,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.0974547781608477,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": false
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 25.404660073395934,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.3909687140814413,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.3277003462671333,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 18.236750258204356,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 9.533273892093913,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.999889562172205,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 67.55073403521205,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.3029267889339566,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 55.0905471916011,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 87.85822954767877,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 29.570267929910894,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 170.33543584423973,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 43.538950458400954,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 3.594665209451505,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 3.4699265251662004,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.7555318289479555,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 5.883686132289288,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 3.205604319188694,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "baseline": "cpython-default",
+   "candidate": "graalpy-native-community",
+   "common": 28,
+   "selected": 28,
+   "aggregate_speedup": 6.550244922316534,
+   "insufficient_reason": null,
+   "min_speedup": 0.05853002155629957,
+   "max_speedup": 506.38924293698955,
+   "unstable_count": 2,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.6507121217631076,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 4.6777872743614255,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 4.98237795495386,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 5.013601012891827,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 18.039094872752663,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 6.073265107303061,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.4024406044240967,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.5949640244439103,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 20.370645703525756,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 5.6229956954093705,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 11.854698745861374,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.236242233129629,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.332527286015166,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 12.397102964599956,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.8786949924749998,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.9891238869149245,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 506.38924293698955,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.0365451678400481,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 19.599914905281047,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 211.51268806984626,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 43.34975313594843,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 152.79484656241343,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 81.58903187256828,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 5.463675534405962,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.4556252128390739,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.05853002155629957,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 6.69866809641329,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.5776890421182468,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "baseline": "pypy-official-jit",
+   "candidate": "cpython-default",
+   "common": 28,
+   "selected": 28,
+   "aggregate_speedup": 0.11479549984491098,
+   "insufficient_reason": null,
+   "min_speedup": 0.005870769021393955,
+   "max_speedup": 1.3235709756827263,
+   "unstable_count": 6,
+   "not_significant_count": 1,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.09403577316788363,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.08415966540683002,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.2378776256973435,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.0370063386258374,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.037487990212465266,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.08827076321127028,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.26920358783317067,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.5213133468485737,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.07735572933146445,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.9111992766351925,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": false
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.039362856936913396,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.718923430754784,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.7531819983413637,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.05483433099875454,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.10489575893013155,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.5000276109815971,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.014803688135775577,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.43423004361459017,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.01815193442392339,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.011381973039387523,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.03381775242518113,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.005870769021393955,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.022967939958852348,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.27819002375261137,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.28819054027436575,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.3235709756827263,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.16996147950721996,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.31195366003658553,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "baseline": "pypy-official-jit",
+   "candidate": "cpython-pgo",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "pypy-official-jit",
+   "candidate": "cpython-lto",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "pypy-official-jit",
+   "candidate": "cpython-pgo-lto",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "pypy-official-jit",
+   "candidate": "graalpy-native-community",
+   "common": 28,
+   "selected": 28,
+   "aggregate_speedup": 0.7519386399639166,
+   "insufficient_reason": null,
+   "min_speedup": 0.07746863773800242,
+   "max_speedup": 7.496428427750688,
+   "unstable_count": 7,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.2492617638154751,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.39368101185458493,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.1851962382512098,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.18553501681791634,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.6762494120314841,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.5360917462060184,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.3775420424338872,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.8314760336859252,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.5757861553490975,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 5.123669610179819,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.46663481076354796,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.6076869382402925,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.7568175624666604,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.6797868473865152,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.19706713703390288,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.49458925413890115,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 7.496428427750688,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.45009905343967677,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.3557763700751402,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.4074317130993728,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.4659912192442235,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.8970232518272593,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.873931985350039,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.5199400266929566,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.4194974165250814,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.07746863773800242,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.1385155403942155,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.4921658710884018,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "baseline": "graalpy-native-community",
+   "candidate": "cpython-default",
+   "common": 28,
+   "selected": 28,
+   "aggregate_speedup": 0.15266604712642468,
+   "insufficient_reason": null,
+   "min_speedup": 0.0019747654871184357,
+   "max_speedup": 17.085249132158747,
+   "unstable_count": 2,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.37725711207554863,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.2137762880926457,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.20070737488024645,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.1994574353700323,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.055435153872961794,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.1646560758227904,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.7130426749235799,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.6269733891638424,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.049090245569727804,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.1778411462801586,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.08435473742840684,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.4471787470897088,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.4287195292400528,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.08066400697449311,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.532284380383958,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.0109957036008888,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.0019747654871184357,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.9647432943841696,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.05102062967276239,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.004727848759927714,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.02306818211545327,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.006544723349628951,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.01225654940435956,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.18302697400363194,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.6869900240664178,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 17.085249132158747,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.1492834076277695,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.633838464554063,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    }
+   ]
+  },
+  {
+   "baseline": "graalpy-native-community",
+   "candidate": "cpython-pgo",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "graalpy-native-community",
+   "candidate": "cpython-lto",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "graalpy-native-community",
+   "candidate": "cpython-pgo-lto",
+   "common": 0,
+   "selected": 28,
+   "aggregate_speedup": null,
+   "insufficient_reason": "0 common benchmarks, at least 5 needed",
+   "min_speedup": null,
+   "max_speedup": null,
+   "unstable_count": 0,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "skipped",
+     "speedup": null,
+     "excluded_reason": "candidate skipped",
+     "unstable": false,
+     "significant": null
+    }
+   ]
+  },
+  {
+   "baseline": "graalpy-native-community",
+   "candidate": "pypy-official-jit",
+   "common": 28,
+   "selected": 28,
+   "aggregate_speedup": 1.3298957479402669,
+   "insufficient_reason": null,
+   "min_speedup": 0.13339685820225342,
+   "max_speedup": 12.908449524851367,
+   "unstable_count": 7,
+   "not_significant_count": 0,
+   "rows": [
+    {
+     "benchmark": "nbody",
+     "name": "nbody",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 4.011846761785276,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "float",
+     "name": "float",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.540127590327808,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "fannkuch",
+     "name": "fannkuch",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.8437421312402476,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "spectral_norm",
+     "name": "spectral_norm",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 5.3898181440401505,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "richards",
+     "name": "richards",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.4787443540926035,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "deltablue",
+     "name": "deltablue",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.8653523526096278,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_loads",
+     "name": "json_loads",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.6487116336854424,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pidigits",
+     "name": "pidigits",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.2026804856503317,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "chaos",
+     "name": "chaos",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.6346038747741513,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "go",
+     "name": "go",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.19517261573876232,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "raytrace",
+     "name": "raytrace",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.143003429949245,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "json_dumps",
+     "name": "json_dumps",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.6220116468039223,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "regex_v8",
+     "name": "regex_v8",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.5692110674235005,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "crypto_pyaes",
+     "name": "crypto_pyaes",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.4710493500198851,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "pickle_pure_python",
+     "name": "pickle_pure_python",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 5.074412786683772,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_format",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.0218797550323617,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_silent",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.13339685820225342,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "logging",
+     "name": "logging_simple",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.221733177081702,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_fft",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.81075440673252,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_lu",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.41538042161643757,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_monte_carlo",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.682132325809932,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sor",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 1.11479830423902,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "scimark",
+     "name": "scimark_sparse_mat_mult",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.5336372973073547,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "hexiom",
+     "name": "hexiom",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.6579206958420408,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "pyflate",
+     "name": "pyflate",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.38380490703263,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "sqlite_synth",
+     "name": "sqlite_synth",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 12.908449524851367,
+     "excluded_reason": null,
+     "unstable": true,
+     "significant": true
+    },
+    {
+     "benchmark": "django_template",
+     "name": "django_template",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 0.8783367152403964,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    },
+    {
+     "benchmark": "nqueens",
+     "name": "nqueens",
+     "baseline_status": "passed",
+     "candidate_status": "passed",
+     "speedup": 2.0318353196424344,
+     "excluded_reason": null,
+     "unstable": false,
+     "significant": true
+    }
+   ]
+  }
+ ]
+}

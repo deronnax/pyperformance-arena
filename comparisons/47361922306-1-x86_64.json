@@ -60,6 +60,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -68,7 +69,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -77,7 +79,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -86,7 +89,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -95,7 +99,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -104,7 +109,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -113,7 +119,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -122,7 +129,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -131,7 +139,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -140,7 +149,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -149,7 +159,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -163,6 +174,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -171,7 +183,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -180,7 +193,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -189,7 +203,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -198,7 +213,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -207,7 +223,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -216,7 +233,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -225,7 +243,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -234,7 +253,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -243,7 +263,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -252,7 +273,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -266,6 +288,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -274,7 +297,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -283,7 +307,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -292,7 +317,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -301,7 +327,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -310,7 +337,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -319,7 +347,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -328,7 +357,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -337,7 +367,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -346,7 +377,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -355,7 +387,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -369,6 +402,7 @@
    "min_speedup": 0.9278329676799397,
    "max_speedup": 31.511317215781016,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -377,7 +411,8 @@
      "candidate_status": "passed",
      "speedup": 9.072488485411451,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -386,7 +421,8 @@
      "candidate_status": "passed",
      "speedup": 17.373265808790638,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -395,7 +431,8 @@
      "candidate_status": "passed",
      "speedup": 4.75286775535442,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -404,7 +441,8 @@
      "candidate_status": "passed",
      "speedup": 18.435986132288907,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -413,7 +451,8 @@
      "candidate_status": "passed",
      "speedup": 31.511317215781016,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -422,7 +461,8 @@
      "candidate_status": "passed",
      "speedup": 8.815655905990463,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -431,7 +471,8 @@
      "candidate_status": "passed",
      "speedup": 4.477758557822734,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -440,7 +481,8 @@
      "candidate_status": "passed",
      "speedup": 1.3015111394161456,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -449,7 +491,8 @@
      "candidate_status": "passed",
      "speedup": 8.22066565169096,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -458,7 +501,8 @@
      "candidate_status": "passed",
      "speedup": 0.9278329676799397,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -472,6 +516,7 @@
    "min_speedup": 1.080709595998827,
    "max_speedup": 15.725398334755763,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -480,7 +525,8 @@
      "candidate_status": "passed",
      "speedup": 4.96154553034776,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -489,7 +535,8 @@
      "candidate_status": "passed",
      "speedup": 7.606309711512855,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -498,7 +545,8 @@
      "candidate_status": "passed",
      "speedup": 4.511180427306968,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -507,7 +555,8 @@
      "candidate_status": "passed",
      "speedup": 5.75087235088399,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -516,7 +565,8 @@
      "candidate_status": "passed",
      "speedup": 7.048325796101598,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -525,7 +575,8 @@
      "candidate_status": "passed",
      "speedup": 6.5043351264249685,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -534,7 +585,8 @@
      "candidate_status": "passed",
      "speedup": 1.52526438724507,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -543,7 +595,8 @@
      "candidate_status": "passed",
      "speedup": 1.080709595998827,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -552,7 +605,8 @@
      "candidate_status": "passed",
      "speedup": 15.725398334755763,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -561,7 +615,8 @@
      "candidate_status": "passed",
      "speedup": 5.868552773998592,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -575,6 +630,7 @@
    "min_speedup": 0.03173463023307687,
    "max_speedup": 1.0777801984127757,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -583,7 +639,8 @@
      "candidate_status": "passed",
      "speedup": 0.11022334187670765,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -592,7 +649,8 @@
      "candidate_status": "passed",
      "speedup": 0.057559701843392826,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -601,7 +659,8 @@
      "candidate_status": "passed",
      "speedup": 0.21039928974952726,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -610,7 +669,8 @@
      "candidate_status": "passed",
      "speedup": 0.054241741820829074,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -619,7 +679,8 @@
      "candidate_status": "passed",
      "speedup": 0.03173463023307687,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -628,7 +689,8 @@
      "candidate_status": "passed",
      "speedup": 0.11343455446355098,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -637,7 +699,8 @@
      "candidate_status": "passed",
      "speedup": 0.22332602061649345,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -646,7 +709,8 @@
      "candidate_status": "passed",
      "speedup": 0.7683376420801111,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -655,7 +719,8 @@
      "candidate_status": "passed",
      "speedup": 0.12164465049059668,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -664,7 +729,8 @@
      "candidate_status": "passed",
      "speedup": 1.0777801984127757,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -678,6 +744,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -686,7 +753,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -695,7 +763,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -704,7 +773,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -713,7 +783,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -722,7 +793,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -731,7 +803,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -740,7 +813,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -749,7 +823,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -758,7 +833,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -767,7 +843,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -781,6 +858,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -789,7 +867,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -798,7 +877,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -807,7 +887,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -816,7 +897,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -825,7 +907,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -834,7 +917,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -843,7 +927,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -852,7 +937,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -861,7 +947,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -870,7 +957,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -884,6 +972,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -892,7 +981,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -901,7 +991,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -910,7 +1001,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -919,7 +1011,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -928,7 +1021,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -937,7 +1031,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -946,7 +1041,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -955,7 +1051,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -964,7 +1061,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -973,7 +1071,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -987,6 +1086,7 @@
    "min_speedup": 0.2236760129015414,
    "max_speedup": 6.325009973156047,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -995,7 +1095,8 @@
      "candidate_status": "passed",
      "speedup": 0.5468781292283719,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1004,7 +1105,8 @@
      "candidate_status": "passed",
      "speedup": 0.4378169191231832,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1013,7 +1115,8 @@
      "candidate_status": "passed",
      "speedup": 0.9491491578373551,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1022,7 +1125,8 @@
      "candidate_status": "passed",
      "speedup": 0.3119373333011937,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1031,7 +1135,8 @@
      "candidate_status": "passed",
      "speedup": 0.2236760129015414,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1040,7 +1145,8 @@
      "candidate_status": "passed",
      "speedup": 0.7378163571476408,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1049,7 +1155,8 @@
      "candidate_status": "passed",
      "speedup": 0.34063122599149576,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1058,7 +1165,8 @@
      "candidate_status": "passed",
      "speedup": 0.8303498627630882,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1067,7 +1175,8 @@
      "candidate_status": "passed",
      "speedup": 1.9129105842567757,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1076,7 +1185,8 @@
      "candidate_status": "passed",
      "speedup": 6.325009973156047,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -1090,6 +1200,7 @@
    "min_speedup": 0.06359139391654281,
    "max_speedup": 0.9253179611825019,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1098,7 +1209,8 @@
      "candidate_status": "passed",
      "speedup": 0.20155010044418742,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1107,7 +1219,8 @@
      "candidate_status": "passed",
      "speedup": 0.1314697978293478,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1116,7 +1229,8 @@
      "candidate_status": "passed",
      "speedup": 0.2216714707190216,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1125,7 +1239,8 @@
      "candidate_status": "passed",
      "speedup": 0.17388666257672822,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1134,7 +1249,8 @@
      "candidate_status": "passed",
      "speedup": 0.14187766413310465,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1143,7 +1259,8 @@
      "candidate_status": "passed",
      "speedup": 0.1537436156906076,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1152,7 +1269,8 @@
      "candidate_status": "passed",
      "speedup": 0.6556240402401307,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1161,7 +1279,8 @@
      "candidate_status": "passed",
      "speedup": 0.9253179611825019,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1170,7 +1289,8 @@
      "candidate_status": "passed",
      "speedup": 0.06359139391654281,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1179,7 +1299,8 @@
      "candidate_status": "passed",
      "speedup": 0.17039976268606358,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1193,6 +1314,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1201,7 +1323,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -1210,7 +1333,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -1219,7 +1343,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -1228,7 +1353,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -1237,7 +1363,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -1246,7 +1373,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -1255,7 +1383,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -1264,7 +1393,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -1273,7 +1403,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -1282,7 +1413,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -1296,6 +1428,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1304,7 +1437,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -1313,7 +1447,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -1322,7 +1457,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -1331,7 +1467,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -1340,7 +1477,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -1349,7 +1487,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -1358,7 +1497,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -1367,7 +1507,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -1376,7 +1517,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -1385,7 +1527,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -1399,6 +1542,7 @@
    "min_speedup": null,
    "max_speedup": null,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1407,7 +1551,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "float",
@@ -1416,7 +1561,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "fannkuch",
@@ -1425,7 +1571,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "spectral_norm",
@@ -1434,7 +1581,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "richards",
@@ -1443,7 +1591,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "deltablue",
@@ -1452,7 +1601,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "json_loads",
@@ -1461,7 +1611,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "pidigits",
@@ -1470,7 +1621,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "chaos",
@@ -1479,7 +1631,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     },
     {
      "benchmark": "go",
@@ -1488,7 +1641,8 @@
      "candidate_status": "skipped",
      "speedup": null,
      "excluded_reason": "candidate skipped",
-     "unstable": false
+     "unstable": false,
+     "significant": null
     }
    ]
   },
@@ -1502,6 +1656,7 @@
    "min_speedup": 0.15810251750496782,
    "max_speedup": 4.470752080332297,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1510,7 +1665,8 @@
      "candidate_status": "passed",
      "speedup": 1.8285609655134119,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1519,7 +1675,8 @@
      "candidate_status": "passed",
      "speedup": 2.284059743517226,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1528,7 +1685,8 @@
      "candidate_status": "passed",
      "speedup": 1.0535751854624293,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1537,7 +1695,8 @@
      "candidate_status": "passed",
      "speedup": 3.2057720998545616,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1546,7 +1705,8 @@
      "candidate_status": "passed",
      "speedup": 4.470752080332297,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1555,7 +1715,8 @@
      "candidate_status": "passed",
      "speedup": 1.355350813671233,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1564,7 +1725,8 @@
      "candidate_status": "passed",
      "speedup": 2.9357261568995616,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1573,7 +1735,8 @@
      "candidate_status": "passed",
      "speedup": 1.2043116339808628,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1582,7 +1745,8 @@
      "candidate_status": "passed",
      "speedup": 0.5227635877128729,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1591,7 +1755,8 @@
      "candidate_status": "passed",
      "speedup": 0.15810251750496782,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   }

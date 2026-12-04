@@ -60,6 +60,7 @@
    "min_speedup": 0.9891512786575235,
    "max_speedup": 1.1235882471834715,
    "unstable_count": 0,
+   "not_significant_count": 1,
    "rows": [
     {
      "benchmark": "nbody",
@@ -68,7 +69,8 @@
      "candidate_status": "passed",
      "speedup": 1.0276346312771019,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -77,7 +79,8 @@
      "candidate_status": "passed",
      "speedup": 0.9891512786575235,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -86,7 +89,8 @@
      "candidate_status": "passed",
      "speedup": 1.10119985564141,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -95,7 +99,8 @@
      "candidate_status": "passed",
      "speedup": 0.9992003964654421,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": false
     },
     {
      "benchmark": "richards",
@@ -104,7 +109,8 @@
      "candidate_status": "passed",
      "speedup": 1.0876251629228393,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -113,7 +119,8 @@
      "candidate_status": "passed",
      "speedup": 1.0547820892901547,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -122,7 +129,8 @@
      "candidate_status": "passed",
      "speedup": 1.1235882471834715,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -131,7 +139,8 @@
      "candidate_status": "passed",
      "speedup": 1.073561944251682,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -140,7 +149,8 @@
      "candidate_status": "passed",
      "speedup": 1.0507997229071802,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -149,7 +159,8 @@
      "candidate_status": "passed",
      "speedup": 1.0536552399308534,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -163,6 +174,7 @@
    "min_speedup": 0.9563297346574888,
    "max_speedup": 1.0213456749052239,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -171,7 +183,8 @@
      "candidate_status": "passed",
      "speedup": 0.9616260304343363,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -180,7 +193,8 @@
      "candidate_status": "passed",
      "speedup": 0.9617724999055209,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -189,7 +203,8 @@
      "candidate_status": "passed",
      "speedup": 0.9780338725631192,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -198,7 +213,8 @@
      "candidate_status": "passed",
      "speedup": 0.9757929298265979,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -207,7 +223,8 @@
      "candidate_status": "passed",
      "speedup": 0.9643595052536854,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -216,7 +233,8 @@
      "candidate_status": "passed",
      "speedup": 0.9563297346574888,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -225,7 +243,8 @@
      "candidate_status": "passed",
      "speedup": 1.0213456749052239,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -234,7 +253,8 @@
      "candidate_status": "passed",
      "speedup": 1.0029438637867867,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -243,7 +263,8 @@
      "candidate_status": "passed",
      "speedup": 0.9921355286670712,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -252,7 +273,8 @@
      "candidate_status": "passed",
      "speedup": 0.9624321928228068,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -266,6 +288,7 @@
    "min_speedup": 0.9916102014802783,
    "max_speedup": 1.2036164089446082,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -274,7 +297,8 @@
      "candidate_status": "passed",
      "speedup": 1.1868987797761206,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -283,7 +307,8 @@
      "candidate_status": "passed",
      "speedup": 1.067346027388052,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -292,7 +317,8 @@
      "candidate_status": "passed",
      "speedup": 1.2036164089446082,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -301,7 +327,8 @@
      "candidate_status": "passed",
      "speedup": 1.0801083608769915,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -310,7 +337,8 @@
      "candidate_status": "passed",
      "speedup": 1.1717614389267,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -319,7 +347,8 @@
      "candidate_status": "passed",
      "speedup": 1.1101855150144373,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -328,7 +357,8 @@
      "candidate_status": "passed",
      "speedup": 1.1500233865096965,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -337,7 +367,8 @@
      "candidate_status": "passed",
      "speedup": 0.9916102014802783,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -346,7 +377,8 @@
      "candidate_status": "passed",
      "speedup": 1.1632348247278639,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -355,7 +387,8 @@
      "candidate_status": "passed",
      "speedup": 1.0943436270243139,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -369,6 +402,7 @@
    "min_speedup": 0.5204412854829912,
    "max_speedup": 22.943035376526552,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -377,7 +411,8 @@
      "candidate_status": "passed",
      "speedup": 9.27227646393299,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -386,7 +421,8 @@
      "candidate_status": "passed",
      "speedup": 12.481658732209471,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -395,7 +431,8 @@
      "candidate_status": "passed",
      "speedup": 4.602186905906826,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -404,7 +441,8 @@
      "candidate_status": "passed",
      "speedup": 21.313469443059237,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -413,7 +451,8 @@
      "candidate_status": "passed",
      "speedup": 22.943035376526552,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -422,7 +461,8 @@
      "candidate_status": "passed",
      "speedup": 9.106564620007267,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -431,7 +471,8 @@
      "candidate_status": "passed",
      "speedup": 4.181962719361332,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -440,7 +481,8 @@
      "candidate_status": "passed",
      "speedup": 1.6117626491546924,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -449,7 +491,8 @@
      "candidate_status": "passed",
      "speedup": 9.027250631335201,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -458,7 +501,8 @@
      "candidate_status": "passed",
      "speedup": 0.5204412854829912,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -472,6 +516,7 @@
    "min_speedup": 1.2075645989608663,
    "max_speedup": 18.275197220033764,
    "unstable_count": 1,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -480,7 +525,8 @@
      "candidate_status": "passed",
      "speedup": 2.758317996739157,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -489,7 +535,8 @@
      "candidate_status": "passed",
      "speedup": 3.4009292491357423,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -498,7 +545,8 @@
      "candidate_status": "passed",
      "speedup": 5.319059104141,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -507,7 +555,8 @@
      "candidate_status": "passed",
      "speedup": 5.807781329475898,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -516,7 +565,8 @@
      "candidate_status": "passed",
      "speedup": 13.13543156656725,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -525,7 +575,8 @@
      "candidate_status": "passed",
      "speedup": 5.580741705049972,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -534,7 +585,8 @@
      "candidate_status": "passed",
      "speedup": 1.4975901149306143,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -543,7 +595,8 @@
      "candidate_status": "passed",
      "speedup": 1.2075645989608663,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -552,7 +605,8 @@
      "candidate_status": "passed",
      "speedup": 18.275197220033764,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -561,7 +615,8 @@
      "candidate_status": "passed",
      "speedup": 5.755582203157016,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -575,6 +630,7 @@
    "min_speedup": 0.8900057494431137,
    "max_speedup": 1.0109677069388217,
    "unstable_count": 0,
+   "not_significant_count": 1,
    "rows": [
     {
      "benchmark": "nbody",
@@ -583,7 +639,8 @@
      "candidate_status": "passed",
      "speedup": 0.9731085052644064,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -592,7 +649,8 @@
      "candidate_status": "passed",
      "speedup": 1.0109677069388217,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -601,7 +659,8 @@
      "candidate_status": "passed",
      "speedup": 0.908100373312831,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -610,7 +669,8 @@
      "candidate_status": "passed",
      "speedup": 1.0008002434120187,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": false
     },
     {
      "benchmark": "richards",
@@ -619,7 +679,8 @@
      "candidate_status": "passed",
      "speedup": 0.9194344100247193,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -628,7 +689,8 @@
      "candidate_status": "passed",
      "speedup": 0.9480631214291646,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -637,7 +699,8 @@
      "candidate_status": "passed",
      "speedup": 0.8900057494431137,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -646,7 +709,8 @@
      "candidate_status": "passed",
      "speedup": 0.9314786215685414,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -655,7 +719,8 @@
      "candidate_status": "passed",
      "speedup": 0.9516561321822242,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -664,7 +729,8 @@
      "candidate_status": "passed",
      "speedup": 0.9490770435172187,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -678,6 +744,7 @@
    "min_speedup": 0.8866653127646524,
    "max_speedup": 0.976573801690186,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -686,7 +753,8 @@
      "candidate_status": "passed",
      "speedup": 0.9357664690993016,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -695,7 +763,8 @@
      "candidate_status": "passed",
      "speedup": 0.9723209388263027,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -704,7 +773,8 @@
      "candidate_status": "passed",
      "speedup": 0.8881529247871625,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -713,7 +783,8 @@
      "candidate_status": "passed",
      "speedup": 0.976573801690186,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -722,7 +793,8 @@
      "candidate_status": "passed",
      "speedup": 0.8866653127646524,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -731,7 +803,8 @@
      "candidate_status": "passed",
      "speedup": 0.9066609533549036,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -740,7 +813,8 @@
      "candidate_status": "passed",
      "speedup": 0.9090035228345066,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -749,7 +823,8 @@
      "candidate_status": "passed",
      "speedup": 0.9342207677507431,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -758,7 +833,8 @@
      "candidate_status": "passed",
      "speedup": 0.9441718598118712,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -767,7 +843,8 @@
      "candidate_status": "passed",
      "speedup": 0.9134223001500631,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -781,6 +858,7 @@
    "min_speedup": 0.9236637036081534,
    "max_speedup": 1.1549812974880886,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -789,7 +867,8 @@
      "candidate_status": "passed",
      "speedup": 1.1549812974880886,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -798,7 +877,8 @@
      "candidate_status": "passed",
      "speedup": 1.0790523658187599,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -807,7 +887,8 @@
      "candidate_status": "passed",
      "speedup": 1.0930045102880477,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -816,7 +897,8 @@
      "candidate_status": "passed",
      "speedup": 1.0809727104770495,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -825,7 +907,8 @@
      "candidate_status": "passed",
      "speedup": 1.0773577872892866,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -834,7 +917,8 @@
      "candidate_status": "passed",
      "speedup": 1.0525259447300321,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -843,7 +927,8 @@
      "candidate_status": "passed",
      "speedup": 1.02352742598767,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -852,7 +937,8 @@
      "candidate_status": "passed",
      "speedup": 0.9236637036081534,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -861,7 +947,8 @@
      "candidate_status": "passed",
      "speedup": 1.1069995541201865,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -870,7 +957,8 @@
      "candidate_status": "passed",
      "speedup": 1.0386164141281455,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -884,6 +972,7 @@
    "min_speedup": 0.493938876550498,
    "max_speedup": 21.330525406568306,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -892,7 +981,8 @@
      "candidate_status": "passed",
      "speedup": 9.022931090216169,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -901,7 +991,8 @@
      "candidate_status": "passed",
      "speedup": 12.618553907294729,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -910,7 +1001,8 @@
      "candidate_status": "passed",
      "speedup": 4.179247647309412,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -919,7 +1011,8 @@
      "candidate_status": "passed",
      "speedup": 21.330525406568306,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -928,7 +1021,8 @@
      "candidate_status": "passed",
      "speedup": 21.094616195592955,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -937,7 +1031,8 @@
      "candidate_status": "passed",
      "speedup": 8.633598079140485,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -946,7 +1041,8 @@
      "candidate_status": "passed",
      "speedup": 3.721970864188344,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -955,7 +1051,8 @@
      "candidate_status": "passed",
      "speedup": 1.5013224507302736,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -964,7 +1061,8 @@
      "candidate_status": "passed",
      "speedup": 8.590838420056,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -973,7 +1071,8 @@
      "candidate_status": "passed",
      "speedup": 0.493938876550498,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -987,6 +1086,7 @@
    "min_speedup": 1.1248206080950365,
    "max_speedup": 17.391703501284667,
    "unstable_count": 1,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -995,7 +1095,8 @@
      "candidate_status": "passed",
      "speedup": 2.684142702850753,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1004,7 +1105,8 @@
      "candidate_status": "passed",
      "speedup": 3.43822964445993,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1013,7 +1115,8 @@
      "candidate_status": "passed",
      "speedup": 4.830239558143455,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1022,7 +1125,8 @@
      "candidate_status": "passed",
      "speedup": 5.812428968223257,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1031,7 +1135,8 @@
      "candidate_status": "passed",
      "speedup": 12.077167772826833,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1040,7 +1145,8 @@
      "candidate_status": "passed",
      "speedup": 5.290895400779594,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1049,7 +1155,8 @@
      "candidate_status": "passed",
      "speedup": 1.3328638125974204,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1058,7 +1165,8 @@
      "candidate_status": "passed",
      "speedup": 1.1248206080950365,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1067,7 +1175,8 @@
      "candidate_status": "passed",
      "speedup": 17.391703501284667,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1076,7 +1185,8 @@
      "candidate_status": "passed",
      "speedup": 5.462490941092581,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1090,6 +1200,7 @@
    "min_speedup": 0.9791004403017571,
    "max_speedup": 1.0456644437163212,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1098,7 +1209,8 @@
      "candidate_status": "passed",
      "speedup": 1.039905294107244,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1107,7 +1219,8 @@
      "candidate_status": "passed",
      "speedup": 1.0397469257004481,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1116,7 +1229,8 @@
      "candidate_status": "passed",
      "speedup": 1.0224594751297462,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1125,7 +1239,8 @@
      "candidate_status": "passed",
      "speedup": 1.0248075892266444,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1134,7 +1249,8 @@
      "candidate_status": "passed",
      "speedup": 1.036957684921599,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1143,7 +1259,8 @@
      "candidate_status": "passed",
      "speedup": 1.0456644437163212,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1152,7 +1269,8 @@
      "candidate_status": "passed",
      "speedup": 0.9791004403017571,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1161,7 +1279,8 @@
      "candidate_status": "passed",
      "speedup": 0.9970647771095865,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1170,7 +1289,8 @@
      "candidate_status": "passed",
      "speedup": 1.0079268115148488,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1179,7 +1299,8 @@
      "candidate_status": "passed",
      "speedup": 1.0390342378999264,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1193,6 +1314,7 @@
    "min_speedup": 1.023988149456057,
    "max_speedup": 1.1278212710069442,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1201,7 +1323,8 @@
      "candidate_status": "passed",
      "speedup": 1.0686426934730038,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1210,7 +1333,8 @@
      "candidate_status": "passed",
      "speedup": 1.0284670010368275,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1219,7 +1343,8 @@
      "candidate_status": "passed",
      "speedup": 1.1259322264120684,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1228,7 +1353,8 @@
      "candidate_status": "passed",
      "speedup": 1.023988149456057,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1237,7 +1363,8 @@
      "candidate_status": "passed",
      "speedup": 1.1278212710069442,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1246,7 +1373,8 @@
      "candidate_status": "passed",
      "speedup": 1.1029481266395287,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1255,7 +1383,8 @@
      "candidate_status": "passed",
      "speedup": 1.1001057475352163,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1264,7 +1393,8 @@
      "candidate_status": "passed",
      "speedup": 1.0704108006586375,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1273,7 +1403,8 @@
      "candidate_status": "passed",
      "speedup": 1.0591292142505209,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1282,7 +1413,8 @@
      "candidate_status": "passed",
      "speedup": 1.0947838692308183,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1296,6 +1428,7 @@
    "min_speedup": 0.9886996045185259,
    "max_speedup": 1.2342623246586157,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1304,7 +1437,8 @@
      "candidate_status": "passed",
      "speedup": 1.2342623246586157,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1313,7 +1447,8 @@
      "candidate_status": "passed",
      "speedup": 1.1097697506353135,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1322,7 +1457,8 @@
      "candidate_status": "passed",
      "speedup": 1.230649001747054,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1331,7 +1467,8 @@
      "candidate_status": "passed",
      "speedup": 1.106903245413892,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1340,7 +1477,8 @@
      "candidate_status": "passed",
      "speedup": 1.2150670289898322,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1349,7 +1487,8 @@
      "candidate_status": "passed",
      "speedup": 1.160881518979489,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1358,7 +1497,8 @@
      "candidate_status": "passed",
      "speedup": 1.1259884040889616,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1367,7 +1507,8 @@
      "candidate_status": "passed",
      "speedup": 0.9886996045185259,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1376,7 +1517,8 @@
      "candidate_status": "passed",
      "speedup": 1.1724555679309898,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1385,7 +1527,8 @@
      "candidate_status": "passed",
      "speedup": 1.1370604965058493,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1399,6 +1542,7 @@
    "min_speedup": 0.5407563144334777,
    "max_speedup": 23.79095684911732,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1407,7 +1551,8 @@
      "candidate_status": "passed",
      "speedup": 9.642289383269912,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1416,7 +1561,8 @@
      "candidate_status": "passed",
      "speedup": 12.977766294456952,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1425,7 +1571,8 @@
      "candidate_status": "passed",
      "speedup": 4.7055496082624835,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1434,7 +1581,8 @@
      "candidate_status": "passed",
      "speedup": 21.842205237997288,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1443,7 +1591,8 @@
      "candidate_status": "passed",
      "speedup": 23.79095684911732,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1452,7 +1601,8 @@
      "candidate_status": "passed",
      "speedup": 9.522410827546631,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1461,7 +1611,8 @@
      "candidate_status": "passed",
      "speedup": 4.094561539852214,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1470,7 +1621,8 @@
      "candidate_status": "passed",
      "speedup": 1.60703176653298,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1479,7 +1631,8 @@
      "candidate_status": "passed",
      "speedup": 9.098807945587096,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1488,7 +1641,8 @@
      "candidate_status": "passed",
      "speedup": 0.5407563144334777,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -1502,6 +1656,7 @@
    "min_speedup": 1.2040201277083435,
    "max_speedup": 18.42006126379366,
    "unstable_count": 1,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1510,7 +1665,8 @@
      "candidate_status": "passed",
      "speedup": 2.868389487640337,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1519,7 +1675,8 @@
      "candidate_status": "passed",
      "speedup": 3.5361057313136217,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1528,7 +1685,8 @@
      "candidate_status": "passed",
      "speedup": 5.438522379804105,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1537,7 +1695,8 @@
      "candidate_status": "passed",
      "speedup": 5.951858383015711,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1546,7 +1705,8 @@
      "candidate_status": "passed",
      "speedup": 13.620886707713666,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1555,7 +1715,8 @@
      "candidate_status": "passed",
      "speedup": 5.835583170535552,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1564,7 +1725,8 @@
      "candidate_status": "passed",
      "speedup": 1.4662911409201236,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1573,7 +1735,8 @@
      "candidate_status": "passed",
      "speedup": 1.2040201277083435,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1582,7 +1745,8 @@
      "candidate_status": "passed",
      "speedup": 18.42006126379366,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1591,7 +1755,8 @@
      "candidate_status": "passed",
      "speedup": 5.98024696812763,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1605,6 +1770,7 @@
    "min_speedup": 0.830829484018792,
    "max_speedup": 1.0084607827825867,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1613,7 +1779,8 @@
      "candidate_status": "passed",
      "speedup": 0.8425318291999807,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1622,7 +1789,8 @@
      "candidate_status": "passed",
      "speedup": 0.9369032856637342,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1631,7 +1799,8 @@
      "candidate_status": "passed",
      "speedup": 0.830829484018792,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1640,7 +1809,8 @@
      "candidate_status": "passed",
      "speedup": 0.9258330332597855,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1649,7 +1819,8 @@
      "candidate_status": "passed",
      "speedup": 0.853416033997476,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1658,7 +1829,8 @@
      "candidate_status": "passed",
      "speedup": 0.9007503579138263,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1667,7 +1839,8 @@
      "candidate_status": "passed",
      "speedup": 0.8695475341897044,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1676,7 +1849,8 @@
      "candidate_status": "passed",
      "speedup": 1.0084607827825867,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1685,7 +1859,8 @@
      "candidate_status": "passed",
      "speedup": 0.8596716490446782,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1694,7 +1869,8 @@
      "candidate_status": "passed",
      "speedup": 0.9137897597294476,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1708,6 +1884,7 @@
    "min_speedup": 0.8658148856391443,
    "max_speedup": 1.0826451186656467,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1716,7 +1893,8 @@
      "candidate_status": "passed",
      "speedup": 0.8658148856391443,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1725,7 +1903,8 @@
      "candidate_status": "passed",
      "speedup": 0.9267390829927177,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1734,7 +1913,8 @@
      "candidate_status": "passed",
      "speedup": 0.9149093078641207,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1743,7 +1923,8 @@
      "candidate_status": "passed",
      "speedup": 0.9250927338939805,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1752,7 +1933,8 @@
      "candidate_status": "passed",
      "speedup": 0.9281967530174682,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1761,7 +1943,8 @@
      "candidate_status": "passed",
      "speedup": 0.9500953444492004,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1770,7 +1953,8 @@
      "candidate_status": "passed",
      "speedup": 0.9770133897829197,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1779,7 +1963,8 @@
      "candidate_status": "passed",
      "speedup": 1.0826451186656467,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1788,7 +1973,8 @@
      "candidate_status": "passed",
      "speedup": 0.9033427306073065,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1797,7 +1983,8 @@
      "candidate_status": "passed",
      "speedup": 0.962819368534088,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1811,6 +1998,7 @@
    "min_speedup": 0.8102005384281576,
    "max_speedup": 1.0114295539614149,
    "unstable_count": 0,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1819,7 +2007,8 @@
      "candidate_status": "passed",
      "speedup": 0.8102005384281576,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1828,7 +2017,8 @@
      "candidate_status": "passed",
      "speedup": 0.901087815222506,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1837,7 +2027,8 @@
      "candidate_status": "passed",
      "speedup": 0.8125793776945173,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1846,7 +2037,8 @@
      "candidate_status": "passed",
      "speedup": 0.9034213280548121,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1855,7 +2047,8 @@
      "candidate_status": "passed",
      "speedup": 0.8229998643213683,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1864,7 +2057,8 @@
      "candidate_status": "passed",
      "speedup": 0.8614143507763675,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1873,7 +2067,8 @@
      "candidate_status": "passed",
      "speedup": 0.888108613169157,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1882,7 +2077,8 @@
      "candidate_status": "passed",
      "speedup": 1.0114295539614149,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1891,7 +2087,8 @@
      "candidate_status": "passed",
      "speedup": 0.8529107860050348,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -1900,7 +2097,8 @@
      "candidate_status": "passed",
      "speedup": 0.8794606822354379,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -1914,6 +2112,7 @@
    "min_speedup": 0.4755739172147873,
    "max_speedup": 19.732714063757285,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -1922,7 +2121,8 @@
      "candidate_status": "passed",
      "speedup": 7.812188050005391,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -1931,7 +2131,8 @@
      "candidate_status": "passed",
      "speedup": 11.694107076740492,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -1940,7 +2141,8 @@
      "candidate_status": "passed",
      "speedup": 3.823632572392609,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -1949,7 +2151,8 @@
      "candidate_status": "passed",
      "speedup": 19.732714063757285,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -1958,7 +2161,8 @@
      "candidate_status": "passed",
      "speedup": 19.57995425889908,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -1967,7 +2171,8 @@
      "candidate_status": "passed",
      "speedup": 8.202741340836933,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -1976,7 +2181,8 @@
      "candidate_status": "passed",
      "speedup": 3.6364153706939173,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -1985,7 +2191,8 @@
      "candidate_status": "passed",
      "speedup": 1.6253994228262767,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -1994,7 +2201,8 @@
      "candidate_status": "passed",
      "speedup": 7.760471436579546,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2003,7 +2211,8 @@
      "candidate_status": "passed",
      "speedup": 0.4755739172147873,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -2017,6 +2226,7 @@
    "min_speedup": 1.2177815407286157,
    "max_speedup": 15.710668930763145,
    "unstable_count": 1,
+   "not_significant_count": 1,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2025,7 +2235,8 @@
      "candidate_status": "passed",
      "speedup": 2.3239707073078684,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2034,7 +2245,8 @@
      "candidate_status": "passed",
      "speedup": 3.186341787825173,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": false
     },
     {
      "benchmark": "fannkuch",
@@ -2043,7 +2255,8 @@
      "candidate_status": "passed",
      "speedup": 4.4192311309589245,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2052,7 +2265,8 @@
      "candidate_status": "passed",
      "speedup": 5.37703580477822,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2061,7 +2275,8 @@
      "candidate_status": "passed",
      "speedup": 11.209987912385076,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2070,7 +2285,8 @@
      "candidate_status": "passed",
      "speedup": 5.026855088248379,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2079,7 +2295,8 @@
      "candidate_status": "passed",
      "speedup": 1.302225791664792,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2088,7 +2305,8 @@
      "candidate_status": "passed",
      "speedup": 1.2177815407286157,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2097,7 +2315,8 @@
      "candidate_status": "passed",
      "speedup": 15.710668930763145,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2106,7 +2325,8 @@
      "candidate_status": "passed",
      "speedup": 5.259392078525934,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -2120,6 +2340,7 @@
    "min_speedup": 0.043586211832420334,
    "max_speedup": 1.9214463338971244,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2128,7 +2349,8 @@
      "candidate_status": "passed",
      "speedup": 0.10784838048021633,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2137,7 +2359,8 @@
      "candidate_status": "passed",
      "speedup": 0.08011755660483297,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2146,7 +2369,8 @@
      "candidate_status": "passed",
      "speedup": 0.21728800251821967,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2155,7 +2379,8 @@
      "candidate_status": "passed",
      "speedup": 0.0469186869210377,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2164,7 +2389,8 @@
      "candidate_status": "passed",
      "speedup": 0.043586211832420334,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2173,7 +2399,8 @@
      "candidate_status": "passed",
      "speedup": 0.10981089375931995,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2182,7 +2409,8 @@
      "candidate_status": "passed",
      "speedup": 0.2391221699252067,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2191,7 +2419,8 @@
      "candidate_status": "passed",
      "speedup": 0.6204387479288352,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2200,7 +2429,8 @@
      "candidate_status": "passed",
      "speedup": 0.11077569914020345,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2209,7 +2439,8 @@
      "candidate_status": "passed",
      "speedup": 1.9214463338971244,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -2223,6 +2454,7 @@
    "min_speedup": 0.04688117057313882,
    "max_speedup": 2.024541997956633,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2231,7 +2463,8 @@
      "candidate_status": "passed",
      "speedup": 0.11082873070861969,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2240,7 +2473,8 @@
      "candidate_status": "passed",
      "speedup": 0.07924838355858706,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2249,7 +2483,8 @@
      "candidate_status": "passed",
      "speedup": 0.23927751700567382,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2258,7 +2493,8 @@
      "candidate_status": "passed",
      "speedup": 0.04688117057313882,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2267,7 +2503,8 @@
      "candidate_status": "passed",
      "speedup": 0.04740546074542556,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2276,7 +2513,8 @@
      "candidate_status": "passed",
      "speedup": 0.11582656394627472,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2285,7 +2523,8 @@
      "candidate_status": "passed",
      "speedup": 0.2686748597689712,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2294,7 +2533,8 @@
      "candidate_status": "passed",
      "speedup": 0.6660794285155596,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2303,7 +2543,8 @@
      "candidate_status": "passed",
      "speedup": 0.11640307396137495,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2312,7 +2553,8 @@
      "candidate_status": "passed",
      "speedup": 2.024541997956633,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -2326,6 +2568,7 @@
    "min_speedup": 0.0420327776785952,
    "max_speedup": 1.8492618085239523,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2334,7 +2577,8 @@
      "candidate_status": "passed",
      "speedup": 0.10370981000996239,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2343,7 +2587,8 @@
      "candidate_status": "passed",
      "speedup": 0.07705486270215228,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2352,7 +2597,8 @@
      "candidate_status": "passed",
      "speedup": 0.2125150265643992,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2361,7 +2607,8 @@
      "candidate_status": "passed",
      "speedup": 0.04578292297429625,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2370,7 +2617,8 @@
      "candidate_status": "passed",
      "speedup": 0.0420327776785952,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2379,7 +2627,8 @@
      "candidate_status": "passed",
      "speedup": 0.10501542289135214,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2388,7 +2637,8 @@
      "candidate_status": "passed",
      "speedup": 0.24422639402706187,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2397,7 +2647,8 @@
      "candidate_status": "passed",
      "speedup": 0.6222652350907822,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2406,7 +2657,8 @@
      "candidate_status": "passed",
      "speedup": 0.10990450682993018,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2415,7 +2667,8 @@
      "candidate_status": "passed",
      "speedup": 1.8492618085239523,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -2429,6 +2682,7 @@
    "min_speedup": 0.050677266024782765,
    "max_speedup": 2.10272255016955,
    "unstable_count": 2,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2437,7 +2691,8 @@
      "candidate_status": "passed",
      "speedup": 0.12800511119279956,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2446,7 +2701,8 @@
      "candidate_status": "passed",
      "speedup": 0.08551315576620587,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2455,7 +2711,8 @@
      "candidate_status": "passed",
      "speedup": 0.2615314052977265,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2464,7 +2721,8 @@
      "candidate_status": "passed",
      "speedup": 0.050677266024782765,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2473,7 +2731,8 @@
      "candidate_status": "passed",
      "speedup": 0.05107264229412081,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2482,7 +2741,8 @@
      "candidate_status": "passed",
      "speedup": 0.12191046364238628,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2491,7 +2751,8 @@
      "candidate_status": "passed",
      "speedup": 0.2749960876469333,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2500,7 +2761,8 @@
      "candidate_status": "passed",
      "speedup": 0.615233391839884,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2509,7 +2771,8 @@
      "candidate_status": "passed",
      "speedup": 0.12885815097346115,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2518,7 +2781,8 @@
      "candidate_status": "passed",
      "speedup": 2.10272255016955,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -2532,6 +2796,7 @@
    "min_speedup": 0.27247414162666495,
    "max_speedup": 11.059042323699583,
    "unstable_count": 3,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2540,7 +2805,8 @@
      "candidate_status": "passed",
      "speedup": 0.2974801287977527,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2549,7 +2815,8 @@
      "candidate_status": "passed",
      "speedup": 0.27247414162666495,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2558,7 +2825,8 @@
      "candidate_status": "passed",
      "speedup": 1.155767728015149,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2567,7 +2835,8 @@
      "candidate_status": "passed",
      "speedup": 0.27249347390352774,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2576,7 +2845,8 @@
      "candidate_status": "passed",
      "speedup": 0.572523702770661,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2585,7 +2855,8 @@
      "candidate_status": "passed",
      "speedup": 0.6128262344714486,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2594,7 +2865,8 @@
      "candidate_status": "passed",
      "speedup": 0.35810699794074824,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2603,7 +2875,8 @@
      "candidate_status": "passed",
      "speedup": 0.7492198678224661,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2612,7 +2885,8 @@
      "candidate_status": "passed",
      "speedup": 2.024447748974343,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2621,7 +2895,8 @@
      "candidate_status": "passed",
      "speedup": 11.059042323699583,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   },
@@ -2635,6 +2910,7 @@
    "min_speedup": 0.054718971727636026,
    "max_speedup": 0.8281130474183493,
    "unstable_count": 1,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2643,7 +2919,8 @@
      "candidate_status": "passed",
      "speedup": 0.36253978010591426,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2652,7 +2929,8 @@
      "candidate_status": "passed",
      "speedup": 0.29403728414936126,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2661,7 +2939,8 @@
      "candidate_status": "passed",
      "speedup": 0.18800317507686254,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2670,7 +2949,8 @@
      "candidate_status": "passed",
      "speedup": 0.17218279120199612,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2679,7 +2959,8 @@
      "candidate_status": "passed",
      "speedup": 0.07612996915497122,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2688,7 +2969,8 @@
      "candidate_status": "passed",
      "speedup": 0.17918765154372,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2697,7 +2979,8 @@
      "candidate_status": "passed",
      "speedup": 0.6677394502208848,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2706,7 +2989,8 @@
      "candidate_status": "passed",
      "speedup": 0.8281130474183493,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2715,7 +2999,8 @@
      "candidate_status": "passed",
      "speedup": 0.054718971727636026,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2724,7 +3009,8 @@
      "candidate_status": "passed",
      "speedup": 0.17374436932748283,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -2738,6 +3024,7 @@
    "min_speedup": 0.05749868032916576,
    "max_speedup": 0.8890306532466283,
    "unstable_count": 1,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2746,7 +3033,8 @@
      "candidate_status": "passed",
      "speedup": 0.37255843325242277,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2755,7 +3043,8 @@
      "candidate_status": "passed",
      "speedup": 0.29084735558932623,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2764,7 +3053,8 @@
      "candidate_status": "passed",
      "speedup": 0.20702906925476774,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2773,7 +3063,8 @@
      "candidate_status": "passed",
      "speedup": 0.17204511323356095,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2782,7 +3073,8 @@
      "candidate_status": "passed",
      "speedup": 0.0828008701054863,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2791,7 +3083,8 @@
      "candidate_status": "passed",
      "speedup": 0.1890039254702812,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2800,7 +3093,8 @@
      "candidate_status": "passed",
      "speedup": 0.7502641984489388,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2809,7 +3103,8 @@
      "candidate_status": "passed",
      "speedup": 0.8890306532466283,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2818,7 +3113,8 @@
      "candidate_status": "passed",
      "speedup": 0.05749868032916576,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2827,7 +3123,8 @@
      "candidate_status": "passed",
      "speedup": 0.18306666515038375,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -2841,6 +3138,7 @@
    "min_speedup": 0.05428863594311669,
    "max_speedup": 0.8305508994300098,
    "unstable_count": 1,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2849,7 +3147,8 @@
      "candidate_status": "passed",
      "speedup": 0.3486276896177875,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2858,7 +3157,8 @@
      "candidate_status": "passed",
      "speedup": 0.28279697384176117,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -2867,7 +3167,8 @@
      "candidate_status": "passed",
      "speedup": 0.18387347337458596,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2876,7 +3177,8 @@
      "candidate_status": "passed",
      "speedup": 0.16801475029271715,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2885,7 +3187,8 @@
      "candidate_status": "passed",
      "speedup": 0.07341665938926638,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2894,7 +3197,8 @@
      "candidate_status": "passed",
      "speedup": 0.1713624792547043,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -2903,7 +3207,8 @@
      "candidate_status": "passed",
      "speedup": 0.6819927994466927,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -2912,7 +3217,8 @@
      "candidate_status": "passed",
      "speedup": 0.8305508994300098,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -2921,7 +3227,8 @@
      "candidate_status": "passed",
      "speedup": 0.05428863594311669,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -2930,7 +3237,8 @@
      "candidate_status": "passed",
      "speedup": 0.16721717436246492,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -2944,6 +3252,7 @@
    "min_speedup": 0.06365101348688564,
    "max_speedup": 0.8211653457989567,
    "unstable_count": 1,
+   "not_significant_count": 1,
    "rows": [
     {
      "benchmark": "nbody",
@@ -2952,7 +3261,8 @@
      "candidate_status": "passed",
      "speedup": 0.43029802262801276,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -2961,7 +3271,8 @@
      "candidate_status": "passed",
      "speedup": 0.31383952714079255,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": false
     },
     {
      "benchmark": "fannkuch",
@@ -2970,7 +3281,8 @@
      "candidate_status": "passed",
      "speedup": 0.22628370645619772,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -2979,7 +3291,8 @@
      "candidate_status": "passed",
      "speedup": 0.18597607237641328,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -2988,7 +3301,8 @@
      "candidate_status": "passed",
      "speedup": 0.08920616220247436,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -2997,7 +3311,8 @@
      "candidate_status": "passed",
      "speedup": 0.1989315352132923,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -3006,7 +3321,8 @@
      "candidate_status": "passed",
      "speedup": 0.7679159838491447,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -3015,7 +3331,8 @@
      "candidate_status": "passed",
      "speedup": 0.8211653457989567,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -3024,7 +3341,8 @@
      "candidate_status": "passed",
      "speedup": 0.06365101348688564,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -3033,7 +3351,8 @@
      "candidate_status": "passed",
      "speedup": 0.1901360433048895,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     }
    ]
   },
@@ -3047,6 +3366,7 @@
    "min_speedup": 0.09042374291822675,
    "max_speedup": 3.670073035298032,
    "unstable_count": 3,
+   "not_significant_count": 0,
    "rows": [
     {
      "benchmark": "nbody",
@@ -3055,7 +3375,8 @@
      "candidate_status": "passed",
      "speedup": 3.3615690703155106,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "float",
@@ -3064,7 +3385,8 @@
      "candidate_status": "passed",
      "speedup": 3.670073035298032,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "fannkuch",
@@ -3073,7 +3395,8 @@
      "candidate_status": "passed",
      "speedup": 0.8652257506076453,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "spectral_norm",
@@ -3082,7 +3405,8 @@
      "candidate_status": "passed",
      "speedup": 3.669812658904393,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "richards",
@@ -3091,7 +3415,8 @@
      "candidate_status": "passed",
      "speedup": 1.74665257553638,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "deltablue",
@@ -3100,7 +3425,8 @@
      "candidate_status": "passed",
      "speedup": 1.631783927890231,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     },
     {
      "benchmark": "json_loads",
@@ -3109,7 +3435,8 @@
      "candidate_status": "passed",
      "speedup": 2.7924614870705717,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "pidigits",
@@ -3118,7 +3445,8 @@
      "candidate_status": "passed",
      "speedup": 1.3347216791065641,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "chaos",
@@ -3127,7 +3455,8 @@
      "candidate_status": "passed",
      "speedup": 0.49396187207431536,
      "excluded_reason": null,
-     "unstable": false
+     "unstable": false,
+     "significant": true
     },
     {
      "benchmark": "go",
@@ -3136,7 +3465,8 @@
      "candidate_status": "passed",
      "speedup": 0.09042374291822675,
      "excluded_reason": null,
-     "unstable": true
+     "unstable": true,
+     "significant": true
     }
    ]
   }

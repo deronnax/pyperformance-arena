@@ -1,0 +1,85 @@
+$ /home/runner/work/_temp/venv/bin/python -m pyperformance run --python /home/runner/work/_temp/work/runtimes/cpython-default/bin/python3 --benchmarks nbody --timeout 900 --output /home/runner/work/_temp/work/pyperf/cpython-default/nbody.json
+Python benchmark suite 1.14.0
+
+Creating the virtual environment /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a
+# /home/runner/work/_temp/work/runtimes/cpython-default/bin/python3 -m venv --without-pip /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m ensurepip -v -U
+Using pip 26.2.2 from /tmp/tmpv593dlxb/pip-26.2.2-py3-none-any.whl/pip (python 3.14)
+Looking in links: /tmp/tmpv593dlxb
+Processing /tmp/tmpv593dlxb/pip-26.2.2-py3-none-any.whl
+Installing collected packages: pip
+  changing mode of /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/pip3 to 755
+  changing mode of /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/pip3.14 to 755
+Successfully installed pip-26.2.2
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip install -U 'setuptools>=18.5' wheel
+Collecting setuptools>=18.5
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=24.0 (from wheel)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 31.4 MB/s  0:00:00
+Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Installing collected packages: setuptools, packaging, wheel
+
+Successfully installed packaging-26.4 setuptools-84.2.1 wheel-0.48.0
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip install --upgrade pip
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip --version
+pip 26.2.2 from /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/lib/python3.14/site-packages/pip (python 3.14)
+
+==================================================
+( 1/1) creating venv for benchmark (nbody)
+
+(trying common venv first)
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Collecting pyperf==2.10.0
+  Downloading pyperf-2.10.0-py3-none-any.whl.metadata (6.2 kB)
+Collecting psutil>=5.9.0 (from pyperf==2.10.0)
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (22 kB)
+Using cached pyperf-2.10.0-py3-none-any.whl (144 kB)
+Using cached psutil-7.2.2-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (156 kB)
+Installing collected packages: psutil, pyperf
+
+Successfully installed psutil-7.2.2 pyperf-2.10.0
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip install --upgrade pip
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip install --upgrade pip
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+[1/1] nbody...
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-9f4feda0c727-compat-31b33d68c68a/bin/python -u /home/runner/work/_temp/venv/lib/python3.12/site-packages/pyperformance/data-files/benchmarks/bm_nbody/run_benchmark.py --timeout=900 --output /tmp/tmp_r1azvqh --inherit-environ PYPERFORMANCE_RUNID
+.....................
+nbody: Mean +- std dev: 85.0 ms +- 0.3 ms
+
+Performance version: 1.14.0
+Python version: 3.14.10 (64-bit)
+Report on Linux-7.0.0-1020-azure-aarch64-with-glibc2.39
+Number of logical CPUs: 4
+Start date: 2026-12-04 17:03:50.649981
+End date: 2026-12-04 17:04:06.782617
+
+### nbody ###
+Mean +- std dev: 85.0 ms +- 0.3 ms
+

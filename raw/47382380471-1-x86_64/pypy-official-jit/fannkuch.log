@@ -1,0 +1,63 @@
+$ /home/runner/work/_temp/venv/bin/python -m pyperformance run --python /home/runner/work/_temp/work/runtimes/pypy-official-jit/pypy3.12-v8.1.1-linux64/bin/pypy3 --benchmarks fannkuch --timeout 900 --output /home/runner/work/_temp/work/pyperf/pypy-official-jit/fannkuch.json
+Python benchmark suite 1.14.0
+
+
+==================================================
+( 1/1) creating venv for benchmark (fannkuch)
+
+(trying common venv first)
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/lib/pypy3.12/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/lib/pypy3.12/site-packages (from pyperf==2.10.0) (7.2.2)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/bin/python -m pip install --upgrade pip
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/lib/pypy3.12/site-packages (7.2.2)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/bin/python -m pip install --upgrade pip
+# /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/bin/python -m pip freeze
+cffi==2.1.0
+greenlet==0.4.13
+hpy==0.9.1.dev61+g79fb330d
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/bin/python -m pip freeze
+cffi==2.1.0
+greenlet==0.4.13
+hpy==0.9.1.dev61+g79fb330d
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+[1/1] fannkuch...
+# /home/runner/work/_temp/work/exec/venv/pypy3.12-65ba942b559a-compat-31b33d68c68a/bin/python -u /home/runner/work/_temp/venv/lib/python3.12/site-packages/pyperformance/data-files/benchmarks/bm_fannkuch/run_benchmark.py --timeout=900 --output /tmp/tmpkqz2xu4a --inherit-environ PYPERFORMANCE_RUNID
+.......
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+fannkuch: Mean +- std dev: 69.9 ms +- 1.7 ms
+
+Performance version: 1.14.0
+Python version: PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277
+Report on Linux-7.0.0-1020-azure-x86_64-with-glibc2.39
+Number of logical CPUs: 4
+Start date: 2026-12-04 17:08:07.732738
+End date: 2026-12-04 17:08:20.159030
+
+### fannkuch ###
+Mean +- std dev: 69.9 ms +- 1.7 ms
+
