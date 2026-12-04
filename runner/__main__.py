@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from . import BASELINE_ID
-from .collect import collect
+from .collect import collect, export_loops
 from .compare import compare_pair
 from .config import load_config
 from .execute import run
@@ -56,6 +56,11 @@ def main(argv: list[str] | None = None) -> int:
     p = commands.add_parser("aggregate", help="rebuild comparisons and manifest.json")
     p.add_argument("--data", type=Path, required=True)
 
+    p = commands.add_parser("loops", help="export --same-loops references from a stored run")
+    p.add_argument("--data", type=Path, required=True)
+    p.add_argument("--run", required=True, help="run_id of a non-exploratory run")
+    p.add_argument("--out", type=Path, required=True)
+
     p = commands.add_parser("compare", help="print ratios against the baseline")
     p.add_argument("result", type=Path)
 
@@ -82,6 +87,9 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if errors else 0
     elif args.command == "aggregate":
         print(f"{len(aggregate(config, args.data)['runs'])} runs indexed")
+    elif args.command == "loops":
+        for path in export_loops(args.data, args.run, args.out):
+            print(path)
     elif args.command == "compare":
         print(summarize(args.result, config.comparison))
     return 0

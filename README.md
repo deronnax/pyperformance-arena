@@ -26,7 +26,7 @@ What has actually been exercised is listed in [docs/discovery.md](docs/discovery
     schemas/    result set JSON schema
     web/        static dashboard (Vite + TypeScript, no framework)
     scripts/    local run, publication to the data branch
-    docs/       methodology, operations, discovery notes
+    docs/       methodology, operations, discovery notes, bench_runner review
 
 ## Tests
 

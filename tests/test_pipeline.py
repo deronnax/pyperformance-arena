@@ -40,6 +40,7 @@ def test_parse_real_pyperf_file():
     assert entry["median"] > 0
     assert entry["value_count"] == sum(len(r["values"]) for r in entry["runs"])
     assert any(r["warmups"] for r in entry["runs"])
+    assert all(r["mem_max_rss"] > 0 for r in entry["runs"])
 
 
 def test_expensive_builds_are_opt_in():
@@ -134,3 +135,41 @@ def test_merge_rejects_missing_raw_output(tmp_path):
     shutil.rmtree(source / "raw")
     added, [error] = merge(source, tmp_path / "store")
     assert added == [] and "does not exist" in error
+
+
+def test_loop_references_round_trip(tmp_path, monkeypatch):
+    """Exported references are readable by pyperformance's own --same-loops parser."""
+    from pyperformance.run import get_loops_from_file
+
+    from runner.collect import export_loops
+    from runner.execute import measurement_settings
+
+    data = result_set(reliability="indicative", mode="full")
+    raw = "raw/test-run-x86_64/pypy-test/nbody.pyperf.json"
+    (tmp_path / raw).parent.mkdir(parents=True)
+    shutil.copyfile(FIXTURES / "nbody.pypy.pyperf.json", tmp_path / raw)
+    for result in data["results"]:
+        result["raw_result_path"] = raw if result["runtime_id"] == "pypy-test" else None
+        if result["runtime_id"] != "pypy-test":
+            result["status"] = "failed"
+    (tmp_path / "results").mkdir()
+    (tmp_path / "results" / "test-run-x86_64.json").write_text(json.dumps(data))
+    [written] = export_loops(tmp_path, "test-run-x86_64", tmp_path / "loops")
+    assert written.name == "pypy-test.json"
+    assert get_loops_from_file(str(written)) == {"nbody": 16}
+
+    monkeypatch.setenv("ARENA_LOOPS_DIR", str(tmp_path / "loops"))
+    monkeypatch.setenv("ARENA_CPU_AFFINITY", "2-3")
+    settings = measurement_settings(["pypy-test", "cpython-default"])
+    assert settings["cpu_affinity"] == "2-3"
+    assert list(settings["loops"]) == ["pypy-test"]
+    assert settings["loops"]["pypy-test"]["benchmarks"] == ["nbody"]
+
+
+def test_loop_references_refuse_exploratory_runs(tmp_path):
+    from runner.collect import export_loops
+
+    (tmp_path / "results").mkdir()
+    (tmp_path / "results" / "test-run-x86_64.json").write_text(json.dumps(result_set()))
+    with pytest.raises(ValueError, match="non-exploratory"):
+        export_loops(tmp_path, "test-run-x86_64", tmp_path / "loops")

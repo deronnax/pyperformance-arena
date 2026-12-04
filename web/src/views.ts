@@ -10,6 +10,7 @@ import {
   logPosition,
   ratioLabel,
   resultFor,
+  rowNote,
   type Filters,
 } from "./logic.ts";
 import type {
@@ -85,6 +86,9 @@ export function overview(c: Context): HTMLElement {
         pair.unstable_count
           ? h("small", { class: "warn" }, `⚠ ${pair.unstable_count} unstable measurement(s)`)
           : "",
+        pair.not_significant_count
+          ? h("small", {}, `${pair.not_significant_count} difference(s) not statistically significant`)
+          : "",
       ];
     return [
       h("span", {}, r.interpreter, " ", r.status === "ready" ? "" : badge(r.status)),
@@ -151,7 +155,8 @@ function speedChart(pair: Pair, names: Set<string>): HTMLElement {
   const bars = compared.map((r) => {
     const position = logPosition(r.speedup!, extent);
     const width = `${Math.abs(position) * 50}%`;
-    const text = `${r.name}: ${ratioLabel(r.speedup)}${r.unstable ? " (unstable)" : ""}`;
+    const note = rowNote(r);
+    const text = `${r.name}: ${ratioLabel(r.speedup)}${note ? ` (${note})` : ""}`;
     return h(
       "li",
       { title: text, "aria-label": text, tabindex: "0" },
@@ -164,7 +169,7 @@ function speedChart(pair: Pair, names: Set<string>): HTMLElement {
           style: `${position >= 0 ? "left" : "right"}:50%;width:${width}`,
         }),
       ),
-      h("span", { class: "value" }, `${ratioLabel(r.speedup)}${r.unstable ? " ⚠" : ""}`),
+      h("span", { class: "value" }, `${ratioLabel(r.speedup)}${note ? ` · ${note}` : ""}`),
     );
   });
   return h(
@@ -173,7 +178,8 @@ function speedChart(pair: Pair, names: Set<string>): HTMLElement {
     h(
       "figcaption",
       {},
-      `Log scale from ${extent}× slower (left) to ${extent}× faster (right); the centre line is parity.`,
+      `Log scale from ${extent}× slower (left) to ${extent}× faster (right); the centre line is parity. ` +
+        "“not significant”: a Welch t-test (95 %) cannot tell the two samples apart.",
     ),
     compared.length ? h("ul", { class: "chart" }, bars) : h("p", {}, "No comparable benchmark."),
     excluded.length
@@ -230,6 +236,10 @@ export function benchmarks(c: Context): HTMLElement {
   const candidate = others.find((r) => r.id === c.candidate) ?? others[0];
   const speedOf = (id: string, name: string) =>
     findPair(comparisons.pairs, baseline, id)?.rows.find((r) => r.name === name)?.speedup ?? null;
+  const noteOf = (id: string, name: string) => {
+    const row = findPair(comparisons.pairs, baseline, id)?.rows.find((r) => r.name === name);
+    return row ? rowNote(row) : "";
+  };
   const sorted = [...keys].sort((a, b) => {
     if (c.sort === "name") return a.name.localeCompare(b.name);
     return (speedOf(c.sort, b.name) ?? -1) - (speedOf(c.sort, a.name) ?? -1);
@@ -261,6 +271,7 @@ export function benchmarks(c: Context): HTMLElement {
               h("span", {}, `${formatTime(result.median, result.unit)} `),
               h("small", {}, dispersion(result)),
               r.id === baseline ? "" : h("small", {}, ratioLabel(speedOf(r.id, key.name))),
+              r.id === baseline ? "" : h("small", {}, noteOf(r.id, key.name)),
             ]
           : [badge(result?.status ?? "not_run")];
       return h("button", { type: "button", class: "cell", click: show }, ...content);
@@ -392,6 +403,15 @@ export function provenance(c: Context): HTMLElement {
       ["pyperf", data.suite.pyperf_version],
       ["selection", `${data.suite.selection_id}: ${data.suite.benchmarks.join(", ")}`],
       ["pyperf arguments", data.suite.pyperf_args.join(" ") || "(default settings)"],
+      ["CPU affinity", data.measurement?.cpu_affinity ?? "none"],
+      [
+        "loop counts",
+        Object.keys(data.measurement?.loops ?? {}).length
+          ? Object.entries(data.measurement!.loops)
+              .map(([id, l]) => `${id}: fixed (${l.sha256.slice(0, 12)}, ${l.benchmarks.length} benchmarks)`)
+              .join("; ")
+          : "calibrated by pyperf in this run",
+      ],
     ]),
     h("h3", {}, "Machine"),
     facts([...Object.entries(machine), ...Object.entries(toolchains)]),
@@ -424,6 +444,7 @@ export function methodology(repository: string): HTMLElement {
   const points = [
     "Lower elapsed time is better. speed-up = baseline time / candidate time; 2.00× faster means half the time.",
     "The estimator is the median of all pyperf values (warmups excluded). Aggregates are the geometric mean of per-benchmark speed-ups over the benchmarks both runtimes passed, and are withheld below a configured minimum.",
+    "Each per-benchmark ratio is screened with a Welch t-test (95 %), adapted from faster-cpython/bench_runner; non-significant differences stay in the aggregate but are labelled. Values from separate processes are not fully independent, so this is a screen, not a calibrated probability.",
     "Ratios are only computed inside one job on one machine. x86-64 and ARM64 timings are never ranked against each other.",
     "GitHub-hosted runners are shared, heterogeneous virtual machines with uncontrolled frequencies. Treat figures as indicative; smoke runs (pyperf --fast) are exploratory.",
     "PyPy and GraalPy need warm-up. pyperf applies its JIT settings, but steady state is not independently verified; short runs may understate or misstate peak performance.",

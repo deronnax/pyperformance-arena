@@ -23,6 +23,7 @@ export interface RunIndex {
   cpu_model: string | null;
   suite_version: string;
   selection_id: string;
+  measurement_id: string;
   has_comparison: boolean;
   results_path: string;
   comparisons_path: string;
@@ -46,6 +47,7 @@ export interface HistorySeries {
   machine_id: string;
   mode: string;
   selection_id: string;
+  measurement_id: string;
   runtime_id: string;
   baseline_id: string;
   points: HistoryPoint[];
@@ -129,6 +131,10 @@ export interface ResultSet {
     pyperf_args: string[];
     timeout_seconds: number;
   };
+  measurement?: {
+    cpu_affinity: string | null;
+    loops: Record<string, { sha256: string; benchmarks: string[] }>;
+  };
   runtimes: Runtime[];
   results: Result[];
 }
@@ -141,6 +147,7 @@ export interface Row {
   speedup: number | null;
   excluded_reason: string | null;
   unstable: boolean;
+  significant: boolean | null;
 }
 
 export interface Pair {
@@ -153,6 +160,7 @@ export interface Pair {
   min_speedup: number | null;
   max_speedup: number | null;
   unstable_count: number;
+  not_significant_count: number;
   rows: Row[];
 }
 

@@ -134,3 +134,47 @@ def test_history_accumulates_matching_runs():
     second = result_set(run_id="second", created_at_utc="2000-01-08T00:00:00Z")
     [series] = history([second, result_set()], THRESHOLDS)
     assert [p["run_id"] for p in series["points"]] == ["test-run-x86_64", "second"]
+
+
+def with_values(data, runtime_id, benchmark, values):
+    replace(data, runtime_id, benchmark, runs=[{"loops": 1, "warmups": [], "values": values}])
+
+
+def test_significance_screen():
+    data = result_set()
+    with_values(data, "cpython-default", "alpha", [2.0, 2.1, 1.9, 2.0, 2.05])
+    with_values(data, "pypy-test", "alpha", [1.0, 1.1, 0.9, 1.0, 1.05])
+    with_values(data, "cpython-default", "beta", [2.0, 2.5, 1.5, 2.2, 1.8])
+    with_values(data, "pypy-test", "beta", [2.1, 2.4, 1.6, 2.3, 1.7])
+    assert row(data, "alpha")["significant"] is True
+    assert row(data, "beta")["significant"] is False
+    assert pair(data)["not_significant_count"] == 1
+    # Too few values: no verdict rather than a guess; never on excluded rows.
+    with_values(data, "pypy-test", "beta", [2.0, 2.1])
+    assert row(data, "beta")["significant"] is None
+    assert row(data, "gamma")["significant"] is None
+
+
+def test_welch_matches_pyperf_on_equal_sizes_and_accepts_unequal_ones():
+    from pyperf._utils import is_significant
+
+    from runner.compare import welch_significant
+
+    cases = [
+        ([2.0, 2.1, 1.9, 2.0, 2.05], [1.0, 1.1, 0.9, 1.0, 1.05]),
+        ([2.0, 2.5, 1.5, 2.2, 1.8], [2.1, 2.4, 1.6, 2.3, 1.7]),
+        ([1.0, 1.02, 0.98, 1.01], [1.05, 1.07, 1.03, 1.06]),
+    ]
+    for a, b in cases:
+        assert welch_significant(a, b) == is_significant(a, b)[0]
+    assert welch_significant([2.0, 2.1, 1.9, 2.0], [1.0, 1.1, 0.9, 1.0, 1.05, 0.95, 1.0])
+    assert not welch_significant([1.0, 1.0, 1.0, 1.0], [1.0, 1.0, 1.0, 1.0, 1.0])
+
+
+def test_fixed_loops_never_share_a_history_line_with_calibrated_runs():
+    first, second = result_set(), result_set(run_id="second")
+    second["measurement"] = {"cpu_affinity": None, "loops": {"pypy-test": {"sha256": "a" * 64,
+                             "benchmarks": ["alpha"]}}}  # fmt: skip
+    assert series_differences(first, second) == ["measurement"]
+    second["measurement"] = {"cpu_affinity": None, "loops": {}}
+    assert series_differences(first, second) == []

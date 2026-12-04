@@ -83,6 +83,8 @@ def parse_pyperf(path: Path) -> list[dict[str, Any]]:
                 "loops": run.get_total_loops(),
                 "warmups": [value for _, value in run.warmups],
                 "values": list(run.values),
+                # Peak RSS of the worker process in bytes, as bench_runner reads it.
+                "mem_max_rss": run.get_metadata().get("mem_max_rss"),
             }
             for run in bench.get_runs()
         ]
@@ -190,6 +192,7 @@ def collect(config: Config, work: Path, data: Path) -> Path:
         "reliability": state["reliability"],
         "machine": state["machine"],
         "suite": {**suite, "benchmark_sources": sources},
+        "measurement": _public_measurement(state.get("measurement")),
         "runtimes": runtimes,
         "results": results,
     }
@@ -197,6 +200,44 @@ def collect(config: Config, work: Path, data: Path) -> Path:
     path = data / "results" / f"{run_id}.json"
     write_json(path, result_set)
     return path
+
+
+def _public_measurement(measurement: dict[str, Any] | None) -> dict[str, Any]:
+    """Drop host paths; keep what identifies the settings."""
+    measurement = measurement or {"cpu_affinity": None, "loops": {}}
+    return {
+        "cpu_affinity": measurement["cpu_affinity"],
+        "loops": {
+            runtime_id: {"sha256": entry["sha256"], "benchmarks": entry["benchmarks"]}
+            for runtime_id, entry in measurement["loops"].items()
+        },
+    }
+
+
+def export_loops(data: Path, run_id: str, out: Path) -> list[Path]:
+    """Write one --same-loops reference file per runtime from a stored run's raw pyperf files."""
+    import pyperf
+
+    result_set = read_json(data / "results" / f"{run_id}.json")
+    if result_set["reliability"] == "exploratory" or result_set["mode"] == "custom":
+        raise ValueError("loop references must come from a non-exploratory run")
+    written = []
+    for runtime in result_set["runtimes"]:
+        paths = sorted(
+            {
+                r["raw_result_path"]
+                for r in result_set["results"]
+                if r["runtime_id"] == runtime["id"] and r["status"] == "passed"
+            }
+        )
+        benchmarks = [b for p in paths for b in pyperf.BenchmarkSuite.load(str(data / p))]
+        if not benchmarks:
+            continue
+        out.mkdir(parents=True, exist_ok=True)
+        target = out / f"{runtime['id']}.json"
+        pyperf.BenchmarkSuite(benchmarks).dump(str(target), replace=True)
+        written.append(target)
+    return written
 
 
 def _check_provenance(parsed: list[dict[str, Any]], interpreter: str, suite_version: str) -> None:

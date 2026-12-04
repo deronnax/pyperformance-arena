@@ -68,9 +68,9 @@ part of every history series key, so dedicated results cannot silently join host
    the workflow. Update deliberately, and treat a kernel or compiler update as a new baseline
    (change `ARENA_MACHINE_ID`, e.g. `hx99g-2`).
 2. **Stability.** Disable turbo/boost and SMT in firmware or via sysfs; set the `performance`
-   governor; reserve cores with `isolcpus`, `nohz_full`, `rcu_nocbs`; pass `--affinity`
-   (needs a small addition to `runner/execute.py`). `sudo python -m pyperf system tune` is
-   acceptable on this host only; record `pyperf system show` in the machine metadata.
+   governor; reserve cores with `isolcpus`, `nohz_full`, `rcu_nocbs`, and set
+   `ARENA_CPU_AFFINITY` to them. `sudo python -m pyperf system tune` is acceptable on this host
+   only; record `pyperf system show` in the machine metadata (not implemented).
 3. **Temperature.** Log `sensors` output before and after every benchmark, reject runs that
    throttle, and add a cool-down. Not implemented.
 4. **Calibration.** Run CPython default against itself repeatedly (A/A). Publish the observed
@@ -79,7 +79,9 @@ part of every history series key, so dedicated results cannot silently join host
 5. **Registration.** Register an ephemeral self-hosted runner with a unique label, restricted to
    this repository. Set in its environment:
    `ARENA_RUNNER_CLASS=dedicated`, `ARENA_RUNNER_LABEL=hx99g`, `ARENA_MACHINE_ID=hx99g-1`.
-6. **Workflow.** Add a separate job (`runs-on: [self-hosted, hx99g]`) with
+6. **Fixed loop counts.** After a first full run on the host, export references with
+   `python -m runner loops` and set `ARENA_LOOPS_DIR` (see `bench-runner.md`).
+7. **Workflow.** Add a separate job (`runs-on: [self-hosted, hx99g]`) with
    `workflow_dispatch`/`schedule` triggers only.
 
 **Security.** A self-hosted runner on a public repository can be made to execute arbitrary code

@@ -7,6 +7,8 @@ State is rewritten after every step: a killed job still yields an honest result.
 
 from __future__ import annotations
 
+import hashlib
+import os
 import re
 import shutil
 import subprocess
@@ -74,6 +76,30 @@ def requested_runtimes(
             reason = None  # every cohort needs its own baseline
         plan[adapter.id] = reason
     return plan
+
+
+def measurement_settings(runtime_ids: list[str]) -> dict[str, Any]:
+    """Host-level settings borrowed from faster-cpython/bench_runner, for dedicated runners.
+
+    ARENA_CPU_AFFINITY: CPU list passed to pyperformance --affinity (e.g. isolated cores).
+    ARENA_LOOPS_DIR: directory of <runtime_id>.json files passed to --same-loops, so that
+    loop counts are fixed instead of recalibrated on every run. Absent files mean calibration.
+    Both are unset on shared hosted runners.
+    """
+    loops: dict[str, Any] = {}
+    directory = os.environ.get("ARENA_LOOPS_DIR")
+    if directory:
+        from pyperformance.run import get_loops_from_file
+
+        for runtime_id in runtime_ids:
+            path = Path(directory).resolve() / f"{runtime_id}.json"
+            if path.is_file():
+                loops[runtime_id] = {
+                    "path": str(path),
+                    "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                    "benchmarks": sorted(get_loops_from_file(str(path))),
+                }
+    return {"cpu_affinity": os.environ.get("ARENA_CPU_AFFINITY") or None, "loops": loops}
 
 
 def validate_selection(benchmarks: list[str]) -> None:
@@ -145,6 +171,7 @@ def run(
             }
             for adapter in adapters
         ],
+        "measurement": measurement_settings([a.id for a in adapters]),
         "jobs": [],
     }
     records = {record["id"]: record for record in state["runtimes"]}
@@ -188,6 +215,11 @@ def run(
                 *selection["pyperf_args"],
                 "--output", str(output),
             ]  # fmt: skip
+            measurement = state["measurement"]
+            if measurement["cpu_affinity"]:
+                cmd += ["--affinity", measurement["cpu_affinity"]]
+            if adapter.id in measurement["loops"]:
+                cmd += ["--same-loops", measurement["loops"][adapter.id]["path"]]
             print(f"running {benchmark} on {adapter.id}", flush=True)
             started = time.monotonic()
             code, timed_out = run_logged(

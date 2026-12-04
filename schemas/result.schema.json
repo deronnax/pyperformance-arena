@@ -404,6 +404,43 @@
           }
         }
       }
+    },
+    "measurement": {
+      "type": "object",
+      "required": [
+        "cpu_affinity",
+        "loops"
+      ],
+      "properties": {
+        "cpu_affinity": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "loops": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "sha256",
+              "benchmarks"
+            ],
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "benchmarks": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

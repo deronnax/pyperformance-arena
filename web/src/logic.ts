@@ -138,11 +138,20 @@ export function historyFor(series: HistorySeries[], run: RunIndex): HistorySerie
       s.runner_label === run.runner_label &&
       s.machine_id === run.machine_id &&
       s.mode === run.mode &&
-      s.selection_id === run.selection_id,
+      s.selection_id === run.selection_id &&
+      s.measurement_id === run.measurement_id,
   );
 }
 
 /** Position of a ratio on a symmetric log axis: -1 … 0 (parity) … +1. */
+/** Qualifier for a per-benchmark ratio: unstable dispersion or a non-significant difference. */
+export function rowNote(row: { unstable: boolean; significant: boolean | null }): string {
+  const notes = [];
+  if (row.significant === false) notes.push("not significant");
+  if (row.unstable) notes.push("unstable");
+  return notes.join(", ");
+}
+
 export function logPosition(speedup: number, extent: number): number {
   return Math.log2(speedup) / Math.log2(extent);
 }

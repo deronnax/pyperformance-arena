@@ -6,6 +6,7 @@ speedup = baseline_time / candidate_time; above 1 the candidate is faster.
 from __future__ import annotations
 
 import math
+import statistics
 from collections import Counter
 from typing import Any
 
@@ -35,11 +36,55 @@ def geometric_mean(ratios: list[float]) -> float:
     return math.exp(math.fsum(map(math.log, ratios)) / len(ratios))
 
 
+def measurement_id(result_set: dict[str, Any]) -> str:
+    """Affinity and fixed-loop references; older result sets have neither."""
+    measurement = result_set.get("measurement") or {}
+    loops = measurement.get("loops") or {}
+    fixed = ",".join(f"{k}:{v['sha256'][:12]}" for k, v in sorted(loops.items()))
+    return f"affinity={measurement.get('cpu_affinity')};loops={fixed or 'calibrated'}"
+
+
 def series_differences(a: dict[str, Any], b: dict[str, Any]) -> list[str]:
     """Why two result sets must not be put on the same history line."""
     differences = [f for f in COHORT_FIELDS if a[f] != b[f]]
     differences += [f"suite.{f}" for f in SUITE_FIELDS if a["suite"][f] != b["suite"][f]]
+    if measurement_id(a) != measurement_id(b):
+        differences.append("measurement")
     return differences
+
+
+def values(result: dict[str, Any]) -> list[float]:
+    return [v for run in result["runs"] for v in run["values"]]
+
+
+def welch_significant(a: list[float], b: list[float]) -> bool:
+    """Two-sided Welch t-test at 95 %, using pyperf's critical values.
+
+    bench_runner uses pyperf's pooled test, which requires equal sample sizes; runtimes here
+    produce different numbers of values (pyperf uses other settings for JIT runtimes). With equal
+    sizes the statistic is the same, and the Welch degrees of freedom are never higher.
+    """
+    from pyperf._utils import tdist95conf_level
+
+    mean_a, mean_b = statistics.fmean(a), statistics.fmean(b)
+    var_a, var_b = statistics.variance(a) / len(a), statistics.variance(b) / len(b)
+    if var_a + var_b == 0:
+        return mean_a != mean_b
+    t = (mean_a - mean_b) / math.sqrt(var_a + var_b)
+    df = (var_a + var_b) ** 2 / (var_a**2 / (len(a) - 1) + var_b**2 / (len(b) - 1))
+    return abs(t) >= tdist95conf_level(math.floor(df))
+
+
+def significance(base: dict[str, Any], cand: dict[str, Any]) -> bool | None:
+    """Per-benchmark significance screen; None when either side has 3 values or fewer.
+
+    Values from separate worker processes are not fully independent, so this is a screen,
+    not a calibrated probability.
+    """
+    a, b = values(base), values(cand)
+    if len(a) <= 3 or len(b) <= 3:
+        return None
+    return welch_significant(a, b)
 
 
 def workload_mismatch(
@@ -116,6 +161,7 @@ def compare_pair(
             "speedup": None,
             "excluded_reason": None,
             "unstable": False,
+            "significant": None,
         }
         if row["baseline_status"] != "passed":
             row["excluded_reason"] = f"baseline {row['baseline_status']}"
@@ -126,6 +172,7 @@ def compare_pair(
         if row["excluded_reason"] is None:
             row["speedup"] = speedup(base["median"], cand["median"])
             row["unstable"] = is_unstable(base, limit) or is_unstable(cand, limit)
+            row["significant"] = significance(base, cand)
             unstable += row["unstable"]
             ratios.append(row["speedup"])
         rows.append(row)
@@ -151,6 +198,7 @@ def compare_pair(
         "min_speedup": min(ratios, default=None),
         "max_speedup": max(ratios, default=None),
         "unstable_count": unstable,
+        "not_significant_count": sum(r["significant"] is False for r in rows),
         "rows": rows,
     }
 
@@ -195,6 +243,7 @@ def history(result_sets: list[dict[str, Any]], thresholds: dict[str, Any]) -> li
                 entry = {
                     **{f: result_set[f] for f in COHORT_FIELDS},
                     "selection_id": result_set["suite"]["selection_id"],
+                    "measurement_id": measurement_id(result_set),
                     "runtime_id": runtime["id"],
                     "baseline_id": BASELINE_ID,
                     "points": [point],

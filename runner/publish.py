@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from . import BASELINE_ID, SCHEMA_VERSION
-from .compare import compare_result_set, history
+from .compare import compare_result_set, history, measurement_id
 from .config import Config
 from .util import read_json, utc_now, write_json
 from .validate import validate_result_set
@@ -75,6 +75,7 @@ def aggregate(config: Config, data: Path) -> dict[str, Any]:
                 "cpu_model": result_set["machine"]["cpu_model"],
                 "suite_version": result_set["suite"]["version"],
                 "selection_id": result_set["suite"]["selection_id"],
+                "measurement_id": measurement_id(result_set),
                 "has_comparison": any(
                     p["baseline"] == BASELINE_ID and p["aggregate_speedup"] is not None
                     for p in comparisons["pairs"]

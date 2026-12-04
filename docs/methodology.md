@@ -36,6 +36,11 @@ suite. A selection is identified by a hash of the suite version, benchmark list 
   MAD, per-process values and warmups are kept, as is the raw pyperf JSON.
 * `speed-up = baseline median / candidate median`. "2.00× faster" means half the elapsed time.
 * A measurement is flagged unstable when stdev / mean exceeds 10 %.
+* Each per-benchmark ratio is screened with a two-sided Welch t-test at 95 % (pyperf's critical
+  values). faster-cpython/bench_runner uses pyperf's pooled test, which needs equal sample sizes;
+  runtimes here produce different numbers of values. A difference that fails it is labelled "not significant" but stays
+  in the aggregate. Values from different worker processes are not fully independent, so this is
+  a screen, not a calibrated probability. No test is run with 3 values or fewer on either side.
 * The aggregate is the **geometric mean** of per-benchmark speed-ups over the benchmarks that
   both runtimes passed with identical benchmark source, unit and `inner_loops`.
 * It is withheld ("insufficient data") below 5 common benchmarks or below 50 % of the selection

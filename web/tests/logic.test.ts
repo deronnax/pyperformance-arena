@@ -9,6 +9,7 @@ import {
   historyFor,
   logPosition,
   ratioLabel,
+  rowNote,
   resolveSelection,
   statusOf,
 } from "../src/logic.ts";
@@ -27,6 +28,7 @@ const run = (run_id: string, over: Partial<RunIndex> = {}): RunIndex =>
     os: "o",
     mode: "smoke",
     selection_id: "s",
+    measurement_id: "m",
     has_comparison: true,
     ...over,
   }) as RunIndex;
@@ -48,6 +50,11 @@ describe("ratios", () => {
   it("formats units", () => {
     expect(formatTime(0.0064, "second")).toBe("6.40 ms");
     expect(formatTime(2.5e-7, "second")).toBe("250 ns");
+  });
+  it("labels significance and stability", () => {
+    expect(rowNote({ unstable: false, significant: true })).toBe("");
+    expect(rowNote({ unstable: false, significant: null })).toBe("");
+    expect(rowNote({ unstable: true, significant: false })).toBe("not significant, unstable");
   });
   it("is symmetric on the log axis", () => {
     expect(logPosition(1, 4)).toBe(0);
@@ -97,7 +104,7 @@ describe("selection and filtering", () => {
   });
   it("only joins history with the same cohort and selection", () => {
     const series = (over: Partial<HistorySeries>) => ({ ...run("x"), ...over }) as unknown as HistorySeries;
-    const all = [series({}), series({ architecture: "aarch64" }), series({ selection_id: "t" }), series({ machine_id: "hx99g" })];
+    const all = [series({}), series({ architecture: "aarch64" }), series({ selection_id: "t" }), series({ machine_id: "hx99g" }), series({ measurement_id: "fixed" })];
     expect(historyFor(all, run("x"))).toEqual([all[0]]);
   });
 });
