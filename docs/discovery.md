@@ -20,10 +20,13 @@
 
 ## Exercised
 
+The local runs were made while the laptop carried other heavy work: **all their timings are void**
+and none are published. Only the functional outcomes below are retained.
+
 | What | Where | Outcome |
 |---|---|---|
 | `smoke`: CPython default, PyPy, GraalPy | Linux ARM64 container on an Apple laptop | 30/30 passed |
-| CPython `pgo`, `lto`, `pgo-lto` build and flag verification | same | all built and verified |
+| CPython `pgo`, `lto`, `pgo-lto` build and flag verification | same | all built and verified; benchmark run cancelled before completion |
 | PyPy and GraalPy x86-64 download, checksum, sanity check | x86-64 container under emulation | passed; **nothing timed** |
 | `publish-results.sh` | throwaway local bare repository | publish, re-publish, reject corrupt data, append |
 | Dashboard, empty and with data | headless Chromium | no page errors |
@@ -32,7 +35,7 @@
 
 * GraalPy `richards` passed in one local run and **failed in another**:
   pyperf reported `failed to calibrate the number of warmups`, then `Benchmark died`.
-  It is intermittent and recorded as `failed`.
+  It was seen on a loaded machine, so the cause is not established.
 
 ## Not verified
 
