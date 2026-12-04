@@ -1,0 +1,6837 @@
+{
+ "schema_version": 1,
+ "run_id": "47361922306-1-x86_64",
+ "created_at_utc": "2026-12-04T15:11:40Z",
+ "finished_at_utc": "2026-12-04T15:28:22Z",
+ "collected_at_utc": "2026-12-04T15:28:22Z",
+ "complete": true,
+ "source": "github-hosted-actions",
+ "runner_class": "github-hosted-shared",
+ "runner_label": "ubuntu-24.04",
+ "machine_id": "github-hosted-shared:ubuntu-24.04",
+ "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/47361922306/attempts/1",
+ "project_revision": "9ab77de25ee12d3584622b322f55826e442b2d06",
+ "architecture": "x86_64",
+ "mode": "smoke",
+ "reliability": "exploratory",
+ "machine": {
+  "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+  "logical_cpus": 4,
+  "memory_kib": 16078388,
+  "kernel": "7.0.0-1018-aws",
+  "os": "Ubuntu 24.04.5 LTS",
+  "frequency_governor": null,
+  "runner_image": "ubuntu24",
+  "runner_image_version": "20261129.29.1",
+  "toolchains": {
+   "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+   "ld": "GNU ld (GNU Binutils for Ubuntu) 2.42",
+   "host_python": "3.12.3"
+  }
+ },
+ "suite": {
+  "name": "pyperformance",
+  "version": "1.14.0",
+  "revision": "2ab96f98f98274d07ebfdfd66e4f021723179706",
+  "pyperf_version": "2.10.0",
+  "selection_id": "smoke-4e4a6c9810d2",
+  "benchmarks": [
+   "nbody",
+   "float",
+   "fannkuch",
+   "spectral_norm",
+   "richards",
+   "deltablue",
+   "json_loads",
+   "pidigits",
+   "chaos",
+   "go"
+  ],
+  "pyperf_args": [
+   "--fast"
+  ],
+  "timeout_seconds": 600,
+  "benchmark_sources": {
+   "nbody": "9339f794518ef7c4c6ac488af69272b7df251673d0c2d7945c96f25773b4abdb",
+   "float": "c8de419e3c0a5f83bb058f4ebe973c211780cf1246a7c912dee0d06c9ecb1b4f",
+   "fannkuch": "97465b2b39b5c3325661e0bb2e902f565bb21235903bff3c7bf29ddf6103a430",
+   "spectral_norm": "1468b0f831cb96be9840982385d7f74abaf00b7efae86e33cc135a809efe5522",
+   "richards": "26d896550bffd5e59ee30b8f6613a8f679db66ce4713d615345733c479e4c0c2",
+   "deltablue": "8299e68a2d8a5c347a66be9fe994cb8bd3ad9c242674d5f3a308822e1df398d5",
+   "json_loads": "7e777dcd0391d4390c25ac8686502ef79023efcc2deeab1f5adaed5cb9d2d05c",
+   "pidigits": "3498bc9b3aa386889e8c5400302bb110ae027229a5cbf9fe6d8a9bc8bbd44e70",
+   "chaos": "2909f041ad4ed4e2e995f7da8a98d19196f6f3838368c252e3a9da0487304351",
+   "go": "75882d2cb9675dafdd4ce35fc73dfbd8a2b3ce93c5d827a4c8379297c836c883"
+  }
+ },
+ "runtimes": [
+  {
+   "id": "cpython-default",
+   "interpreter": "cpython",
+   "build_variant": "default",
+   "build_label": "default",
+   "pinned_version": "3.14.10",
+   "interpreter_revision": "v3.14.10 (b703b2c5e704341d61e367b9b940b77ed11dded0)",
+   "distribution": "built-from-source",
+   "source_url": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+   "source_sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+   "build_flags": [],
+   "build_description": "Release build from the pinned source tarball.",
+   "warmup_note": null,
+   "homepage": "https://github.com/python/cpython",
+   "status": "ready",
+   "error": null,
+   "implementation": "cpython",
+   "implementation_version": "3.14.10",
+   "python_language_version": "3.14.10",
+   "version_string": "3.14.10 (main, Dec  4 2026, 15:12:54) [GCC 13.3.0]",
+   "compiler": "GCC 13.3.0",
+   "config_args": "'--prefix=/home/runner/work/_temp/work/runtimes/cpython-default'",
+   "cflags": "-fno-strict-overflow -Wsign-compare -DNDEBUG -g -O3 -Wall",
+   "ldflags": "",
+   "pydebug": false,
+   "benchmark_packages": [
+    "packaging==26.4",
+    "pip==26.2.2",
+    "psutil==7.2.2",
+    "pyperf==2.10.0",
+    "setuptools==84.2.1",
+    "wheel==0.48.0"
+   ],
+   "install_log_path": "raw/47361922306-1-x86_64/cpython-default/install.log"
+  },
+  {
+   "id": "cpython-pgo",
+   "interpreter": "cpython",
+   "build_variant": "pgo",
+   "build_label": "PGO",
+   "pinned_version": "3.14.10",
+   "interpreter_revision": "v3.14.10 (b703b2c5e704341d61e367b9b940b77ed11dded0)",
+   "distribution": "built-from-source",
+   "source_url": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+   "source_sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+   "build_flags": [
+    "--enable-optimizations"
+   ],
+   "build_description": "Release build from the pinned source tarball.",
+   "warmup_note": null,
+   "homepage": "https://github.com/python/cpython",
+   "status": "skipped",
+   "error": "expensive build variant not requested for this run",
+   "install_log_path": null
+  },
+  {
+   "id": "cpython-lto",
+   "interpreter": "cpython",
+   "build_variant": "lto",
+   "build_label": "LTO",
+   "pinned_version": "3.14.10",
+   "interpreter_revision": "v3.14.10 (b703b2c5e704341d61e367b9b940b77ed11dded0)",
+   "distribution": "built-from-source",
+   "source_url": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+   "source_sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+   "build_flags": [
+    "--with-lto"
+   ],
+   "build_description": "Release build from the pinned source tarball.",
+   "warmup_note": null,
+   "homepage": "https://github.com/python/cpython",
+   "status": "skipped",
+   "error": "expensive build variant not requested for this run",
+   "install_log_path": null
+  },
+  {
+   "id": "cpython-pgo-lto",
+   "interpreter": "cpython",
+   "build_variant": "pgo-lto",
+   "build_label": "PGO + LTO",
+   "pinned_version": "3.14.10",
+   "interpreter_revision": "v3.14.10 (b703b2c5e704341d61e367b9b940b77ed11dded0)",
+   "distribution": "built-from-source",
+   "source_url": "https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tar.xz",
+   "source_sha256": "de414a57119abef52784d8993e341d53aed635fc2b05c2607d9f98a2c5b72032",
+   "build_flags": [
+    "--enable-optimizations",
+    "--with-lto"
+   ],
+   "build_description": "Release build from the pinned source tarball.",
+   "warmup_note": null,
+   "homepage": "https://github.com/python/cpython",
+   "status": "skipped",
+   "error": "expensive build variant not requested for this run",
+   "install_log_path": null
+  },
+  {
+   "id": "pypy-official-jit",
+   "interpreter": "pypy",
+   "build_variant": "official-jit",
+   "build_label": "official-jit",
+   "pinned_version": "8.1.1",
+   "interpreter_revision": "pypy3.12-v8.1.1",
+   "distribution": "official-prebuilt",
+   "source_url": "https://downloads.python.org/pypy/pypy3.12-v8.1.1-linux64.tar.gz",
+   "source_sha256": "19c877d8afcdf15bd7a05cb757ed7a8ad78a2f974cbbef942c3fc7b1c8586b99",
+   "build_flags": [],
+   "build_description": "Official PyPy portable binary release with the tracing JIT; not built by this project.",
+   "warmup_note": "pyperf detects the JIT and uses its JIT settings (fewer processes, calibrated warmups). Steady state is not independently verified.",
+   "homepage": "https://www.pypy.org/",
+   "status": "ready",
+   "error": null,
+   "implementation": "pypy",
+   "implementation_version": "8.1.1",
+   "python_language_version": "3.12.15",
+   "version_string": "3.12.15 (332f95ac5277, Dec 03 2026, 09:59:46) [PyPy 8.1.1 with GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+   "compiler": "",
+   "config_args": null,
+   "cflags": "-DNDEBUG -O2",
+   "ldflags": null,
+   "pydebug": false,
+   "benchmark_packages": [
+    "cffi==2.1.0",
+    "greenlet==0.4.13",
+    "hpy==0.9.1.dev61+g79fb330d",
+    "packaging==26.4",
+    "pip==25.0.1",
+    "psutil==7.2.2",
+    "pyperf==2.10.0",
+    "setuptools==84.2.1",
+    "wheel==0.48.0"
+   ],
+   "install_log_path": "raw/47361922306-1-x86_64/pypy-official-jit/install.log"
+  },
+  {
+   "id": "graalpy-native-community",
+   "interpreter": "graalpy",
+   "build_variant": "native-community",
+   "build_label": "native-community",
+   "pinned_version": "25.6.5",
+   "interpreter_revision": "graal-25.6.5",
+   "distribution": "official-prebuilt",
+   "source_url": "https://github.com/oracle/graalpython/releases/download/graal-25.6.5/graalpy3.13-community-25.6.5-linux-amd64.tar.gz",
+   "source_sha256": "9c9d68730d4e6de5f5e96acddab6f0625b6534026a128ee72a1d5cfe59621520",
+   "build_flags": [],
+   "build_description": "Official GraalPy Community Edition native standalone (Native Image launcher, Graal JIT); not built by this project. The JVM standalone is not part of this release.",
+   "warmup_note": "pyperf treats GraalPy as a JIT runtime. Peak performance may not be reached, especially with fast settings.",
+   "homepage": "https://github.com/oracle/graalpython",
+   "status": "ready",
+   "error": null,
+   "implementation": "graalpy",
+   "implementation_version": "25.6.5",
+   "python_language_version": "3.13.14",
+   "version_string": "3.13.14 (Thu Nov 19 17:50:58 UTC 2026) [Graal, GraalVM CE, Java 25.0.5.1 (amd64)]",
+   "compiler": "",
+   "config_args": null,
+   "cflags": "-DNDEBUG -D_GNU_SOURCE=1",
+   "ldflags": null,
+   "pydebug": false,
+   "benchmark_packages": [
+    "pip==26.1.2",
+    "psutil==7.2.2",
+    "pyperf==2.10.0",
+    "setuptools==84.2.1",
+    "wheel==0.43.0"
+   ],
+   "install_log_path": "raw/47361922306-1-x86_64/graalpy-native-community/install.log"
+  }
+ ],
+ "results": [
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "nbody",
+   "status": "passed",
+   "error": null,
+   "name": "nbody",
+   "unit": "second",
+   "median": 0.0664537097499931,
+   "mean": 0.06671613307499484,
+   "stdev": 0.0010043536590711665,
+   "mad": 0.0005581327500152611,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 2,
+     "warmups": [
+      0.06899997000004987,
+      0.06932512949998682,
+      0.069899716000009,
+      0.07007389550000198
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06684716799998114
+     ],
+     "values": [
+      0.06702108950000252,
+      0.06637694649998593
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06633932399998343
+     ],
+     "values": [
+      0.06638669599999503,
+      0.06630102649998548
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06668127000000368
+     ],
+     "values": [
+      0.06652072349999116,
+      0.06715335799998456
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06768552799999838
+     ],
+     "values": [
+      0.06728372349999745,
+      0.0670025955000142
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06566756700001974
+     ],
+     "values": [
+      0.0666133584999784,
+      0.06597718149998855
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06599364800001695
+     ],
+     "values": [
+      0.0659385195000084,
+      0.06530034249999517
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.0660507755000026
+     ],
+     "values": [
+      0.06614347999999381,
+      0.06618827249999981
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06821435399999132
+     ],
+     "values": [
+      0.06798567500001695,
+      0.06776131699999155
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06847180299999422
+     ],
+     "values": [
+      0.06819761449997941,
+      0.06921922299997618
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06589709200000016
+     ],
+     "values": [
+      0.06535417050000092,
+      0.06559734800001138
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 2,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 12.6,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/nbody.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/nbody.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "float",
+   "status": "passed",
+   "error": null,
+   "name": "float",
+   "unit": "second",
+   "median": 0.05665764124999839,
+   "mean": 0.05669428340000167,
+   "stdev": 0.0009324918963276744,
+   "mad": 0.0006812537500024973,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 2,
+     "warmups": [
+      0.0560175819999813,
+      0.05723931100001778,
+      0.05341410449997852,
+      0.05546281100001238
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.05535236500000451
+     ],
+     "values": [
+      0.057026885499993796,
+      0.05557803849998777
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.05523198599999546
+     ],
+     "values": [
+      0.05747172700000647,
+      0.055990631000014446
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.055253165999999965
+     ],
+     "values": [
+      0.05717905099999143,
+      0.055703030500012574
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.05624473750000902
+     ],
+     "values": [
+      0.058229837499993664,
+      0.05596957200000929
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.05665617899998665
+     ],
+     "values": [
+      0.058132585999999264,
+      0.05651903099999345
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.056027644500005636
+     ],
+     "values": [
+      0.05733207950001429,
+      0.055477859500001614
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.05507853399998908
+     ],
+     "values": [
+      0.05642089149998242,
+      0.058257999500000324
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.05684348449997856
+     ],
+     "values": [
+      0.057214490999996315,
+      0.055996309500017105
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.055460350000004155
+     ],
+     "values": [
+      0.056796251500003336,
+      0.05539205200000197
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.055839633999994476
+     ],
+     "values": [
+      0.05729733999999098,
+      0.05590000400002282
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 2,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 6.1,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/float.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/float.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "fannkuch",
+   "status": "passed",
+   "error": null,
+   "name": "fannkuch",
+   "unit": "second",
+   "median": 0.28739382899999555,
+   "mean": 0.28728683410000144,
+   "stdev": 0.0028022379521810796,
+   "mad": 0.0021803129999966586,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 1,
+     "warmups": [
+      0.28920355900004324,
+      0.2899977749999607,
+      0.28803215800002135
+     ],
+     "values": []
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.28684153400001833
+     ],
+     "values": [
+      0.2874361080000085,
+      0.2885433600000056
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.2995155219999788
+     ],
+     "values": [
+      0.29020555900001455,
+      0.29213096199998745
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.2857518060000075
+     ],
+     "values": [
+      0.28727305099999967,
+      0.28817036800001006
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.28701699399999825
+     ],
+     "values": [
+      0.2873515499999826,
+      0.28764974500001017
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.2889879429999951
+     ],
+     "values": [
+      0.28808966600001895,
+      0.2899182099999962
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.28805655700000443
+     ],
+     "values": [
+      0.2859986639999761,
+      0.2865468500000361
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.2832724989999633
+     ],
+     "values": [
+      0.28381963300000734,
+      0.2825412679999886
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.2838241150000158
+     ],
+     "values": [
+      0.28362568500000407,
+      0.28336947899998677
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.29235221999999794
+     ],
+     "values": [
+      0.29168272499998693,
+      0.29095695600000226
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.28626418400000375
+     ],
+     "values": [
+      0.28486925900000415,
+      0.28555758400000286
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 1,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 11.7,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/fannkuch.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/fannkuch.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "spectral_norm",
+   "status": "passed",
+   "error": null,
+   "name": "spectral_norm",
+   "unit": "second",
+   "median": 0.06645288274999928,
+   "mean": 0.06647984962500005,
+   "stdev": 0.00024147010101075543,
+   "mad": 0.00015658925001105217,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 2,
+     "warmups": [
+      0.06743655200000376,
+      0.06676824350000743,
+      0.06728059049999047,
+      0.06686322600000949
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.0663560529999927
+     ],
+     "values": [
+      0.06643963650000728,
+      0.06624299300000303
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06622999950002395
+     ],
+     "values": [
+      0.06609822499999041,
+      0.06616774799999803
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06657829799999604
+     ],
+     "values": [
+      0.06692045799999846,
+      0.06665900400000169
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06592171599999119
+     ],
+     "values": [
+      0.06634599949998687,
+      0.06624894699999118
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06587598599998046
+     ],
+     "values": [
+      0.06696016699999063,
+      0.06632745250001904
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06635500550001439
+     ],
+     "values": [
+      0.06655371150000633,
+      0.06646612899999127
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06668699900001229
+     ],
+     "values": [
+      0.0666705904999958,
+      0.06684243700001957
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.066513260000022
+     ],
+     "values": [
+      0.06648517850001667,
+      0.06652083149998589
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06678273950001312
+     ],
+     "values": [
+      0.06630240749998961,
+      0.06631957700000157
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.06630428400001165
+     ],
+     "values": [
+      0.06640991349999581,
+      0.06661558600001172
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 2,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 6.7,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/spectral_norm.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/spectral_norm.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "richards",
+   "status": "passed",
+   "error": null,
+   "name": "richards",
+   "unit": "second",
+   "median": 0.03216908937498886,
+   "mean": 0.03217161832500324,
+   "stdev": 0.00016195041905522865,
+   "mad": 8.505924998303271e-05,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 4,
+     "warmups": [
+      0.03240129899995736,
+      0.032175940999991326,
+      0.032090957500003015,
+      0.03211408125000048,
+      0.032165315750006584
+     ],
+     "values": []
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.03224347874999012
+     ],
+     "values": [
+      0.03245678150000231,
+      0.03242316800000822
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.03211119049998956
+     ],
+     "values": [
+      0.03205439750001915,
+      0.03210021350000147
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.03235815625001237
+     ],
+     "values": [
+      0.03237509325001042,
+      0.03240483575001463
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.032079201750008224
+     ],
+     "values": [
+      0.031805636499996126,
+      0.031947757000011734
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.03227287125000089
+     ],
+     "values": [
+      0.03210786100001428,
+      0.032139975999996295
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.032420817249999345
+     ],
+     "values": [
+      0.032203350000003184,
+      0.03220328249997806
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.031908725750014355
+     ],
+     "values": [
+      0.03209017599999697,
+      0.03206037050000532
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.03236291499999311
+     ],
+     "values": [
+      0.03222535524997738,
+      0.03208300624999083
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.03226856225001029
+     ],
+     "values": [
+      0.03226752875002603,
+      0.03219820274998142
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.03199904875000925
+     ],
+     "values": [
+      0.03208505400002082,
+      0.03220032050001009
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 4,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 6.6,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/richards.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/richards.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "deltablue",
+   "status": "passed",
+   "error": null,
+   "name": "deltablue",
+   "unit": "second",
+   "median": 0.0021132238203129816,
+   "mean": 0.0021168370781250445,
+   "stdev": 1.644822568924876e-05,
+   "mad": 5.4063515619873215e-06,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 64,
+     "warmups": [
+      0.002330093999944438,
+      0.0021136260000389484,
+      0.002103013750001992,
+      0.002069069374996957,
+      0.002170728250000309,
+      0.0021046848125010342,
+      0.0021156250000000654,
+      0.0020913819062489125,
+      0.0020956462968744205
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0021639174062499933
+     ],
+     "values": [
+      0.0021570811874997986,
+      0.0021438240781250784
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0021264470312498673
+     ],
+     "values": [
+      0.002118716249999153,
+      0.0021128712812501504
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.00212880995312581
+     ],
+     "values": [
+      0.002133114375000744,
+      0.0021175668593738095
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0021234598749995115
+     ],
+     "values": [
+      0.0021101837187504913,
+      0.002094044015624519
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0021164301874989633
+     ],
+     "values": [
+      0.002108969281248818,
+      0.0021130548593752962
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.00211099443750129
+     ],
+     "values": [
+      0.0021159963437504814,
+      0.002118544093750785
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0021122743281249967
+     ],
+     "values": [
+      0.002108964109375222,
+      0.002097676734374332
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0021002180781248825
+     ],
+     "values": [
+      0.002096294578125324,
+      0.0020969186562496134
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0021325277343748894
+     ],
+     "values": [
+      0.0021333190937511404,
+      0.002134377750000027
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.002123448781249593
+     ],
+     "values": [
+      0.002113392781250667,
+      0.0021118315156254397
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 64,
+    "cpu_config": "idle:intel_idle",
+    "load_avg_1min": 1.01,
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 6.9,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/deltablue.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/deltablue.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "json_loads",
+   "status": "passed",
+   "error": null,
+   "name": "json_loads",
+   "unit": "second",
+   "median": 1.869224316406459e-05,
+   "mean": 1.8849912075196153e-05,
+   "stdev": 6.303802557713455e-07,
+   "mad": 1.9049672851934142e-07,
+   "value_count": 20,
+   "inner_loops": 20,
+   "runs": [
+    {
+     "loops": 10240,
+     "warmups": [
+      2.1557100001246e-05,
+      1.8748749999986104e-05,
+      1.8653162500470442e-05,
+      1.878758749995768e-05,
+      1.866761250006732e-05,
+      1.8751734374866657e-05,
+      1.86584234374898e-05,
+      1.869494804687122e-05,
+      1.8635734179683892e-05,
+      1.868847812500629e-05,
+      1.8646375292963312e-05,
+      1.8748307910154693e-05
+     ],
+     "values": []
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.8447883593752935e-05
+     ],
+     "values": [
+      1.839239902343692e-05,
+      1.8339108300780004e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      2.059618798827545e-05
+     ],
+     "values": [
+      2.0590557910160624e-05,
+      2.0589173046869913e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.834336748046672e-05
+     ],
+     "values": [
+      1.835947841796193e-05,
+      1.8392382617193892e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.8491044628898833e-05
+     ],
+     "values": [
+      1.8495306445309722e-05,
+      1.8524165527344928e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.8944827343747582e-05
+     ],
+     "values": [
+      1.8922011425781537e-05,
+      1.8854305175786124e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.8496576269533273e-05
+     ],
+     "values": [
+      1.8515693261722532e-05,
+      1.8577193847657546e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.887061630859721e-05
+     ],
+     "values": [
+      1.884292216797201e-05,
+      1.8876299902348405e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.9030465039071574e-05
+     ],
+     "values": [
+      1.8989711914063623e-05,
+      1.8965233691403684e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.8658072167976324e-05
+     ],
+     "values": [
+      1.8606998730463786e-05,
+      1.8642279980474184e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      1.8794798046872784e-05
+     ],
+     "values": [
+      1.8780813769536663e-05,
+      1.8742206347654998e-05
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 512,
+    "inner_loops": 20,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 8.8,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/json_loads.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/json_loads.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "pidigits",
+   "status": "passed",
+   "error": null,
+   "name": "pidigits",
+   "unit": "second",
+   "median": 0.15245925499999657,
+   "mean": 0.15256719620000467,
+   "stdev": 0.00030633425020899454,
+   "mad": 0.0001376789999767425,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 1,
+     "warmups": [
+      0.15263456800005315,
+      0.1528608369999347,
+      0.1525617309999916
+     ],
+     "values": []
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15310616099998242
+     ],
+     "values": [
+      0.15296656500004246,
+      0.15245890400001372
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15295393500002774
+     ],
+     "values": [
+      0.1526041450000548,
+      0.15274891299998217
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15300206500000968
+     ],
+     "values": [
+      0.15238929200006623,
+      0.15243556400002944
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15269637699998384
+     ],
+     "values": [
+      0.15274320499997884,
+      0.15255791800007046
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15285911599994506
+     ],
+     "values": [
+      0.1523247769999898,
+      0.1521130890000677
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15351754099992831
+     ],
+     "values": [
+      0.15341634899994006,
+      0.1530850780000037
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15276438699993378
+     ],
+     "values": [
+      0.15243930900010128,
+      0.15239353300000857
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15291112499994597
+     ],
+     "values": [
+      0.15239039899995532,
+      0.15222335399994336
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.1536995220000108
+     ],
+     "values": [
+      0.15238613499991516,
+      0.15245960599997943
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.15264534499999627
+     ],
+     "values": [
+      0.15260765400000764,
+      0.1526001349999433
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 1,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 7.3,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/pidigits.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/pidigits.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "chaos",
+   "status": "passed",
+   "error": null,
+   "name": "chaos",
+   "unit": "second",
+   "median": 0.04350297550000448,
+   "mean": 0.043548641287497955,
+   "stdev": 0.0005178900253604668,
+   "mad": 0.00037984899999798927,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 4,
+     "warmups": [
+      0.043639672000040264,
+      0.043096972499995445,
+      0.04309243499997706,
+      0.04290855150000539,
+      0.04298241850000295
+     ],
+     "values": []
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04315648474999989
+     ],
+     "values": [
+      0.04291000474998441,
+      0.04313700725001013
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04404907825002624
+     ],
+     "values": [
+      0.04389937100000907,
+      0.043825304249992314
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04385950099998581
+     ],
+     "values": [
+      0.04388484949998883,
+      0.04377518449999229
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04400268199998436
+     ],
+     "values": [
+      0.04384738699999957,
+      0.04393510674998424
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04336133550000909
+     ],
+     "values": [
+      0.04317733749999775,
+      0.04315888175000282
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04345102374998078
+     ],
+     "values": [
+      0.04323076650001667,
+      0.04322249349999652
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.044459527750007055
+     ],
+     "values": [
+      0.044211399250002614,
+      0.044248134249983195
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04462860325000406
+     ],
+     "values": [
+      0.044357263499989585,
+      0.0442027932500082
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.043396536250014606
+     ],
+     "values": [
+      0.04312515149999285,
+      0.043228134749995206
+     ]
+    },
+    {
+     "loops": 4,
+     "warmups": [
+      0.04298092774999418
+     ],
+     "values": [
+      0.04280299200001991,
+      0.042793262999992976
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 4,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 8.2,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/chaos.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/chaos.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-default",
+   "benchmark": "go",
+   "status": "passed",
+   "error": null,
+   "name": "go",
+   "unit": "second",
+   "median": 0.07978163949996997,
+   "mean": 0.0798211423499879,
+   "stdev": 0.0002880838870387705,
+   "mad": 0.00022050400002626702,
+   "value_count": 20,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 2,
+     "warmups": [
+      0.0800965210000868,
+      0.07973800100000972,
+      0.07992300099999738,
+      0.07946703099992192
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07978340099998604
+     ],
+     "values": [
+      0.07994636349997108,
+      0.07976946199994472
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07979641200006427
+     ],
+     "values": [
+      0.0795051394999291,
+      0.07978407849998348
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07982319749999078
+     ],
+     "values": [
+      0.0800131710000187,
+      0.08018825499993909
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.079437460500003
+     ],
+     "values": [
+      0.07989000800000667,
+      0.07981913050002731
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07952384300006088
+     ],
+     "values": [
+      0.0797132684999724,
+      0.08034856699998727
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07954270199991242
+     ],
+     "values": [
+      0.07957216299996617,
+      0.07971731949999139
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07952191200001835
+     ],
+     "values": [
+      0.08038997549999749,
+      0.08002688149997539
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07956960499996057
+     ],
+     "values": [
+      0.0795972894999295,
+      0.07977920049995646
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07945039949993316
+     ],
+     "values": [
+      0.07942788000002565,
+      0.07947019499999897
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.07932968199997958
+     ],
+     "values": [
+      0.07941061100007119,
+      0.08005388800006585
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "cpython",
+    "python_version": "3.14.10 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 2,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 7.6,
+   "log_path": "raw/47361922306-1-x86_64/cpython-default/go.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/cpython-default/go.pyperf.json"
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "nbody",
+   "name": "nbody",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "float",
+   "name": "float",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "fannkuch",
+   "name": "fannkuch",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "spectral_norm",
+   "name": "spectral_norm",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "richards",
+   "name": "richards",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "deltablue",
+   "name": "deltablue",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "json_loads",
+   "name": "json_loads",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "pidigits",
+   "name": "pidigits",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "chaos",
+   "name": "chaos",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo",
+   "benchmark": "go",
+   "name": "go",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "nbody",
+   "name": "nbody",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "float",
+   "name": "float",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "fannkuch",
+   "name": "fannkuch",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "spectral_norm",
+   "name": "spectral_norm",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "richards",
+   "name": "richards",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "deltablue",
+   "name": "deltablue",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "json_loads",
+   "name": "json_loads",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "pidigits",
+   "name": "pidigits",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "chaos",
+   "name": "chaos",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-lto",
+   "benchmark": "go",
+   "name": "go",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "nbody",
+   "name": "nbody",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "float",
+   "name": "float",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "fannkuch",
+   "name": "fannkuch",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "spectral_norm",
+   "name": "spectral_norm",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "richards",
+   "name": "richards",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "deltablue",
+   "name": "deltablue",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "json_loads",
+   "name": "json_loads",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "pidigits",
+   "name": "pidigits",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "chaos",
+   "name": "chaos",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "cpython-pgo-lto",
+   "benchmark": "go",
+   "name": "go",
+   "status": "skipped",
+   "unit": null,
+   "median": null,
+   "mean": null,
+   "stdev": null,
+   "mad": null,
+   "value_count": 0,
+   "inner_loops": null,
+   "runs": [],
+   "metadata": {},
+   "error": "expensive build variant not requested for this run",
+   "duration_seconds": null,
+   "log_path": null,
+   "raw_result_path": null
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "nbody",
+   "status": "passed",
+   "error": null,
+   "name": "nbody",
+   "unit": "second",
+   "median": 0.007324749968748989,
+   "mean": 0.007831418236111097,
+   "stdev": 0.0010495540551925292,
+   "mad": 9.365846874942463e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 16,
+     "warmups": [
+      0.015933493000034105,
+      0.009021792999988065,
+      0.009019667000004006,
+      0.009032659125004727,
+      0.010073226000002933,
+      0.007355744499999872,
+      0.0073037783125009526,
+      0.007198820312499521,
+      0.007173419562501948,
+      0.007291749750002907,
+      0.007216968250002509
+     ],
+     "values": []
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.009424268687499904
+     ],
+     "values": [
+      0.009967953374999894,
+      0.008457155562499707,
+      0.007852378750001776,
+      0.00733147393749789,
+      0.007292454312501917,
+      0.0073907611249985905
+     ]
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.0094588064375003
+     ],
+     "values": [
+      0.010030235937499299,
+      0.007387674687500123,
+      0.007260849937502201,
+      0.007203444187499741,
+      0.007174163562499558,
+      0.0073180260000000885
+     ]
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.009417650062502503
+     ],
+     "values": [
+      0.010039885375000779,
+      0.007372992375000109,
+      0.007272490625002348,
+      0.007158923999998734,
+      0.007172210124998912,
+      0.007282454374998082
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 16,
+    "cpu_config": "idle:intel_idle",
+    "load_avg_1min": 2.48,
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 16.9,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/nbody.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/nbody.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "float",
+   "status": "passed",
+   "error": null,
+   "name": "float",
+   "unit": "second",
+   "median": 0.0032611969374998218,
+   "mean": 0.003282117078124881,
+   "stdev": 0.0001403730477047528,
+   "mad": 8.217894531270531e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 64,
+     "warmups": [
+      0.011986775000025318,
+      0.00758487800001717,
+      0.006628265499998065,
+      0.006696885874994507,
+      0.006144251062501382,
+      0.003575160187500259,
+      0.00347121662499994,
+      0.0034024350937489345,
+      0.0033914912187498203,
+      0.003317897187500307,
+      0.0034333537187496432,
+      0.0031159639374997994,
+      0.0031030668281246676
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.004932595953124341
+     ],
+     "values": [
+      0.0034997850312494805,
+      0.003347845625000012,
+      0.003232608484374566,
+      0.003073983750000231,
+      0.0032726627187500412,
+      0.0032025288281252173
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.004952661515625678
+     ],
+     "values": [
+      0.0034940684218742746,
+      0.0034245875156244665,
+      0.0032218970624997567,
+      0.0031485161250000004,
+      0.0033520332187499946,
+      0.0032690861406248217
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.004943075546875342
+     ],
+     "values": [
+      0.003530915859374595,
+      0.003337150531250721,
+      0.0031834877343746015,
+      0.0030490102499998173,
+      0.003253307734374822,
+      0.00318463237500044
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 64,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 9.4,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/float.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/float.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "fannkuch",
+   "status": "passed",
+   "error": null,
+   "name": "fannkuch",
+   "unit": "second",
+   "median": 0.06046745749999616,
+   "mean": 0.06048995133333474,
+   "stdev": 0.0003316144471276514,
+   "mad": 0.00022225074999937533,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 2,
+     "warmups": [
+      0.15331377100000054,
+      0.06053367800001297,
+      0.06006114100000559,
+      0.05991356249998603,
+      0.06012614600001598,
+      0.06015381400001729,
+      0.06022922900001504,
+      0.06060259250000399
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.10724893549999592
+     ],
+     "values": [
+      0.061073195500000566,
+      0.060317704999988564,
+      0.060567203000005065,
+      0.06032707549999827,
+      0.0600689295000052,
+      0.06040026150000699
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.10665071100001455
+     ],
+     "values": [
+      0.06105178999999339,
+      0.06086403599999812,
+      0.06042731399998047,
+      0.06065462249998177,
+      0.06081281149999995,
+      0.06053080399999544
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.10688284999997677
+     ],
+     "values": [
+      0.06005910900000799,
+      0.06011346400001116,
+      0.05994986200002472,
+      0.06036854600000652,
+      0.0607247940000093,
+      0.060507601000011846
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 2,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 7.2,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/fannkuch.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/fannkuch.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "spectral_norm",
+   "status": "passed",
+   "error": null,
+   "name": "spectral_norm",
+   "unit": "second",
+   "median": 0.0036045201093752866,
+   "mean": 0.003595740631944702,
+   "stdev": 3.9518618994715846e-05,
+   "mad": 2.1366796875810223e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 32,
+     "warmups": [
+      0.017460727000013776,
+      0.008910989500009237,
+      0.00842169874999854,
+      0.008709727875000794,
+      0.0036998844375020212,
+      0.003742971874999057,
+      0.003850464937501741,
+      0.0038467043750003427,
+      0.003779945562499165,
+      0.0037856759999996825,
+      0.0038643652187495547,
+      0.00359526853125125
+     ],
+     "values": []
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.006294513093751064
+     ],
+     "values": [
+      0.003597203093750778,
+      0.003610096031248844,
+      0.003601070781250826,
+      0.0035597123125015173,
+      0.0035093900937503975,
+      0.003614787500000105
+     ]
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.006245376906250044
+     ],
+     "values": [
+      0.00358233759375004,
+      0.003593005281249617,
+      0.0035759837500002334,
+      0.003546280500000165,
+      0.0035328054374996753,
+      0.003612624687500343
+     ]
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.00628598943749914
+     ],
+     "values": [
+      0.0036149851875002526,
+      0.003631869187499248,
+      0.0036393095312501345,
+      0.0036250711875016606,
+      0.0036079694374997473,
+      0.0036688297812510484
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 32,
+    "cpu_config": "idle:intel_idle",
+    "load_avg_1min": 1.3,
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 7.2,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/spectral_norm.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/spectral_norm.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "richards",
+   "status": "passed",
+   "error": null,
+   "name": "richards",
+   "unit": "second",
+   "median": 0.0010208741562500734,
+   "mean": 0.0010207300329862317,
+   "stdev": 9.162279232764211e-06,
+   "mad": 5.606996093643346e-06,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 128,
+     "warmups": [
+      0.0637776160000385,
+      0.005087795500003267,
+      0.0017996527500088177,
+      0.0014954869999996845,
+      0.0015291283749974127,
+      0.0023117194999997537,
+      0.0010454641718755653,
+      0.001012549507812821,
+      0.0009996212343752475,
+      0.0010107660703120303,
+      0.0010148016171873664,
+      0.0010224198828128195,
+      0.0010370115078126574,
+      0.001064023539062653
+     ],
+     "values": []
+    },
+    {
+     "loops": 128,
+     "warmups": [
+      0.0020405414375002096
+     ],
+     "values": [
+      0.0010241921953122457,
+      0.0010089064687504035,
+      0.0010178846406247999,
+      0.0010138966640624858,
+      0.001023312414062616,
+      0.0010310026484372514
+     ]
+    },
+    {
+     "loops": 128,
+     "warmups": [
+      0.0020448638749996917
+     ],
+     "values": [
+      0.0010331107968752917,
+      0.0010027558281251459,
+      0.0010095225703130595,
+      0.001015213445312746,
+      0.0010264274375000326,
+      0.0010260053437498584
+     ]
+    },
+    {
+     "loops": 128,
+     "warmups": [
+      0.0020356213203127638
+     ],
+     "values": [
+      0.0010369551093756257,
+      0.001016307429687835,
+      0.0010184358984375308,
+      0.0010153621093742515,
+      0.0010236073906257914,
+      0.0010302422031251979
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 128,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 7.8,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/richards.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/richards.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "deltablue",
+   "status": "passed",
+   "error": null,
+   "name": "deltablue",
+   "unit": "second",
+   "median": 0.0002397126025389662,
+   "mean": 0.0002489785219183835,
+   "stdev": 1.9652490420509467e-05,
+   "mad": 5.61906835938597e-06,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 512,
+     "warmups": [
+      0.012475425000047835,
+      0.011819803499975023,
+      0.011973578250007222,
+      0.010436322374999918,
+      0.0031980765624979313,
+      0.0008597061875015299,
+      0.0005612153906255912,
+      0.0006928450624998916,
+      0.0004021312187503234,
+      0.0002735009062497795,
+      0.00029482756250009956,
+      0.00023658311914065422,
+      0.00023686023437496928,
+      0.00023620456445305749,
+      0.00023588338867175374,
+      0.00023611502148424002
+     ],
+     "values": []
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.0009299548535155466
+     ],
+     "values": [
+      0.0002883025722655308,
+      0.0002643370410155832,
+      0.00024212274609380913,
+      0.00024152679492184248,
+      0.00024005697070306198,
+      0.00023936823437487043
+     ]
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.0009353897617188078
+     ],
+     "values": [
+      0.00028548214648438375,
+      0.0002585764492186726,
+      0.00023334922460938046,
+      0.0002340029160154966,
+      0.00023288582031266714,
+      0.00023455569140629073
+     ]
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.0009367182246093897
+     ],
+     "values": [
+      0.00028470408593750385,
+      0.0002606209257813852,
+      0.00023538033007808323,
+      0.0002365081503905575,
+      0.00023418415234366385,
+      0.00023564914257812042
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 512,
+    "cpu_config": "idle:intel_idle",
+    "load_avg_1min": 1.01,
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 8.5,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/deltablue.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/deltablue.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "json_loads",
+   "status": "passed",
+   "error": null,
+   "name": "json_loads",
+   "unit": "second",
+   "median": 4.174464282226398e-06,
+   "mean": 4.178186661783459e-06,
+   "stdev": 1.4881210300866737e-08,
+   "mad": 1.0984130860425183e-08,
+   "value_count": 18,
+   "inner_loops": 20,
+   "runs": [
+    {
+     "loops": 40960,
+     "warmups": [
+      1.4943600001515734e-05,
+      1.114794999921287e-05,
+      1.130127500061917e-05,
+      1.100241250000522e-05,
+      1.281167187485721e-05,
+      9.549203125125416e-06,
+      9.587127343735347e-06,
+      9.635736328084121e-06,
+      1.4830576757818292e-05,
+      5.545677246088232e-06,
+      4.514586132814413e-06,
+      4.1658573730479764e-06,
+      4.152483447267264e-06,
+      4.158663232423088e-06,
+      4.176569018554677e-06,
+      4.159463818359521e-06,
+      4.151534960938896e-06,
+      4.169450952148934e-06
+     ],
+     "values": []
+    },
+    {
+     "loops": 40960,
+     "warmups": [
+      6.727720361326961e-06
+     ],
+     "values": [
+      4.169858642577573e-06,
+      4.169375805662678e-06,
+      4.206600122069748e-06,
+      4.1906706298833195e-06,
+      4.1805625732416194e-06,
+      4.172699047849671e-06
+     ]
+    },
+    {
+     "loops": 40960,
+     "warmups": [
+      6.774174707030456e-06
+     ],
+     "values": [
+      4.203097363281172e-06,
+      4.1912929199222624e-06,
+      4.190223364258783e-06,
+      4.196513818360836e-06,
+      4.176191748045399e-06,
+      4.172736816407396e-06
+     ]
+    },
+    {
+     "loops": 40960,
+     "warmups": [
+      6.7172073486332365e-06
+     ],
+     "values": [
+      4.163573950194399e-06,
+      4.163686181640758e-06,
+      4.163386352537546e-06,
+      4.177057543944262e-06,
+      4.15955817870961e-06,
+      4.160274853515222e-06
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 2048,
+    "inner_loops": 20,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 8.8,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/json_loads.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/json_loads.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "pidigits",
+   "status": "passed",
+   "error": null,
+   "name": "pidigits",
+   "unit": "second",
+   "median": 0.11714018449998775,
+   "mean": 0.1174066516111149,
+   "stdev": 0.0012584304847558414,
+   "mad": 0.000643020999973487,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 1,
+     "warmups": [
+      0.20599521999997705,
+      0.12075438199997279,
+      0.11747305500000493,
+      0.11700969999992594,
+      0.11704932700001791,
+      0.1181072200000699,
+      0.11737391300005129
+     ],
+     "values": []
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.20430770400002984
+     ],
+     "values": [
+      0.12058472800003983,
+      0.11706520699999601,
+      0.11700909399996817,
+      0.11735946800001784,
+      0.11798767299990232,
+      0.1172151619999795
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.20414891999996598
+     ],
+     "values": [
+      0.11956627900008243,
+      0.11621883700001945,
+      0.1163285159999532,
+      0.11636526400002367,
+      0.11722463099999914,
+      0.11677097100005085
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.20409095400009392
+     ],
+     "values": [
+      0.11950288599996384,
+      0.11662906300000486,
+      0.11629553200009468,
+      0.11633099699997729,
+      0.11753250300000673,
+      0.11733291799998824
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 1,
+    "cpu_config": "idle:intel_idle",
+    "load_avg_1min": 1.36,
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 7.0,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/pidigits.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/pidigits.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "chaos",
+   "status": "passed",
+   "error": null,
+   "name": "chaos",
+   "unit": "second",
+   "median": 0.005291904249999035,
+   "mean": 0.005284015619791305,
+   "stdev": 4.040797853853893e-05,
+   "mad": 3.055051562483868e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 32,
+     "warmups": [
+      0.08646370799999659,
+      0.027927171999976963,
+      0.0065768079999770634,
+      0.005558805000006828,
+      0.0053037790624941294,
+      0.005307056062498816,
+      0.005329346375003041,
+      0.005287156312501651,
+      0.005225178593750712,
+      0.005216134156249552,
+      0.005232502687498197,
+      0.0052456610000000126
+     ],
+     "values": []
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.009420212281249007
+     ],
+     "values": [
+      0.005276546406250304,
+      0.005308428812497823,
+      0.005297464218749326,
+      0.005255056906250388,
+      0.005250683562497471,
+      0.005308658906248098
+     ]
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.009554577312499646
+     ],
+     "values": [
+      0.005341672093749139,
+      0.00535896865624963,
+      0.0053250982187513785,
+      0.005230875062501639,
+      0.005234337343747342,
+      0.005314987312498687
+     ]
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.009479624250001706
+     ],
+     "values": [
+      0.005286344281248745,
+      0.005305435218751597,
+      0.005298743312501131,
+      0.005224730218749585,
+      0.005230253437499499,
+      0.005263997187501701
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 32,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 9.0,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/chaos.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/chaos.pyperf.json"
+  },
+  {
+   "runtime_id": "pypy-official-jit",
+   "benchmark": "go",
+   "status": "passed",
+   "error": null,
+   "name": "go",
+   "unit": "second",
+   "median": 0.08598707124997418,
+   "mean": 0.09480117627776963,
+   "stdev": 0.028119022562661817,
+   "mad": 0.017199707249972107,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 2,
+     "warmups": [
+      0.46978935900006036,
+      0.19077873800006273,
+      0.1658530189999965,
+      0.11890617900007783,
+      0.11201862000007168,
+      0.12353769900005318,
+      0.09828513299999031,
+      0.08561499600000388
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.33215975799998887
+     ],
+     "values": [
+      0.14254116449990306,
+      0.11606701250002516,
+      0.08791305850002118,
+      0.08058565549993091,
+      0.08372013000007428,
+      0.05796656749998874
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.3325881425000716
+     ],
+     "values": [
+      0.1432966510000142,
+      0.1161440024999365,
+      0.08804104000000734,
+      0.07814720800001851,
+      0.08406108399992718,
+      0.05901657899994461
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.3315350894999938
+     ],
+     "values": [
+      0.14299775450001562,
+      0.11605058600002849,
+      0.08815331599998899,
+      0.07869997149998653,
+      0.08359187200005636,
+      0.059427519999985634
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "pypy",
+    "python_version": "PyPy 8.1.1 (Python 3.12.15) (64-bit) revision 332f95ac5277",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 2,
+    "cpu_config": "idle:intel_idle",
+    "timer": "clock_gettime(CLOCK_MONOTONIC), resolution: 1.00 ns"
+   },
+   "duration_seconds": 10.3,
+   "log_path": "raw/47361922306-1-x86_64/pypy-official-jit/go.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/pypy-official-jit/go.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "nbody",
+   "status": "passed",
+   "error": null,
+   "name": "nbody",
+   "unit": "second",
+   "median": 0.013393751874999985,
+   "mean": 0.013952577194444446,
+   "stdev": 0.0012431981968667727,
+   "mad": 9.821512500000906e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 8,
+     "warmups": [
+      0.271236067,
+      0.27464329600000004,
+      0.17925062599999997,
+      0.01851255500000004,
+      0.017299701,
+      0.01866475824999997,
+      0.040769243250000003,
+      0.017498130875000018,
+      0.013864051500000002,
+      0.012785731500000008
+     ],
+     "values": []
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.12646751025,
+      0.016855548624999994,
+      0.013593458500000016,
+      0.01702337737499998,
+      0.013516323999999996,
+      0.013265386375000021,
+      0.01285998474999997,
+      0.013267600875000007,
+      0.012910615375000045,
+      0.013096783374999976,
+      0.01271800362500003,
+      0.013430047875000017,
+      0.012776966999999972,
+      0.013163279375000003,
+      0.012767598624999987,
+      0.013322942875000021,
+      0.012828740874999967,
+      0.013123185250000002,
+      0.01277350850000003,
+      0.013250462500000004,
+      0.01309958499999997,
+      0.013284912874999999,
+      0.012786359749999976,
+      0.013192907375000007,
+      0.012878716124999967,
+      0.013250497625000024,
+      0.012841615000000028,
+      0.014144979749999953,
+      0.01285833049999996,
+      0.01317519325000005,
+      0.013145843000000101,
+      0.013212606374999991,
+      0.012807056250000004,
+      0.013232768499999992,
+      0.012834594000000088,
+      0.013822325749999975,
+      0.01289591462500006,
+      0.013141245000000024,
+      0.012850691375000056,
+      0.013258437625000008,
+      0.012802842000000036,
+      0.013474181750000036
+     ],
+     "values": []
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.129061543375,
+      0.015886450375,
+      0.013771197499999999,
+      0.016564100624999994,
+      0.013805294124999978,
+      0.012914999999999982,
+      0.013219853125000014,
+      0.012702214999999961
+     ],
+     "values": []
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.12743569587499998,
+      0.016986951500000014
+     ],
+     "values": [
+      0.013447200625000016,
+      0.01690510112499999,
+      0.013431942375000006,
+      0.01334753775,
+      0.012813304875000042,
+      0.013408613124999968
+     ]
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.127277399,
+      0.01684500424999999
+     ],
+     "values": [
+      0.013434534750000005,
+      0.016727279375000015,
+      0.013378890625,
+      0.013352263750000037,
+      0.012994979124999972,
+      0.013367031249999994
+     ]
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.127313115375,
+      0.015119611249999998
+     ],
+     "values": [
+      0.014741288499999977,
+      0.01534487725,
+      0.0148578335,
+      0.012996967750000005,
+      0.013250770374999998,
+      0.013345973374999986
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 8,
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 49.0,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/nbody.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/nbody.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "float",
+   "status": "passed",
+   "error": null,
+   "name": "float",
+   "unit": "second",
+   "median": 0.007448768640625006,
+   "mean": 0.007371569140625001,
+   "stdev": 0.0003760991476764718,
+   "mad": 0.00016946831250000405,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 32,
+     "warmups": [
+      0.30772842400000006,
+      0.24665898899999994,
+      0.23644395299999998,
+      0.023591444000000017,
+      0.006541928500000016,
+      0.043293426000000024,
+      0.008720205250000002,
+      0.00977412024999999,
+      0.008810378125000004,
+      0.00584415993750001,
+      0.007844838687500008,
+      0.007867315906250005
+     ],
+     "values": []
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.03570265915625,
+      0.008034248437500002,
+      0.0075989115000000065,
+      0.0073938980312500124,
+      0.007273759249999998,
+      0.007346661718749994,
+      0.00855070309375,
+      0.008680431187500004,
+      0.008493791312499999,
+      0.00844946893750001,
+      0.008573195656250004,
+      0.008000804031250003,
+      0.008061408406249998,
+      0.007497020999999993,
+      0.0074208046875000044,
+      0.007665410093750019,
+      0.008566459500000012,
+      0.008592509968749995,
+      0.008551978500000001,
+      0.006520599968749985,
+      0.007420579875,
+      0.006740831624999999,
+      0.007576305843749992,
+      0.008615839406249992,
+      0.008502334624999996,
+      0.008722718281249986,
+      0.008623488437499993,
+      0.008387292437500027,
+      0.008931614124999987,
+      0.008567276312500038,
+      0.007625905906250008,
+      0.008516442187499973,
+      0.008371115718749988,
+      0.007781442375000003,
+      0.00803675706250001,
+      0.008503198749999996,
+      0.00856014768750002,
+      0.008664665468749999,
+      0.008571090500000045,
+      0.008186070593749983,
+      0.008675904937499979,
+      0.008237583968750017,
+      0.00818917287500004,
+      0.006666386875000041,
+      0.007316955906249978,
+      0.007637457781250023,
+      0.0067791606250000025,
+      0.007862558062500025,
+      0.006938736249999966,
+      0.006830370656249973,
+      0.007241667343750036
+     ],
+     "values": []
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.03570514553125,
+      0.007262721437500001,
+      0.00812034934375,
+      0.007430568937500007,
+      0.006987177468750008,
+      0.008448198187499992,
+      0.007685271218749998,
+      0.006600928906249998,
+      0.007714210968749996,
+      0.008605539187499997,
+      0.007075764531250001,
+      0.0070500421562499915,
+      0.007669429812499989,
+      0.007234140687500001,
+      0.006822403937499999,
+      0.007842766968749998,
+      0.007843349062500005
+     ],
+     "values": []
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.036868407374999995,
+      0.007198516593750003,
+      0.0074856834374999945,
+      0.007449690531249997,
+      0.0072677143125000065,
+      0.007742193343749995,
+      0.007705051656250003,
+      0.007169283312499997,
+      0.007102744343750009,
+      0.007539855406250004,
+      0.007287915687499993
+     ],
+     "values": [
+      0.007483023812499989,
+      0.007424028187500015,
+      0.007301280687499995,
+      0.008038830468750008,
+      0.006974202375000016,
+      0.007257319968750009
+     ]
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.033995150531250004,
+      0.007223085343750005,
+      0.00788638790625,
+      0.007097408624999996,
+      0.007907092812500002,
+      0.006836857062499993,
+      0.0071306625937499896,
+      0.007262384624999993,
+      0.007800433843749996,
+      0.006805931124999998,
+      0.007705445468750002
+     ],
+     "values": [
+      0.0076650414687500085,
+      0.007512443406250013,
+      0.007417589562499993,
+      0.007482102343749991,
+      0.007473509093749997,
+      0.007520068875000008
+     ]
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.0360272118125,
+      0.007298733124999998,
+      0.00769355503125,
+      0.007090003843749998,
+      0.007734780093750004,
+      0.009017923406250003,
+      0.008658921124999996,
+      0.008008489687499995,
+      0.0072108651874999985,
+      0.007351119624999999,
+      0.007269431531250009
+     ],
+     "values": [
+      0.007739721593749999,
+      0.007146702874999994,
+      0.006451224249999998,
+      0.006691012656249995,
+      0.007393881906249983,
+      0.007716261000000002
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 32,
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 45.5,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/float.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/float.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "fannkuch",
+   "status": "passed",
+   "error": null,
+   "name": "fannkuch",
+   "unit": "second",
+   "median": 0.06370701275000001,
+   "mean": 0.0636179753055555,
+   "stdev": 0.0008131040446757343,
+   "mad": 0.0007394082499999621,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 1,
+     "warmups": [
+      0.6504786260000001,
+      0.39768775600000006,
+      0.6508280399999999,
+      0.6703034790000002,
+      0.6997268810000001,
+      0.5469892290000002,
+      0.29468039899999976
+     ],
+     "values": []
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.6097597239999999,
+      0.561136214,
+      0.6490827829999999,
+      0.6777374360000001,
+      0.4243627520000004,
+      0.08852590799999982,
+      0.07829687799999974,
+      0.08065988099999988,
+      0.06018787999999997,
+      0.060364611000000234,
+      0.06417555399999975,
+      0.060957791000000316,
+      0.06094599799999978,
+      0.06058506500000016,
+      0.063961135,
+      0.06443683499999997,
+      0.06176492400000022,
+      0.06424227300000052,
+      0.0630765560000004,
+      0.060361816000000346,
+      0.0644321510000001,
+      0.06468832500000055,
+      0.06122059099999966,
+      0.06437401300000012,
+      0.06348543000000006,
+      0.06409429799999966,
+      0.06074499699999958,
+      0.06348909800000069,
+      0.06393417199999973,
+      0.059745749999999376,
+      0.06463902800000021,
+      0.06375434299999938,
+      0.06383300899999966,
+      0.060888976000000206,
+      0.06375031099999973,
+      0.06330454799999963,
+      0.061181310000000266,
+      0.06386620199999982,
+      0.06422176900000043,
+      0.06113407300000073,
+      0.06366246500000017,
+      0.0646333419999996,
+      0.06435756599999998,
+      0.061805865999999376,
+      0.06349562100000039,
+      0.06091564000000016,
+      0.06329895299999944,
+      0.06310603100000023,
+      0.06410227100000032,
+      0.06004901000000018,
+      0.062165724000000644,
+      0.063908348
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.6094738080000001,
+      0.5555150040000001,
+      0.6438237309999999,
+      0.6712717870000002,
+      0.699389472,
+      0.4761141330000003,
+      0.6930813000000002,
+      0.07967350300000042,
+      0.07746258149999985,
+      0.07529198449999974,
+      0.061692573999999833,
+      0.06271395199999974,
+      0.0617362465000002,
+      0.06195191999999983,
+      0.06430100349999979,
+      0.06295686750000007,
+      0.0637230725000002,
+      0.062369078500000175,
+      0.06352277699999975
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.5823261635,
+      0.660414609,
+      0.5872056195000002,
+      0.16700954850000027,
+      0.06953097549999976,
+      0.062494989499999765,
+      0.06256030499999987,
+      0.06247264099999983,
+      0.0625775824999999,
+      0.0638906764999998,
+      0.06272597000000024,
+      0.06418404749999995,
+      0.062400180999999666,
+      0.06374385250000003,
+      0.06246413200000012,
+      0.06325342249999988,
+      0.06419750049999973,
+      0.06269055600000017,
+      0.06415756750000012,
+      0.06242372949999986,
+      0.06483628350000004,
+      0.06253274549999999,
+      0.06331072449999997,
+      0.0645545799999998,
+      0.06257271649999963,
+      0.06472846350000028,
+      0.06301581,
+      0.06370051549999989,
+      0.062097831500000034,
+      0.06252587999999992,
+      0.06456475649999982,
+      0.06272196199999991,
+      0.06457437549999989,
+      0.06245297750000045,
+      0.06442224849999967,
+      0.06291981200000052,
+      0.06503224500000027,
+      0.06327167900000052,
+      0.06420686749999938,
+      0.0633715420000005,
+      0.06325416899999947,
+      0.06518483950000054,
+      0.06260021649999992,
+      0.06407308150000013,
+      0.06304628649999966,
+      0.06228908599999983,
+      0.06358666350000064,
+      0.06296457450000048
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.5844555745,
+      0.4555931944999999,
+      0.16887551599999995,
+      0.07821293800000007,
+      0.06208890049999982,
+      0.06208392000000007,
+      0.06245107900000013,
+      0.06404526599999993
+     ],
+     "values": [
+      0.06275219199999982,
+      0.06380143949999995,
+      0.06292252000000009,
+      0.06471436050000001,
+      0.06224223949999996,
+      0.06444691949999992
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.6161855805,
+      0.6620896325,
+      0.2606394235,
+      0.07627290850000001,
+      0.061527898000000025,
+      0.06368220999999985,
+      0.06276587700000014,
+      0.0636583355
+     ],
+     "values": [
+      0.06396897350000019,
+      0.06268400049999956,
+      0.0644186569999996,
+      0.06358736099999973,
+      0.06476158599999993,
+      0.06361258600000008
+     ]
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.590598202,
+      0.660822269,
+      0.20285024750000002,
+      0.07633850649999996,
+      0.06332745099999992,
+      0.06193987999999995,
+      0.06359184600000001,
+      0.06249231899999996
+     ],
+     "values": [
+      0.064186611,
+      0.06317501749999987,
+      0.06444592250000003,
+      0.06262423500000036,
+      0.06270092699999985,
+      0.06407800750000003
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 48.1,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/fannkuch.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/fannkuch.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "spectral_norm",
+   "status": "passed",
+   "error": null,
+   "name": "spectral_norm",
+   "unit": "second",
+   "median": 0.011555270000000006,
+   "mean": 0.011606971006944446,
+   "stdev": 0.00015285301696160697,
+   "mad": 6.214812499999445e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 16,
+     "warmups": [
+      0.37227302799999995,
+      0.19380167500000012,
+      0.06463451099999995,
+      0.022933811999999998,
+      0.015165823500000009,
+      0.011722986624999987,
+      0.009542725062499993,
+      0.012259407250000007,
+      0.0119345783125,
+      0.011833784500000014,
+      0.011829169437500009
+     ],
+     "values": []
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.04779272993749999,
+      0.011201141500000011,
+      0.011975480125000007,
+      0.01211676587499999,
+      0.011936200187499996,
+      0.011779758375000005,
+      0.01177354831250002,
+      0.011971241187500009,
+      0.011703800000000014,
+      0.011941895874999997,
+      0.011855322937499996,
+      0.012091500625000001,
+      0.011811692124999995,
+      0.011791875000000007,
+      0.011728344562499993,
+      0.011715408625000007,
+      0.012194415562499977,
+      0.011761062187500004,
+      0.011602645249999988,
+      0.01151157462500002,
+      0.011492554437500024,
+      0.011746923624999961,
+      0.011555439750000007,
+      0.011460500937500007,
+      0.011502426124999965,
+      0.011477482937500005,
+      0.011574992687500008,
+      0.011595354562500049,
+      0.011472738937500004,
+      0.011457157312500021,
+      0.011469995562500002,
+      0.011460689062500029,
+      0.011791502062499959,
+      0.011663364625000006,
+      0.011641250812500004,
+      0.011517770937500005,
+      0.011548567062500015,
+      0.011458518312500054,
+      0.01169058493749997,
+      0.011609313187499914,
+      0.011468868062500026,
+      0.011703261999999937,
+      0.011517544000000046,
+      0.011547605374999992,
+      0.01146190518750001,
+      0.011574945874999965,
+      0.01162389793749996,
+      0.011526837687500069,
+      0.011417608250000044,
+      0.011434969625000013,
+      0.011560058312499955,
+      0.011797558375000072,
+      0.01161329293750002,
+      0.011492637687499974,
+      0.011507508750000062,
+      0.011496442125000006,
+      0.011366561687499943
+     ],
+     "values": []
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.048597571625,
+      0.010801961812499997,
+      0.012085586374999999,
+      0.011833043187500003,
+      0.01197671681250001,
+      0.01195930349999999,
+      0.01171134406249999,
+      0.011839825625000022,
+      0.011823309937499998,
+      0.01177085056249999,
+      0.011791825249999999,
+      0.012145472374999994,
+      0.011860493812500011,
+      0.011935067312499992,
+      0.01181975237500002,
+      0.011977382562500027,
+      0.011852242874999974,
+      0.011839401999999999,
+      0.011901831687499975,
+      0.011490039499999993,
+      0.011517122749999997,
+      0.011725500937500022,
+      0.011487265375
+     ],
+     "values": []
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.04743995593750001,
+      0.011163284437500004,
+      0.011898096937500005,
+      0.011863578812499997,
+      0.012131923062499994,
+      0.01175530218750001,
+      0.011803122500000013,
+      0.011860529375000012,
+      0.012015269374999998,
+      0.011948025624999997,
+      0.011954616500000015,
+      0.011727576625000014,
+      0.012085626312499986,
+      0.011939501812499975,
+      0.012010220437499997,
+      0.012143845687499988,
+      0.011874409750000009
+     ],
+     "values": [
+      0.011862796062499958,
+      0.011624321812500005,
+      0.011545683687499975,
+      0.01144041625000003,
+      0.011436159749999952,
+      0.01149048718750001
+     ]
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.050210306687500005,
+      0.010807257875000004,
+      0.0120061863125,
+      0.011898936375000002,
+      0.012085948750000006,
+      0.011825293624999997,
+      0.011783459249999989,
+      0.011820887812499986,
+      0.012077121999999996,
+      0.011846803249999982,
+      0.01184250818749999,
+      0.011817192124999987,
+      0.01214527712500002,
+      0.011906031312499982,
+      0.011779064625000002,
+      0.011840009749999991,
+      0.011971384249999995
+     ],
+     "values": [
+      0.011868372750000022,
+      0.011901300250000024,
+      0.011599716375000013,
+      0.011614783437499998,
+      0.01153809187499999,
+      0.011537492562499974
+     ]
+    },
+    {
+     "loops": 16,
+     "warmups": [
+      0.0487795814375,
+      0.0108072845,
+      0.012198579687500002,
+      0.01189256612499999,
+      0.011956205625000008,
+      0.012101707749999996,
+      0.011869022312500005,
+      0.011929411062499978,
+      0.011747029999999992,
+      0.011970179187499985,
+      0.011798710312500016,
+      0.011771347437499996,
+      0.011961535125000006,
+      0.011863746062499986,
+      0.012203008562499978,
+      0.011775984187499977,
+      0.011764295749999987
+     ],
+     "values": [
+      0.011820321812500034,
+      0.01156109449999998,
+      0.011578822312500014,
+      0.01141641593749998,
+      0.011539756062500017,
+      0.011549445500000033
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 16,
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 42.4,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/spectral_norm.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/spectral_norm.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "richards",
+   "status": "passed",
+   "error": null,
+   "name": "richards",
+   "unit": "second",
+   "median": 0.004564075257812494,
+   "mean": 0.004590710555555556,
+   "stdev": 0.00012748710370177522,
+   "mad": 8.038582031244523e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 2,
+     "warmups": [
+      0.20873909000000002,
+      0.16284586499999998,
+      0.17308936499999994,
+      0.11628614100000001,
+      0.10894798700000008,
+      0.11128523900000009,
+      0.09484447299999998,
+      0.0580110935
+     ],
+     "values": []
+    },
+    {
+     "loops": 2,
+     "warmups": [
+      0.1864683505,
+      0.14526847600000004,
+      0.11126683399999993,
+      0.0847213845,
+      0.024916195499999905,
+      0.013618565499999957,
+      0.010601788999999973,
+      0.006318874999999946,
+      0.005998080000000017,
+      0.006016532000000074,
+      0.006071469500000037,
+      0.006050244500000024,
+      0.005985770500000043,
+      0.005963268999999993,
+      0.006006657999999998,
+      0.00603824350000004,
+      0.00599298249999991,
+      0.005976404499999921,
+      0.006058790999999952,
+      0.006156011500000003,
+      0.006041915000000064,
+      0.006011922500000044,
+      0.005978347999999967,
+      0.006005735999999984,
+      0.006005782000000015,
+      0.005975364500000024,
+      0.006076496000000042,
+      0.005998161999999918,
+      0.006044309999999942,
+      0.006068926500000016,
+      0.006015496499999995,
+      0.006009469999999961,
+      0.007930216500000031,
+      0.006032468500000054,
+      0.0060384665000000615,
+      0.006065618499999981,
+      0.0060245804999999875,
+      0.0060928679999999735,
+      0.0059743395000000366,
+      0.003950779500000001,
+      0.0019048979999999327,
+      0.001967936500000045,
+      0.001934962500000026,
+      0.0019285700000000183,
+      0.001934521999999994,
+      0.0019275505000000415,
+      0.0019166835000000715,
+      0.0019103234999999774,
+      0.0019337834999999526,
+      0.00191823999999996,
+      0.0019262700000000077,
+      0.0019153404999999735,
+      0.0019312164999999437,
+      0.001963424000000047,
+      0.0019671059999999407,
+      0.0019522429999998536,
+      0.0019432259999998536,
+      0.001948209000000034,
+      0.0019534629999999886,
+      0.0019333575000000103,
+      0.0019567929999999567,
+      0.002166077000000044,
+      0.001968273999999992,
+      0.0019275384999999368,
+      0.0019212054999999673,
+      0.0019381935000000183,
+      0.0019489710000000215,
+      0.0019222014999999981,
+      0.0019352729999999596,
+      0.001946002499999988,
+      0.0019490235000001466,
+      0.0019270295000000104,
+      0.0019382779999999045,
+      0.0019376424999999475,
+      0.0019232305000000949,
+      0.0019385089999999217,
+      0.001932691000000153,
+      0.0019465990000000488,
+      0.001941345999999955,
+      0.00194383049999991,
+      0.0019724885000000913,
+      0.001966891999999998,
+      0.0019415369999999932,
+      0.0019117330000000265,
+      0.001931847000000042,
+      0.0019376785000000396,
+      0.0019346390000001268,
+      0.0019301094999999435,
+      0.0019918174999999927,
+      0.001968146500000101,
+      0.0019526680000001573,
+      0.001918040999999926,
+      0.0019514760000001186,
+      0.001927546999999974,
+      0.0019255554999999536
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.18535929650000002,
+      0.1441837875,
+      0.11102441699999999,
+      0.08434411499999994,
+      0.025897467999999924,
+      0.011642596499999991,
+      0.005671211250000002,
+      0.005561503687499997,
+      0.005711775249999995,
+      0.0035148159374999988,
+      0.0019037930937500086,
+      0.0019025442187499964,
+      0.0019060393593750002,
+      0.0019061764218749958,
+      0.0019185308749999977,
+      0.0019362242031250032,
+      0.0019372378437500018,
+      0.0019477304531249975,
+      0.0019779209531250036,
+      0.0020015950937499957,
+      0.0020013074843749992,
+      0.002060279812500003,
+      0.0021137596562499986,
+      0.0021118244687500023,
+      0.0021472839062499985,
+      0.0021582769218750006,
+      0.002165471656250001,
+      0.002203439859375003,
+      0.002197446171875006,
+      0.0022361040937500104,
+      0.0022551416875000035,
+      0.002284363218749988,
+      0.0023305965312499927,
+      0.0023309495937499924,
+      0.002369906625000001,
+      0.0023849527031249984,
+      0.002396087656250004,
+      0.002403863546874996,
+      0.0024294634062499987,
+      0.0024534548125000055,
+      0.0024445320156250006,
+      0.002454331671875004,
+      0.0024619069062499915,
+      0.0024678834843750025,
+      0.0025142672499999935,
+      0.0024870621562499973,
+      0.0024832276562500033,
+      0.002503741531250006,
+      0.002512953124999995,
+      0.002531425265625012,
+      0.0025254417812499985,
+      0.002567741859375,
+      0.002563847312499992,
+      0.0025747092187499987,
+      0.0025842072812500005,
+      0.002605412750000008,
+      0.0026374221093749817,
+      0.0026399997343750092,
+      0.0026229066718750083,
+      0.0026187946718750077,
+      0.0026219322031249825,
+      0.002641528046875008,
+      0.0026489410781249945,
+      0.002667589203124987,
+      0.002688634906249987,
+      0.0026851028125000065
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.02238034815625,
+      0.0030981053124999984,
+      0.0019152792031250018,
+      0.0019064790625000008,
+      0.0019072906250000021,
+      0.001928669109374996,
+      0.0019306618281249993,
+      0.0019329838906250035,
+      0.0019405198750000047,
+      0.001956360140625002,
+      0.002009527109374999,
+      0.0020254113593749998,
+      0.0020708234687499966,
+      0.002095885781250001,
+      0.0021559510156249975,
+      0.0021507422187500014,
+      0.0021635052187500003,
+      0.0021410568437500097,
+      0.0021896603281250093,
+      0.002208134171875001,
+      0.0022367049531250016,
+      0.002248445374999991,
+      0.002290483828125009,
+      0.0022992325937500058,
+      0.002351604546874997,
+      0.00216255482812501,
+      0.0021726318437499947,
+      0.0022229788906250048,
+      0.0022271879218749985,
+      0.00223951503125,
+      0.0022787252656250034,
+      0.002283199109374995,
+      0.0022891687500000008,
+      0.002295070859374998,
+      0.002310705031249999,
+      0.0023132701718749926,
+      0.002343912937499998,
+      0.0023476562499999964,
+      0.0023465386250000053,
+      0.002378548546874998,
+      0.002404487890625001,
+      0.0024057806874999976,
+      0.002414119390624997,
+      0.002450310562500002,
+      0.002434871609374986,
+      0.0024736082812500115,
+      0.002483316906250005,
+      0.0024957079218750067,
+      0.002508282593749994,
+      0.0025170771562499916,
+      0.002578049249999992,
+      0.0025728892500000156,
+      0.0025576259531250034,
+      0.0025924825937500007,
+      0.002615094968750009,
+      0.0026316893124999907,
+      0.0026248318906250123,
+      0.0026621613749999995,
+      0.002637868124999998,
+      0.002689672765624984,
+      0.002698035234375007,
+      0.002715650656249985,
+      0.00272103039062499,
+      0.0027288859843750124,
+      0.002733527343750014,
+      0.002726339140625006,
+      0.0027481213281249917,
+      0.0027505978281250065,
+      0.0027674253749999933,
+      0.0027877206250000175,
+      0.0028038255937500034,
+      0.0028155657812500012,
+      0.002839212062500013,
+      0.002815023,
+      0.0028402643281249806,
+      0.00287108929687499,
+      0.0028806019843750086,
+      0.0029264576718749935,
+      0.0029302687031249885,
+      0.002932441015625009,
+      0.002936163078124998,
+      0.0029744292968750252,
+      0.002975088015625016,
+      0.0029406846406249965,
+      0.0030369612500000254,
+      0.002995582171874983,
+      0.0030462473281250013,
+      0.0031032561874999864,
+      0.0030968902500000117,
+      0.003072150890624986,
+      0.0030925813593749574,
+      0.0031132915468750078,
+      0.0031206497812499845,
+      0.0031299013906249673,
+      0.0031135606718750153,
+      0.0031387694531249677,
+      0.0031485719218750097,
+      0.0031429203906249703,
+      0.0031663285781249884,
+      0.003157149765624978,
+      0.0031831821874999666,
+      0.003194405750000018,
+      0.0031618385937500215,
+      0.003240208171874981,
+      0.003219599140625029,
+      0.0032058137656250096,
+      0.003279628281250002,
+      0.003286917703125003,
+      0.003311117281249998,
+      0.003280501609374986,
+      0.0032967668125000182,
+      0.0033609874062500156,
+      0.0033119573593750062,
+      0.0033411023593750144,
+      0.003341903749999986,
+      0.00335171740625001,
+      0.0033623892499999863,
+      0.003348580640625043,
+      0.0033812892812499773,
+      0.0033947130937500014,
+      0.0034409924531250136,
+      0.003404022296875031,
+      0.0034206733437500136,
+      0.0034412253750000232,
+      0.0034723459218750086,
+      0.0035059553593749793,
+      0.0034698508281250096,
+      0.0034962701406249796,
+      0.0034947653437500392,
+      0.003542229046874956,
+      0.003540135640625053,
+      0.003568059921875033,
+      0.003539195218750013,
+      0.003518178046874987,
+      0.00355237864062502,
+      0.003557854359375001,
+      0.003602195093750038,
+      0.0036915159218749993,
+      0.003654561062500006,
+      0.003673215406250041,
+      0.0036506656874999988,
+      0.003686229546874975,
+      0.0036547969531249835,
+      0.003762834062499998,
+      0.0037105624687500116,
+      0.003755277703125004,
+      0.0037092547343750004,
+      0.0037516733281249826,
+      0.003759674734374996,
+      0.003797944343750026,
+      0.0038064878593750406,
+      0.0037988893125000534,
+      0.0038168802499999877,
+      0.0039148173281249865,
+      0.0038406156718749918,
+      0.003851109781249973,
+      0.003893378671875003,
+      0.0038923359218749898,
+      0.00391175120312498,
+      0.003953558062499973,
+      0.0039035204062500273,
+      0.0038589633593749673,
+      0.003920645093750008,
+      0.003947300124999997,
+      0.003995345312500009,
+      0.003913111218749932,
+      0.00396943920312498,
+      0.003997081671874958,
+      0.004049066781249944,
+      0.0040662178749999445,
+      0.004055091453124993,
+      0.0040413506093749385,
+      0.004136332124999975,
+      0.004092396828125011,
+      0.004076701921875037,
+      0.0040962099999999335,
+      0.0041337895937499924,
+      0.004113844265625,
+      0.0041303231718750055,
+      0.004153467640625075,
+      0.004103987390625008,
+      0.004145827656249934,
+      0.007059575531250029,
+      0.004669662234374927,
+      0.004650188921874965,
+      0.004742278359375018,
+      0.004711978718749954,
+      0.004719712109375052,
+      0.004729180265624966,
+      0.004792780078125003,
+      0.00474154165625007,
+      0.004756113484374991,
+      0.004753882515624919,
+      0.004788480749999935,
+      0.004823910937500009,
+      0.004844991343750049,
+      0.004843770703125028,
+      0.004914177890624982,
+      0.0048958666718750266,
+      0.004885460343750037,
+      0.004897444953124941,
+      0.004932721296874942,
+      0.004914671859374997,
+      0.00508663029687495,
+      0.0050332270781250354,
+      0.005088214281250059,
+      0.005075531531249955,
+      0.005069046125000032,
+      0.005031099468750022,
+      0.005116373234374971,
+      0.00512850042187496,
+      0.005132547921875008,
+      0.00506375551562499,
+      0.005098439890625084,
+      0.00511471540624997,
+      0.005168385671874942,
+      0.005188118906250039,
+      0.0053067009062499615,
+      0.005314484703125011,
+      0.005366876546874955,
+      0.005418011468749984,
+      0.005394241453124948,
+      0.005541975187499992,
+      0.005614586171874936,
+      0.005504779296874984,
+      0.005498679265624973,
+      0.005547286578125088,
+      0.005408101515624986,
+      0.005516280531249973,
+      0.005598930999999974,
+      0.005767356703125004,
+      0.0056169248749999845,
+      0.00567828615624999,
+      0.005818043578125098,
+      0.005816222812500049,
+      0.00566420301562498,
+      0.005714916531249892,
+      0.0057945020468750386,
+      0.005749529000000031,
+      0.005895373187499997,
+      0.005901278390625042,
+      0.005849455718750063,
+      0.005733774031249972,
+      0.005833719703124962,
+      0.005682770593749997,
+      0.006249631046874926,
+      0.006117751703125007,
+      0.006120433156249994,
+      0.006046506062500012,
+      0.006087950656250007,
+      0.006075198000000004,
+      0.006099387859375027,
+      0.005908693281249988,
+      0.005805390828124923,
+      0.0059885447187499885,
+      0.006513634281249958,
+      0.006379266171874898,
+      0.006113394000000105,
+      0.005953711546875073,
+      0.006427236937500025,
+      0.006705017984375061,
+      0.006380123953124928,
+      0.006256775062499997,
+      0.0061333241562500085,
+      0.006165269968749998,
+      0.006337541515625045,
+      0.006063857796875016,
+      0.006085722437499941,
+      0.006270334812499945,
+      0.0061532129843751004,
+      0.0071545590624999544,
+      0.006390651968749994,
+      0.006428518250000126,
+      0.006294396406249847,
+      0.006117260328124985,
+      0.006165581328125169,
+      0.0062258905781249485,
+      0.00630447351562502
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.022470427421875,
+      0.0031147542343749994,
+      0.0019472301875000028,
+      0.0019569079531249964,
+      0.001964207640625,
+      0.001961760375000003,
+      0.0019781480781249985,
+      0.0019770675937499996,
+      0.002020332328124999,
+      0.002041491750000006,
+      0.0020366321406250013,
+      0.0020853331875000033,
+      0.0020856269843749983,
+      0.0021167664375000006,
+      0.002141687343750004,
+      0.0021880176249999966,
+      0.002191976203125001,
+      0.002202580937500004,
+      0.0022159498593750104,
+      0.0022553430312499956,
+      0.0022768816718750085,
+      0.0022912782500000006,
+      0.0023157139374999913,
+      0.0023267354062500023,
+      0.0023609402343749974,
+      0.002361907343750011,
+      0.002393781062499989,
+      0.002386493703125006,
+      0.0024107868906250024,
+      0.0024019418125000025,
+      0.0024451903749999893,
+      0.0024794238124999923,
+      0.0024993747656250065,
+      0.002475128812500005,
+      0.002517880765625008,
+      0.002503651890625,
+      0.0025396900781250037,
+      0.0024980140468749967,
+      0.002566449999999998,
+      0.0025489397968749966,
+      0.0027332732656250025,
+      0.002347979968749997,
+      0.002374981046875002,
+      0.0023802943906250096,
+      0.0024000401250000025,
+      0.002414523937499996,
+      0.002421446265624988,
+      0.0024321791718750208,
+      0.002441250359375008,
+      0.0024485533124999903,
+      0.0024623376249999773,
+      0.002484977703125002,
+      0.0024908185156250207,
+      0.0025114359218749993,
+      0.0025247703437499824,
+      0.0025399962343749805,
+      0.0025446373281250156,
+      0.0025533417031249894,
+      0.0025745393593750165,
+      0.00259439903125,
+      0.0025964471093750108,
+      0.0026004985468749964,
+      0.002612252281250005,
+      0.0026130095781250195,
+      0.002643791281250002,
+      0.002636769765624991,
+      0.0026697242968749813,
+      0.0026573477656249844,
+      0.0026783440781250056,
+      0.0026952986874999862,
+      0.002732778765624999,
+      0.002729827390624995,
+      0.00274136157812499,
+      0.0027669168437500224,
+      0.0027999038750000094,
+      0.0027937165624999927,
+      0.002781442875000012,
+      0.0028065357968750093,
+      0.0028107246250000106,
+      0.0028400040624999845,
+      0.002865248781250024,
+      0.0028511145468750054,
+      0.0028420164843749873,
+      0.002859604531250004,
+      0.0029196189999999844,
+      0.0029063798593749746,
+      0.002880602109374991,
+      0.0029473377187499983,
+      0.0029210559687500026,
+      0.0029493928593750107,
+      0.002980349281249961,
+      0.0030081104218749877,
+      0.0030504639843749737,
+      0.003015974062499982,
+      0.003063684453124993,
+      0.003095822093749978,
+      0.003106990078125038,
+      0.0031005756874999957,
+      0.0030959788437500135,
+      0.0031146413124999994,
+      0.0031353388124999992,
+      0.0031292244218749654,
+      0.0031405651874999996,
+      0.0031245602656250204,
+      0.003124056390624963,
+      0.0031341534687500117,
+      0.0031301799531249785,
+      0.0031294892343750047,
+      0.003140334750000029,
+      0.003132473421875004,
+      0.0031392677343750064,
+      0.0031524872187499997,
+      0.0031536836718750183,
+      0.003166285515624978,
+      0.00323245057812499,
+      0.00320159668750003,
+      0.003171193625000013,
+      0.003225102234374999,
+      0.003152016687499981,
+      0.0031991228750000156,
+      0.00323857773437497,
+      0.003214596343749987,
+      0.003186831953124969,
+      0.0031987856250000335,
+      0.003195797812500012,
+      0.0032881301875000157,
+      0.0032381318749999943,
+      0.003249813374999966,
+      0.0032762661562500406,
+      0.0033204964843749907,
+      0.0033159362343750387,
+      0.0033915614531249694,
+      0.0033761768750000254,
+      0.003400183749999952,
+      0.0034018927343750227,
+      0.0033957853437499574,
+      0.003438392031250015,
+      0.0034668412343750177,
+      0.0034690358281249667,
+      0.0034787921093750174,
+      0.0035246587031250165,
+      0.003500049390624982,
+      0.003510952578125004,
+      0.003569971281249973,
+      0.003585812312499992,
+      0.0035603682187499985,
+      0.003624280062499985,
+      0.0036618895468749635,
+      0.0037001762031250163,
+      0.003633982312500006,
+      0.0036592262499999806,
+      0.00367999040625,
+      0.0037111379374999975,
+      0.0037217532656250163,
+      0.0037528570156249996,
+      0.0036808622031250238,
+      0.0037481164375000042,
+      0.003825587890624982,
+      0.003830715031249987,
+      0.003751279328124968,
+      0.0038103101718749977,
+      0.003824034515625019,
+      0.003848887234374987,
+      0.003916163109375037,
+      0.0038280734218750223,
+      0.003921635640624976,
+      0.003929258015624937,
+      0.0038961802343749907,
+      0.0039498612187499615,
+      0.003923823078124999,
+      0.003956699109375017,
+      0.003941879156249994,
+      0.003963094062500061,
+      0.004029382562499961,
+      0.003983767796875037,
+      0.004084954828124987,
+      0.00404111818749997,
+      0.00405362012499999,
+      0.0040479846406250575,
+      0.004065206124999943,
+      0.00409714207812506,
+      0.00410661571875004,
+      0.004073174078125019,
+      0.004104409343750004,
+      0.004154621843749928,
+      0.00415241249999998,
+      0.004127129984374922,
+      0.004166589109375063,
+      0.00417541378124997,
+      0.004159924421874961,
+      0.004165044281249974,
+      0.004176028062500059,
+      0.004180011984375009,
+      0.004183113484374945,
+      0.004175286796874955,
+      0.004182463281249937,
+      0.004173370671875065,
+      0.004192415656250059,
+      0.004186080687500038,
+      0.004190251859374938,
+      0.004187083265625002,
+      0.004201719031249995,
+      0.004201977656249967,
+      0.004228731578124978,
+      0.004197817203124954,
+      0.004198695109374984,
+      0.004299429531249954,
+      0.004245120156250004,
+      0.004186434531250005,
+      0.0041991745468750175,
+      0.004342346687499998,
+      0.004215117046874939,
+      0.004298152734374949,
+      0.0042935362812500655,
+      0.004292175671875009,
+      0.0042275418124999575,
+      0.004352825031250007,
+      0.004386182640625069,
+      0.004274351453124936,
+      0.004376835921874989,
+      0.0044008852656250985,
+      0.004278080640624959,
+      0.004262605953124998,
+      0.004289685671874932,
+      0.004325145921875051,
+      0.004306992765625073,
+      0.004410809312500041,
+      0.004417194984374984,
+      0.004384240171874998,
+      0.004309896453125073,
+      0.0043472311875000225,
+      0.004342887874999923,
+      0.004436213171875036,
+      0.004479147484375057,
+      0.004465975953125034,
+      0.004437049140625038,
+      0.004473720796875025,
+      0.0045411893437500295,
+      0.004543584265624956,
+      0.004521941093750037,
+      0.004538807968750058,
+      0.004551089015625065,
+      0.004581220875000014,
+      0.00462753754687506
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.022067412921874998,
+      0.003050118937500002,
+      0.0018826934062500036,
+      0.001892639328125001,
+      0.0019017273750000022,
+      0.0019168999218749996,
+      0.001930664124999995,
+      0.0019262959218750014,
+      0.0019221821250000048,
+      0.0019434233906249973,
+      0.001963697437500002,
+      0.001990740218750002,
+      0.002012543531250001,
+      0.0020460979062499954,
+      0.002080346937500005,
+      0.0020986870312499975,
+      0.0020808789375000025,
+      0.0020869237656249984,
+      0.0020903409999999956,
+      0.002089727015625001,
+      0.0021138255156250008,
+      0.002175795453125004,
+      0.0022090315156250012,
+      0.0022655406249999926,
+      0.002324166796874999,
+      0.0023516191718749996,
+      0.0023872460937500034,
+      0.002403975531250005,
+      0.002436890453124993,
+      0.002429418265624997,
+      0.0024576381874999997,
+      0.0024764143749999995,
+      0.0024846658593749987,
+      0.0024866627656249946,
+      0.0025132615156250038,
+      0.0025275549218749943,
+      0.0025426060468750067,
+      0.002542979515624988,
+      0.0025623930781250026,
+      0.0025513493124999925,
+      0.002595324499999996,
+      0.0025909607812499985,
+      0.002606680562500005,
+      0.0025963413125,
+      0.002592164921875001,
+      0.002609552968750012,
+      0.0026243253437499836,
+      0.0026241009687499872,
+      0.00264075250000001,
+      0.0026297124531249882,
+      0.002633615328125005,
+      0.002673672015625017,
+      0.0026818903906250247,
+      0.002717977015624984,
+      0.0027234178281250188,
+      0.002745801265625014,
+      0.0027455297187500005,
+      0.002737136250000022,
+      0.002782500593749987,
+      0.002815174015625005,
+      0.0028501981718749847,
+      0.0028521873750000093,
+      0.002843807171875018,
+      0.002857879421874987,
+      0.0028879834999999965,
+      0.002878157031249995,
+      0.0029168613437500213,
+      0.0029373650156249986,
+      0.002923643187500019,
+      0.0029736001250000033,
+      0.002965679718750003,
+      0.0029970642968750183,
+      0.002995060515624981,
+      0.002951924734375,
+      0.0030575195156249957,
+      0.0030055862968750013,
+      0.0030075889218749985,
+      0.0030325370781250083,
+      0.0030158814843750104,
+      0.0030903548750000065,
+      0.003260451843749984,
+      0.0026808814843749806,
+      0.002696599718749998,
+      0.0027175448125,
+      0.002719363500000016,
+      0.0027495037656249943,
+      0.002767276406250019,
+      0.0027781141718749847,
+      0.002806028562500007,
+      0.002788378796875046,
+      0.0028088867812500196,
+      0.002814936203125007,
+      0.0028370922031250023,
+      0.0028497939531250127,
+      0.0028683791093749855,
+      0.0028847944843750084,
+      0.002891812984374964,
+      0.0029117165156249958,
+      0.0029305226406249885,
+      0.0029242186562499772,
+      0.0029396031406250245,
+      0.0029688901406250134,
+      0.003003242046875021,
+      0.003007244218750038,
+      0.0030458695156250215,
+      0.0030757999531250135,
+      0.003090848187499995,
+      0.0030736519999999823,
+      0.003061807828124985,
+      0.0031050989218749936,
+      0.003121491796875042,
+      0.003132390875000002,
+      0.0031331551562500115,
+      0.0031821915312499893,
+      0.0031311099062499848,
+      0.0031279515937500113,
+      0.003140222859374986,
+      0.0031290224218750162,
+      0.0031369674999999764,
+      0.003128588796874998,
+      0.0031279285625000486,
+      0.003130457562500022,
+      0.0031338452187499866,
+      0.0031266998125000223,
+      0.003133149968749971,
+      0.003145307453124968,
+      0.0031304050781250092,
+      0.0031385636406249806,
+      0.003139011468750008,
+      0.003134716734374987,
+      0.003141118187500014,
+      0.003136494624999986,
+      0.003185016624999981,
+      0.0031514656562499632,
+      0.0032125610781249536,
+      0.0032345487656250116,
+      0.0032706318750000407,
+      0.003275027218750004,
+      0.0033326354531249547,
+      0.003367903218749968,
+      0.003352436812500026,
+      0.003439956984374992,
+      0.0035126999843749784,
+      0.003484604390624979,
+      0.003457832421875029,
+      0.0034874243437499897,
+      0.003513202109375002,
+      0.003500841937499999,
+      0.003458512359374999,
+      0.003526603718750021,
+      0.0035424104531250333,
+      0.0034682189531249907,
+      0.003498670031249984,
+      0.00355741459375003,
+      0.00358289182812499,
+      0.0036181450624999667,
+      0.00364098328125001,
+      0.003622413406249969,
+      0.003624387359374981,
+      0.0036278512187500334,
+      0.0036588614062499913,
+      0.003625110546875032,
+      0.0036534421875000223,
+      0.003658584500000006,
+      0.0036578764218750393,
+      0.003675391515625015,
+      0.0036900525625001013,
+      0.00368525392187502,
+      0.0036802789375000033,
+      0.003722115109375035,
+      0.00373590098437504,
+      0.0037931941718750695,
+      0.0037486402656250473,
+      0.003854780890625076,
+      0.0037762168749999603,
+      0.003915974343750017,
+      0.00404815575000006,
+      0.004054428796875009,
+      0.003984450015625085,
+      0.0040131159062499755,
+      0.004033965828124986,
+      0.004064047515625058,
+      0.003992236124999993,
+      0.004075751765625024,
+      0.004034581546874971,
+      0.004084402093749939,
+      0.0041475200468750195,
+      0.004137054984374999,
+      0.00415507167187501,
+      0.004143780984375067,
+      0.004189184874999974,
+      0.004163463296875003,
+      0.004164033828125024,
+      0.004180589890624975,
+      0.004173427125000018,
+      0.00416411190624999,
+      0.004161670999999978,
+      0.004168217390625006,
+      0.004178195562499987,
+      0.004173043343750016,
+      0.004186561828125046,
+      0.004206520734374997,
+      0.004178130281250025,
+      0.004187815843749942,
+      0.004180227828124994,
+      0.0041917788593749394,
+      0.004196621703124959,
+      0.0041949140781250005,
+      0.00418716801562502,
+      0.004175041796875001,
+      0.004185305484375013,
+      0.004169790374999982,
+      0.004194332484375063,
+      0.0041778159531249415,
+      0.004193594625000019,
+      0.004179113265624923,
+      0.004190939359374979,
+      0.004261618359374997,
+      0.004268048546875014,
+      0.0042732692656251015,
+      0.004305592906249989,
+      0.00431210920312497,
+      0.0043561645781249325,
+      0.004388213296874999,
+      0.004436232828124997,
+      0.004416906156250011,
+      0.004452888984375014,
+      0.0044544458749999905,
+      0.004460066375000071,
+      0.004440545874999979,
+      0.00448102943749995,
+      0.004446358656249982,
+      0.004478435484374987,
+      0.004502542421874978,
+      0.004515053140625058,
+      0.004536871656249941,
+      0.004558231249999989,
+      0.004557620859375056
+     ],
+     "values": [
+      0.00454496492187495,
+      0.004568454890625073,
+      0.004547953999999965,
+      0.004597056453125026,
+      0.004610035421874992,
+      0.004647147171874977
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.022296399781249997,
+      0.0030641288437499963,
+      0.001905339921874999,
+      0.0019161917187500016,
+      0.001920586156250001,
+      0.001933133796875,
+      0.001931699000000002,
+      0.0019311180000000025,
+      0.0019424681406250005,
+      0.0019671100312499967,
+      0.001984530546875002,
+      0.002008722953125,
+      0.0020471782968750005,
+      0.0020893242031249995,
+      0.002087953218750001,
+      0.0021292673906250018,
+      0.0021583790937500028,
+      0.002142071750000002,
+      0.0021762892968749947,
+      0.0021974538125,
+      0.002220972234375007,
+      0.0022304430937499925,
+      0.0022533013750000025,
+      0.0022848097031250014,
+      0.0023060649218750034,
+      0.0023328296093750034,
+      0.0023497928281250025,
+      0.0023708770624999986,
+      0.002405911281249992,
+      0.002390608031249991,
+      0.0024219851093749967,
+      0.0024229814531250005,
+      0.002410914453124996,
+      0.002461959874999989,
+      0.0024597441875000015,
+      0.0024722713749999875,
+      0.0024926700937499963,
+      0.0024986116562499966,
+      0.0025158280937499916,
+      0.002514732171875006,
+      0.0025302959531249974,
+      0.002546462750000006,
+      0.0025633237187499963,
+      0.002555949015625003,
+      0.002587591749999979,
+      0.002589587031250007,
+      0.0026012802968749804,
+      0.0025980721406250185,
+      0.0025946470000000055,
+      0.0026154991562500063,
+      0.0026493191249999937,
+      0.0026512842812499993,
+      0.0027066422343750007,
+      0.0026928773906250147,
+      0.0026893092031250176,
+      0.0026720662812499962,
+      0.002702146374999992,
+      0.00272498215625,
+      0.002703557390625,
+      0.0027187096718750137,
+      0.0027363784999999974,
+      0.0027458122187500045,
+      0.002791392937499998,
+      0.0027847232968749858,
+      0.002848394515625019,
+      0.00280136240624998,
+      0.0028016879843749953,
+      0.0028506552968750043,
+      0.002824246703125005,
+      0.0029382040781250063,
+      0.0028983670312499876,
+      0.0028521535156249833,
+      0.0029091081093750026,
+      0.0028917767031250152,
+      0.002917685249999996,
+      0.0029308806250000208,
+      0.002968965312500016,
+      0.002959236781250013,
+      0.0029608736562500015,
+      0.0029677672656250043,
+      0.0030299187031249952,
+      0.0032495969218750143,
+      0.0027241001562499922,
+      0.0027466652656250035,
+      0.0027502635937499964,
+      0.0027676845156250074,
+      0.0027765429999999924,
+      0.00281426231250001,
+      0.0027972088750000124,
+      0.002820461140625008,
+      0.002830182750000021,
+      0.0028379727500000285,
+      0.002819728890624984,
+      0.0028601820781249954,
+      0.002856832671874976,
+      0.0028733056562499915,
+      0.0029188264218750204,
+      0.0029174597812499647,
+      0.002954318999999983,
+      0.0029425560312499877,
+      0.002948917187500011,
+      0.002974222500000012,
+      0.003007215015625009,
+      0.003020258281250021,
+      0.0030462027031250005,
+      0.003081920796875026,
+      0.0030879789062500107,
+      0.0031228994062499904,
+      0.003096825531249958,
+      0.0031318429218750166,
+      0.0031353853437499635,
+      0.0031329635781250365,
+      0.0031345012500000324,
+      0.0031313913750000144,
+      0.0031416831875000217,
+      0.003129594656250012,
+      0.003135884437500014,
+      0.0031492980156249684,
+      0.0031329186562499833,
+      0.0031244033749999733,
+      0.0031376843125,
+      0.0031358570624999693,
+      0.003136161515624958,
+      0.0031284569843750276,
+      0.0031412554062499876,
+      0.00313036495312502,
+      0.0031576606562500054,
+      0.0031538224218750077,
+      0.003208877468749982,
+      0.0031792372656250234,
+      0.0032371967031250004,
+      0.0032349163125000024,
+      0.0032841906093749595,
+      0.0032346048750000467,
+      0.00328263289062497,
+      0.003266280890624973,
+      0.003375853765624992,
+      0.003377101640624991,
+      0.003353196171875017,
+      0.003387290109375052,
+      0.0033672495468750063,
+      0.0034112599843750258,
+      0.0034712114531250116,
+      0.0034629986562499937,
+      0.003440949453124953,
+      0.003508081140625008,
+      0.003480655625000051,
+      0.0034970207968750278,
+      0.003506720718749967,
+      0.003535155453124994,
+      0.003560937421875021,
+      0.0035560002187500217,
+      0.0035931738125000168,
+      0.0036129701250000035,
+      0.0036235001562500146,
+      0.0036150743906250282,
+      0.003644288234375015,
+      0.003659958359374993,
+      0.0036726637812500296,
+      0.0036839306875000033,
+      0.0036912987187500135,
+      0.003691808937499985,
+      0.0037385443593749845,
+      0.003780557406249996,
+      0.0037137614531250196,
+      0.003720256921874998,
+      0.003738139656250028,
+      0.003801608171874915,
+      0.0037834504687499493,
+      0.003761242343749971,
+      0.0038139958906250326,
+      0.003854192515625021,
+      0.0038617301718750774,
+      0.003930614890625073,
+      0.003845885953125072,
+      0.003957214484375027,
+      0.00391422490624993,
+      0.0039433705312500456,
+      0.0038909871562500253,
+      0.004012333593750084,
+      0.004007234031250029,
+      0.003988834515625039,
+      0.003961083562499912,
+      0.00402342487500007,
+      0.004069642015625097,
+      0.004048501484375078,
+      0.004066099687500047,
+      0.004059604546874929,
+      0.004090771671874993,
+      0.004158711640624979,
+      0.004035250062500051,
+      0.004087480484375017,
+      0.0041113609687499775,
+      0.0041212026718749906,
+      0.004156073156249995,
+      0.004167983703124989,
+      0.004123312999999906,
+      0.004171989749999994,
+      0.004209943406250027,
+      0.004326090984374975,
+      0.004200182234375016,
+      0.004401992265624988,
+      0.004375228671874898,
+      0.004244304656250031,
+      0.004254763093750058,
+      0.004301817437499911,
+      0.004247743312499996,
+      0.004189919453124968,
+      0.004172554578125043,
+      0.0041986454843750964,
+      0.004179728546875094,
+      0.004190990375000037,
+      0.004260207000000071,
+      0.004217142171874966,
+      0.004205537890625055,
+      0.004204916187499963,
+      0.004190627734374952,
+      0.004186264437500031,
+      0.004205315921875008,
+      0.00420565218750002,
+      0.004208860765624989,
+      0.004220256796875099,
+      0.004207985593749908,
+      0.004177493671875032,
+      0.004195429140624984,
+      0.004241410203125073,
+      0.004274343906249922,
+      0.004275345640624928,
+      0.004303562046874987,
+      0.004195003218749993,
+      0.004264302640625051,
+      0.004286537874999996,
+      0.004280881078124965,
+      0.004357766109374994,
+      0.0042953780625000215,
+      0.00430903473437505,
+      0.004390039968749981,
+      0.004382875250000029
+     ],
+     "values": [
+      0.004413756515625034,
+      0.004414391078125024,
+      0.004462373078124915,
+      0.004494383875000008,
+      0.004495105593749993,
+      0.004559695624999915
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.02227104621875,
+      0.002964628468750001,
+      0.001928189421874997,
+      0.0019359602656250016,
+      0.0019483371093749965,
+      0.0019474361250000002,
+      0.0019666355312500036,
+      0.0020111029218750007,
+      0.0019784438749999994,
+      0.0019956561562500044,
+      0.002013903546874994,
+      0.0020494542812500016,
+      0.0020821442343749996,
+      0.002110077765624996,
+      0.0021198383437499996,
+      0.002158439812499996,
+      0.0021719639375000002,
+      0.002187206296875001,
+      0.0021927979218749893,
+      0.0022099798124999986,
+      0.002255581031249995,
+      0.0022555842968750017,
+      0.0022843449218750006,
+      0.002307450437499997,
+      0.002332629359374991,
+      0.0023534275937499988,
+      0.0023399055312499917,
+      0.0023744586562499947,
+      0.0023906823437500058,
+      0.0024290483281250025,
+      0.0024370309062499984,
+      0.002456723218750012,
+      0.0024806035468749876,
+      0.002465056046874997,
+      0.002474501249999997,
+      0.0024794849531249996,
+      0.002480692484374991,
+      0.0024970809687500095,
+      0.0025075992812500086,
+      0.0025155378437499987,
+      0.0025437527343750016,
+      0.0025622625156249967,
+      0.0025841842812499988,
+      0.002576887671875,
+      0.002609290749999993,
+      0.0026284191874999807,
+      0.002632712453125019,
+      0.002623449156250013,
+      0.002661523312500025,
+      0.0026804021250000087,
+      0.002682395906249996,
+      0.002675005812499992,
+      0.002707163171874999,
+      0.002734862578124997,
+      0.0027006289218750035,
+      0.0027616037812499827,
+      0.002751924781249998,
+      0.0027719162656250074,
+      0.0027788949999999757,
+      0.0027701868593749956,
+      0.0027690559218749855,
+      0.0028210085937500073,
+      0.00286476053125001,
+      0.0028621936874999865,
+      0.0028994458593749883,
+      0.002863125249999987,
+      0.0028669144218750053,
+      0.0028881574218750095,
+      0.002906735374999997,
+      0.002967235796875023,
+      0.003006609187500009,
+      0.0029820814374999782,
+      0.0029064974843749924,
+      0.002948405812499999,
+      0.002975390453125004,
+      0.002957204140624975,
+      0.0029868658906249956,
+      0.0029896660156250032,
+      0.003003914343749997,
+      0.003007749671875004,
+      0.0030335073437500193,
+      0.003111301718749987,
+      0.0027083034218750024,
+      0.002718917437499996,
+      0.0027258633749999983,
+      0.0027534899531249935,
+      0.002757911218749992,
+      0.0027798690468749943,
+      0.002788630234374978,
+      0.002806050656250003,
+      0.00280155071874999,
+      0.002824170406249993,
+      0.0028417519218749687,
+      0.0028515849843749885,
+      0.0028676874062499857,
+      0.0028837373750000284,
+      0.0028889551250000367,
+      0.0029238797343750234,
+      0.0029175958906249577,
+      0.002923503890625012,
+      0.0029217503125000266,
+      0.002958169218749973,
+      0.0030468347968750087,
+      0.003022645812500002,
+      0.0030270351250000216,
+      0.003047314734374973,
+      0.003038761093749953,
+      0.0030640233906250036,
+      0.0030778948750000423,
+      0.003105935406249982,
+      0.0030888697968750045,
+      0.0031048179218750027,
+      0.003124753203124997,
+      0.0031176934374999576,
+      0.0031410214062499997,
+      0.0031304660156249997,
+      0.0031309089843750137,
+      0.003135392156249972,
+      0.0031525929843750355,
+      0.003148401796874978,
+      0.003129371875000009,
+      0.00314494310937502,
+      0.003134429812500006,
+      0.003154566171874984,
+      0.003152515703125025,
+      0.0031961065781249687,
+      0.003206511265625045,
+      0.003222284843750034,
+      0.0032227258749999987,
+      0.0032500295468749774,
+      0.00322715839062504,
+      0.003277458156250024,
+      0.0033407386093750047,
+      0.0033101306406250197,
+      0.003331476671875,
+      0.0033315757187499795,
+      0.0033457055312500206,
+      0.0033881672499999627,
+      0.0033850050468750004,
+      0.0033784318281249726,
+      0.0034062547343750027,
+      0.0034117335937500215,
+      0.003389684328125031,
+      0.003431867203124994,
+      0.0034155507187499934,
+      0.0034655977656249948,
+      0.0034797988749999953,
+      0.0034667920781249473,
+      0.0034774276875000343,
+      0.0035073057500000226,
+      0.0035390900312499696,
+      0.0035675354531249925,
+      0.003504603484375035,
+      0.0035484749687500483,
+      0.0036064853750000236,
+      0.0036110869999999573,
+      0.0036422600625000134,
+      0.003673861031250003,
+      0.0036249394218750286,
+      0.0036962258437500117,
+      0.0037298571875000186,
+      0.003690343828124998,
+      0.003701765484375008,
+      0.0037717581249999688,
+      0.003734245999999941,
+      0.003767879015625031,
+      0.00378227040625001,
+      0.0037997077656249933,
+      0.0037854833437499513,
+      0.0038161375624999883,
+      0.0038075425625000436,
+      0.003830846765624951,
+      0.003854491171874974,
+      0.003904895781249973,
+      0.003885521781250012,
+      0.00398009698437507,
+      0.003943557171875001,
+      0.003925861484375015,
+      0.003942832999999979,
+      0.003980172328124976,
+      0.003938384593750066,
+      0.004025465921875027,
+      0.004011634499999972,
+      0.004124997812500086,
+      0.003982322687499984,
+      0.004015179656249979,
+      0.004033419296874952,
+      0.004078150749999954,
+      0.00412537137500002,
+      0.004028405218750031,
+      0.004137847656250027,
+      0.004130442718750071,
+      0.00414312170312503,
+      0.004124048562499927,
+      0.0041525838281250005,
+      0.004148789390624907,
+      0.00413125907812506,
+      0.004117828359374909,
+      0.004179442890624996,
+      0.004165066218750013,
+      0.004180640937500035,
+      0.004187163281250017,
+      0.004172087609375041,
+      0.004189930843750078,
+      0.004179385546875025,
+      0.004196353140624942,
+      0.0042349679375000004,
+      0.00423757728124996,
+      0.004261111781249993,
+      0.0043724782187499756,
+      0.004264337359375037,
+      0.004294905906249924,
+      0.00426722443750005,
+      0.0042275281875000514,
+      0.00424322168749991,
+      0.004253423609374973,
+      0.004238772859375017,
+      0.004212489062500047,
+      0.004333112109375037,
+      0.004371710953124941,
+      0.00440488951562501,
+      0.004485466796875004,
+      0.004530327781250065,
+      0.004559725921875035,
+      0.004324998515624956,
+      0.0045533367500000255,
+      0.004574981249999999,
+      0.004562069312500028,
+      0.004611887593749975,
+      0.005053527734374952,
+      0.004768807484375026,
+      0.004525107953124996,
+      0.004579335187500089,
+      0.004487459718750086,
+      0.004554752984375021,
+      0.004753870531249982,
+      0.0052139769843749795,
+      0.004979998828125054
+     ],
+     "values": [
+      0.004701511015624993,
+      0.0047262482968750685,
+      0.004699169624999944,
+      0.004821728937499992,
+      0.004842437968750057,
+      0.004486375531250086
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 306.9,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/richards.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/richards.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "deltablue",
+   "status": "passed",
+   "error": null,
+   "name": "deltablue",
+   "unit": "second",
+   "median": 0.0003248946708984367,
+   "mean": 0.00032548694672309027,
+   "stdev": 2.3209950656871924e-06,
+   "mad": 1.2769541015622207e-06,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 256,
+     "warmups": [
+      0.05993163699999998,
+      0.00998777150000002,
+      0.018199991750000005,
+      0.017558737875000008,
+      0.02061877137500001,
+      0.012240564499999995,
+      0.0051205315625000025,
+      0.0038234332187499984,
+      0.0030350845312499958,
+      0.0022044487968750012,
+      0.001344801296875,
+      0.0010901186406249985,
+      0.0007517731093750011,
+      0.0005353173281249998,
+      0.0005084098554687493
+     ],
+     "values": []
+    },
+    {
+     "loops": 256,
+     "warmups": [
+      0.00431697415625,
+      0.0008753847382812503,
+      0.0005106269687499996,
+      0.0005014884687500002,
+      0.00046949026562500065,
+      0.00044616255859375106,
+      0.0004370799296874988,
+      0.0004291949414062506,
+      0.00042813768749999995,
+      0.0004079031835937507,
+      0.000400987089843749,
+      0.0003846017343750001,
+      0.0003959178125000004,
+      0.00039837165234375,
+      0.00039455599609375044,
+      0.000392824851562501,
+      0.0003707815859375005,
+      0.0003693557187500005,
+      0.0003724502929687498,
+      0.00036869268359374964,
+      0.0003691134960937502,
+      0.00037170912890624984,
+      0.00036776599609374995,
+      0.00036745937500000034,
+      0.00036995517187499855,
+      0.00036597001171875115,
+      0.00036609721875,
+      0.0003642762539062504,
+      0.0003633932460937496,
+      0.00035689199218750037,
+      0.00034717700781250124,
+      0.00035128187499999797,
+      0.00032875898046874977,
+      0.0003406538242187486,
+      0.0003396723281249986,
+      0.00032779891015624965,
+      0.00033933552734374817,
+      0.0003404949414062483,
+      0.000327470636718747,
+      0.00033888753515625217,
+      0.00033651135546874933,
+      0.00033483453906249863,
+      0.0003446558749999988,
+      0.00032947567968749994,
+      0.00033909303124999776,
+      0.00034462822656249753,
+      0.0003270919140625009,
+      0.000335028519531249,
+      0.0003324078632812484,
+      0.000319681925781249,
+      0.0003330633164062499,
+      0.00032075732421875044,
+      0.0003343650664062482,
+      0.00033642712890624704,
+      0.00031970776562499983,
+      0.00033800545312500166,
+      0.0003201557421875015,
+      0.00033348561718750044,
+      0.0003364425078124997,
+      0.00032218360546874825,
+      0.00033706932421874794,
+      0.00033485230859374784,
+      0.00032024581250000156,
+      0.00033079015625,
+      0.0003193525195312498,
+      0.00032975910937499756,
+      0.00032004456640625026,
+      0.0003376434843750005,
+      0.0003256222617187485,
+      0.0003267949648437518
+     ],
+     "values": []
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.0043277315351562505,
+      0.0009164980859375001,
+      0.0005105002499999995,
+      0.0005020885000000001,
+      0.00045366062500000037,
+      0.00045923405078125007,
+      0.0004286636328125013,
+      0.00042604241796874963,
+      0.00042414305468750114,
+      0.00040433864453125017,
+      0.00039017431640625024,
+      0.000391518099609375,
+      0.00039672284179687566,
+      0.0003833491464843748,
+      0.00037038607031250007,
+      0.0003695612011718752,
+      0.00037048220312499956,
+      0.0003676662304687491,
+      0.00036951011718749927,
+      0.0003671938691406241,
+      0.0003475185585937509,
+      0.0003362896777343756,
+      0.0003421424199218752,
+      0.000332694896484376,
+      0.00034032240234374914,
+      0.00033125010742187516,
+      0.0003256182382812504,
+      0.0003254453515625002,
+      0.0003309018007812501,
+      0.00032982885937500074,
+      0.00032575897070312443,
+      0.00032682247070312496,
+      0.00033625597265625126,
+      0.0003291906445312496,
+      0.00032495766406250015,
+      0.0003284979023437506,
+      0.000325167707031249
+     ],
+     "values": []
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.002642775609375,
+      0.0005222951445312501,
+      0.00045652214062500036,
+      0.0004315864707031252,
+      0.00042721616015625047,
+      0.00042699461914062504,
+      0.00042346656054687536,
+      0.0003930608300781249,
+      0.00037505090039062494,
+      0.0003756532050781247,
+      0.00037090177929687516,
+      0.000360141992187501,
+      0.0003531881757812515,
+      0.000356628791015624,
+      0.0003500654082031259,
+      0.00035487262304687364,
+      0.0003400596835937495,
+      0.0003321748652343748,
+      0.00034085256250000057,
+      0.0003254960078125004,
+      0.00032830469335937487,
+      0.0003313250312499995,
+      0.0003292106523437501,
+      0.00032601524804687365,
+      0.0003250665273437491,
+      0.0003265705546875008,
+      0.00032641410351562546,
+      0.0003243497636718738,
+      0.00033490188476562564,
+      0.0003269692519531249,
+      0.00032554708984374944,
+      0.00032294697851562547,
+      0.0003221265722656245,
+      0.00032121401757812494,
+      0.00032199193750000014,
+      0.00031968823632812574,
+      0.0003193749746093766,
+      0.0003242124492187498,
+      0.00031942194726562387,
+      0.0003243575566406233,
+      0.00032247663671874927,
+      0.00033376094335937564,
+      0.0003233784101562484,
+      0.0003229536679687471,
+      0.00032262779687499896,
+      0.0003204175019531248,
+      0.0003210454785156254,
+      0.00032327263867187525,
+      0.00032296525390624817,
+      0.0003220821132812503,
+      0.00032820677539062773,
+      0.00032127807421875043,
+      0.0003199120078125027,
+      0.000321803712890624,
+      0.0003213407363281233,
+      0.00032444829296874797,
+      0.0003190917617187511,
+      0.00032319520507812297,
+      0.00032408770507812504,
+      0.0003225018300781271,
+      0.0003228269121093759,
+      0.0003294798359374969,
+      0.00032143023046874927,
+      0.0003213516269531258,
+      0.0003179175175781271,
+      0.0003176631621093738,
+      0.00031387751171874784,
+      0.0003167496738281268,
+      0.000321542478515624
+     ],
+     "values": []
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.00259158409765625,
+      0.000507510591796875,
+      0.0004578741191406249,
+      0.0004256257539062506,
+      0.0004246370976562497,
+      0.00041805141796875077,
+      0.0004061346425781251,
+      0.0003848540449218748,
+      0.0003735101621093742,
+      0.0003768091796874998,
+      0.0003721583593750003,
+      0.0003673977382812506,
+      0.0003660729082031258,
+      0.00036953367773437384,
+      0.00034797780664062514,
+      0.0003394530820312498,
+      0.00033550084765624974,
+      0.00034067064257812564,
+      0.0003377183671874999,
+      0.000322486343750001,
+      0.00032657036718749914,
+      0.0003280838554687495,
+      0.0003259659707031265,
+      0.00032725589648437484,
+      0.0003305468222656264,
+      0.000323097076171874,
+      0.000323134521484374,
+      0.00032671687890625106,
+      0.000324725884765625
+     ],
+     "values": [
+      0.00032586165820312415,
+      0.00032271440625000064,
+      0.00032524923046874966,
+      0.0003248875449218744,
+      0.0003238245234375003,
+      0.0003234429121093743
+     ]
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.0026301329921875,
+      0.0005165725488281252,
+      0.000461355271484375,
+      0.00043431693164062545,
+      0.00043111386328125063,
+      0.0004267027460937503,
+      0.0004115670742187499,
+      0.0003848192636718749,
+      0.00037105683789062475,
+      0.00037082679101562484,
+      0.00037992419921875024,
+      0.00037176915429687485,
+      0.0003694353398437499,
+      0.000367632234375,
+      0.0003459333964843745,
+      0.00034642855273437495,
+      0.00033726518164062594,
+      0.0003417679980468758,
+      0.00033452941796874996,
+      0.0003306479414062497,
+      0.00032806751171874857,
+      0.00032899503710937493,
+      0.00033436717382812585,
+      0.0003318490000000004,
+      0.0003316442714843739,
+      0.0003245967363281251,
+      0.0003278691093750001,
+      0.00033277388281249994,
+      0.00033539181250000043
+     ],
+     "values": [
+      0.0003277573710937492,
+      0.0003231370761718755,
+      0.0003281168398437499,
+      0.0003306822128906241,
+      0.0003282107343750007,
+      0.00032523539257812636
+     ]
+    },
+    {
+     "loops": 512,
+     "warmups": [
+      0.002604769958984375,
+      0.0005026342382812498,
+      0.0004558348671875002,
+      0.00042619289648437517,
+      0.00042837476953124995,
+      0.00042411456835937493,
+      0.00042108166406249967,
+      0.00039084160156249974,
+      0.00037289520312500015,
+      0.00037234238671875024,
+      0.0003715288906250003,
+      0.0003763447617187495,
+      0.00036632024804687455,
+      0.00036490247460937465,
+      0.000345095216796874,
+      0.0003343510937500009,
+      0.0003421317753906257,
+      0.00033383784375000045,
+      0.00034363446874999953,
+      0.0003266904453124997,
+      0.0003248047382812501,
+      0.0003222438828125,
+      0.00032479986523437435,
+      0.00032566750195312487,
+      0.00032532023046875046,
+      0.00032577644921874885,
+      0.00032211157226562544,
+      0.00032701599804687426,
+      0.0003326242910156249
+     ],
+     "values": [
+      0.00032898433593750095,
+      0.00032423235351562545,
+      0.0003237925214843746,
+      0.000324901796874999,
+      0.0003248822031250015,
+      0.00032285192773437443
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 62.5,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/deltablue.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/deltablue.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "json_loads",
+   "status": "passed",
+   "error": null,
+   "name": "json_loads",
+   "unit": "second",
+   "median": 1.225508398437499e-05,
+   "mean": 1.227719145507812e-05,
+   "stdev": 2.4899830332725907e-07,
+   "mad": 1.9214121093748296e-07,
+   "value_count": 18,
+   "inner_loops": 20,
+   "runs": [
+    {
+     "loops": 10240,
+     "warmups": [
+      6.0691649999999875e-05,
+      4.4086000000000126e-05,
+      4.2083787499999635e-05,
+      4.335675625000007e-05,
+      0.00018096086249999986,
+      4.2468521875e-05,
+      6.736339609374996e-05,
+      5.40527546875e-05,
+      6.557017929687499e-05,
+      3.8202899609375e-05,
+      2.2257877539062474e-05,
+      1.4646117773437504e-05,
+      1.395190898437499e-05,
+      1.361134785156249e-05,
+      1.3344162988281256e-05,
+      1.3139461914062502e-05
+     ],
+     "values": []
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      6.128844140625001e-05,
+      1.928326162109374e-05,
+      1.406085234374999e-05,
+      1.3667742089843761e-05,
+      1.3787268359375e-05,
+      1.2554701855468746e-05,
+      1.2123351660156263e-05,
+      1.2092327246093749e-05,
+      1.2363003710937462e-05,
+      1.1983102050781283e-05,
+      1.1964293359375015e-05,
+      1.2191798242187521e-05,
+      1.2587223925781275e-05,
+      1.2404201562499998e-05,
+      1.2631239160156277e-05,
+      1.2224397656249988e-05,
+      1.2481310937500004e-05,
+      1.2328497363281281e-05,
+      1.2229959082031213e-05,
+      1.2316895507812498e-05,
+      1.2074560742187475e-05,
+      1.226332499999999e-05,
+      1.1927003515624975e-05,
+      1.2376578417968783e-05,
+      1.1972867187499958e-05,
+      1.2246499414062494e-05,
+      1.221341523437499e-05,
+      1.2251388867187512e-05,
+      1.1962833300781239e-05,
+      1.2220619726562455e-05,
+      1.193133955078125e-05,
+      1.2247665039062487e-05,
+      1.202535224609372e-05,
+      1.2286858593749985e-05,
+      1.1916561328124963e-05,
+      1.1855040917968779e-05,
+      1.1667524023437504e-05,
+      1.1970837499999942e-05,
+      1.174130810546875e-05,
+      1.1731040234375014e-05,
+      1.2011438769531264e-05,
+      1.2004391015625009e-05,
+      1.2224288574218776e-05,
+      1.1770321972656272e-05,
+      1.2170246582031246e-05,
+      1.1847791015625036e-05,
+      1.1879226269531206e-05
+     ],
+     "values": []
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      6.0356719726562503e-05,
+      1.8678569628906252e-05,
+      1.39936828125e-05,
+      1.35904515625e-05,
+      1.3530265039062494e-05,
+      1.2199905957031246e-05,
+      1.1835961425781253e-05,
+      1.1854989453124999e-05,
+      1.1912019433593744e-05,
+      1.1737914746093749e-05,
+      1.2212532324218764e-05,
+      1.2029698632812484e-05,
+      1.228415605468748e-05
+     ],
+     "values": []
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      6.089045810546876e-05,
+      1.897884326171875e-05,
+      1.3960348046874993e-05,
+      1.3656916503906251e-05,
+      1.3364791406250015e-05,
+      1.2567780078125015e-05,
+      1.2032932519531248e-05
+     ],
+     "values": [
+      1.2016650000000006e-05,
+      1.2280337304687497e-05,
+      1.1915397558593744e-05,
+      1.1866384179687501e-05,
+      1.2475209570312521e-05,
+      1.2621712011718754e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      6.0685594140625e-05,
+      1.9637258593749992e-05,
+      1.4069027246093745e-05,
+      1.3624359472656257e-05,
+      1.368721962890626e-05,
+      1.2608300292968745e-05,
+      1.202236455078126e-05
+     ],
+     "values": [
+      1.2118675195312489e-05,
+      1.2229830664062485e-05,
+      1.2168927832031245e-05,
+      1.2320292871093736e-05,
+      1.2307301660156216e-05,
+      1.2762463476562528e-05
+     ]
+    },
+    {
+     "loops": 10240,
+     "warmups": [
+      6.125583359375001e-05,
+      1.9524579296875004e-05,
+      1.4238682812499999e-05,
+      1.3758736132812497e-05,
+      1.379051923828126e-05,
+      1.2524328613281247e-05,
+      1.2156977246093764e-05
+     ],
+     "values": [
+      1.2152310058593748e-05,
+      1.212479501953123e-05,
+      1.251135683593748e-05,
+      1.208350205078126e-05,
+      1.2566515429687481e-05,
+      1.2467784472656225e-05
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 512,
+    "inner_loops": 20,
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 26.3,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/json_loads.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/json_loads.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "pidigits",
+   "status": "passed",
+   "error": null,
+   "name": "pidigits",
+   "unit": "second",
+   "median": 0.141073287,
+   "mean": 0.14246559088888888,
+   "stdev": 0.005104524807952254,
+   "mad": 0.000979691999999921,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 1,
+     "warmups": [
+      0.373787133,
+      0.1602575449999999,
+      0.15195224200000013,
+      0.14246414900000004,
+      0.14432490799999997,
+      0.14044773099999985,
+      0.14065972800000015
+     ],
+     "values": []
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.3686142720000001,
+      0.15861905100000007,
+      0.151593513,
+      0.14203692300000004,
+      0.141333049,
+      0.1424529160000001,
+      0.139137815,
+      0.13897763200000002,
+      0.13933926600000013,
+      0.13818766300000007,
+      0.13897700699999982,
+      0.13993724500000004,
+      0.13965215499999983,
+      0.1386729670000002,
+      0.14001059500000013,
+      0.13963528300000005,
+      0.13876010400000016,
+      0.14083074900000003,
+      0.14176906899999997,
+      0.14144434199999978,
+      0.14102829499999991,
+      0.14030833300000012,
+      0.14161437799999987,
+      0.14077054200000028,
+      0.13964385299999993,
+      0.13902744499999997,
+      0.1403857670000006,
+      0.13933633300000015,
+      0.1399358830000006,
+      0.1415266700000002,
+      0.13893961700000013,
+      0.14083959800000034,
+      0.13868750000000052,
+      0.13979689199999967,
+      0.13890832099999972,
+      0.14057263900000017,
+      0.14166224200000066,
+      0.13880732300000087,
+      0.1400077169999996,
+      0.1414834969999994,
+      0.14315273400000006,
+      0.142825663,
+      0.14027242999999956
+     ],
+     "values": []
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.373240461,
+      0.15721032000000001,
+      0.15134142699999997,
+      0.1388877449999999,
+      0.14123308200000007,
+      0.1397818770000001,
+      0.14014226800000018,
+      0.14088541200000004,
+      0.14267593499999998
+     ],
+     "values": []
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.37588118,
+      0.15773359399999998,
+      0.15248847399999998
+     ],
+     "values": [
+      0.13920000499999996,
+      0.14231265999999998,
+      0.13986738500000007,
+      0.14051204499999992,
+      0.14132559299999992,
+      0.14361395799999999
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.382031832,
+      0.159928034,
+      0.152811963
+     ],
+     "values": [
+      0.14090452500000006,
+      0.14258564099999993,
+      0.14109957400000006,
+      0.13954254799999988,
+      0.14031980500000008,
+      0.14400054100000004
+     ]
+    },
+    {
+     "loops": 1,
+     "warmups": [
+      0.38096561700000003,
+      0.15965722299999996,
+      0.15258826700000006
+     ],
+     "values": [
+      0.14334021099999994,
+      0.16216588899999995,
+      0.14104699999999992,
+      0.14052381800000013,
+      0.140578761,
+      0.14144067700000007
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 1,
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 23.3,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/pidigits.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/pidigits.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "chaos",
+   "status": "passed",
+   "error": null,
+   "name": "chaos",
+   "unit": "second",
+   "median": 0.002766414851562496,
+   "mean": 0.0027690843437499996,
+   "stdev": 6.934554418374969e-05,
+   "mad": 4.2981421874997705e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 32,
+     "warmups": [
+      0.195757513,
+      0.164991239,
+      0.14845006100000002,
+      0.05759936900000007,
+      0.031063738499999993,
+      0.023877805750000036,
+      0.015573214874999991,
+      0.005495310374999979,
+      0.004091732375000004,
+      0.0033988816562499982,
+      0.0033431489374999984,
+      0.003254644000000001
+     ],
+     "values": []
+    },
+    {
+     "loops": 32,
+     "warmups": [
+      0.0298677158125,
+      0.0037118366874999975,
+      0.003228224781250004,
+      0.0033129530937500012,
+      0.0032373989687499993,
+      0.003331207281249998,
+      0.0034122531250000074,
+      0.0032673881249999925,
+      0.003048180906250003,
+      0.0028858720937500054,
+      0.0028868664374999964,
+      0.002881540062500007,
+      0.0032214007812500084,
+      0.0029054569687499976,
+      0.0028482487187500016,
+      0.0027968904062499883,
+      0.002812221062500009,
+      0.002883578062499989,
+      0.0029302309062499976,
+      0.002762114812499994,
+      0.0028617749375000057,
+      0.0028937034687499946,
+      0.002878449000000005,
+      0.002858026124999996,
+      0.0028495233437499934,
+      0.002852915781249993,
+      0.0028873854375000008,
+      0.002837837062500015,
+      0.0028619451874999924,
+      0.0028475194375000012,
+      0.0027941556250000166,
+      0.002645563687500019,
+      0.002784450781250003,
+      0.002783989124999997,
+      0.002700431499999989,
+      0.0026264648125000067,
+      0.0027280117187500064,
+      0.0027750273749999887,
+      0.002680085999999998,
+      0.0027726206249999996,
+      0.0026709435312499974,
+      0.00271329406250001,
+      0.0025551781562500042,
+      0.002651989687499995,
+      0.002471022999999989,
+      0.002640268625000025,
+      0.0025069230624999994,
+      0.0026800076250000082,
+      0.0027317788437500046,
+      0.0025903291562500153,
+      0.0026576179374999953,
+      0.002692192562500001,
+      0.0027396965937500073,
+      0.0028334020000000126,
+      0.0026990802187500107,
+      0.0028178727187499752,
+      0.0027828424062500134,
+      0.002741144968749998
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.028842513687499995,
+      0.003682430124999997,
+      0.0033299221875000007,
+      0.0031964935624999996,
+      0.003288652250000003,
+      0.0031484423124999994,
+      0.0032580022812499915,
+      0.003193845218750005,
+      0.0027779528437500006,
+      0.0026924725624999993,
+      0.002622707624999998,
+      0.0026956977031249996,
+      0.002704679531250004,
+      0.0028258897968750016,
+      0.0028807559375,
+      0.002866106093750001,
+      0.0028008719218750033,
+      0.00277758459375,
+      0.0027324177500000005,
+      0.0026975664062499974,
+      0.0026896405937500006,
+      0.002740587937499997,
+      0.002616478796875002,
+      0.0026294990000000074,
+      0.0027348471093749938
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.016096430296875,
+      0.003159496921875001,
+      0.003245679234375,
+      0.002941758499999999,
+      0.0029003382656250035,
+      0.0028788506250000054,
+      0.0028952489375000043,
+      0.0027764186562500015,
+      0.0026883778124999966,
+      0.0028535400625,
+      0.0027904112499999995,
+      0.0027103894062499995,
+      0.0028110696093750012,
+      0.0027536559687499976,
+      0.0027935978906249923,
+      0.002802157593749993,
+      0.00274644253124999,
+      0.0027300017500000023,
+      0.0025937261093749997,
+      0.002586966968749993,
+      0.002656271828125001,
+      0.002764202843749994,
+      0.0026621638281249943,
+      0.0027630460156249925,
+      0.002629752921875006,
+      0.0025283280625000015,
+      0.0024501395000000037,
+      0.002318740015625001,
+      0.0023700069531250034,
+      0.002392846921874997,
+      0.002488352437499994,
+      0.002530314484375004,
+      0.00252989607812501,
+      0.0025360072499999997,
+      0.002626986359375,
+      0.0027416100000000054,
+      0.0026371004687500005,
+      0.0025743642500000025,
+      0.0026353307812500004,
+      0.00255498076562502,
+      0.002536298250000013,
+      0.002597509421875005,
+      0.0025863377031250245,
+      0.0025891383281249902,
+      0.002570328671874983,
+      0.002669466796874992,
+      0.0027344143124999887,
+      0.002786071249999994,
+      0.002659962890625006,
+      0.0027151619843750197,
+      0.0025945639374999885,
+      0.0026916280625000066,
+      0.002684008281250011,
+      0.002643736609374975,
+      0.002592237984375023,
+      0.002640701140625007,
+      0.0026002729843750128,
+      0.0026246190000000225,
+      0.002580672499999992,
+      0.0025902048593750004,
+      0.002639527031250005,
+      0.002741752718750018,
+      0.0026777350937499944,
+      0.0028355431875000114
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.0161864469375,
+      0.003173948874999999,
+      0.0032336355468749987,
+      0.003129813015625,
+      0.0029055521406249965,
+      0.002747561484375001,
+      0.0026862276093749943,
+      0.0026982984999999945,
+      0.002646205640624996,
+      0.002764514062500001,
+      0.0026669439999999975,
+      0.0026831403593750025,
+      0.002656367156249999,
+      0.002628522765625002,
+      0.002574402234375002,
+      0.002576771640625003,
+      0.0025775108437500055,
+      0.002542567390625,
+      0.002602187265625,
+      0.002534917984374996,
+      0.0025487534374999954,
+      0.002578125546875004,
+      0.002562687609375003,
+      0.0025625869375,
+      0.0025405329843749963,
+      0.0025925198906250058,
+      0.0025255296718749987,
+      0.002564398125000006,
+      0.0027423749218750126,
+      0.002691441124999999
+     ],
+     "values": []
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.016207768515625002,
+      0.003136932874999998,
+      0.0030347684062500026,
+      0.0031243830624999996,
+      0.00294413784375,
+      0.0027713910781250045,
+      0.0027145653125,
+      0.002721037953125005,
+      0.002642476984374996,
+      0.0026792597656249972,
+      0.002708823921874999,
+      0.0026209897812500063,
+      0.002612580859374998,
+      0.002702273671874998,
+      0.002606654968749997,
+      0.002575654421875004,
+      0.0025595480625,
+      0.002575917765624991,
+      0.0025859064843749974,
+      0.0026344715625000042,
+      0.0026799007343749903,
+      0.002646559374999996,
+      0.0026632706249999916,
+      0.0026342989375000014
+     ],
+     "values": [
+      0.0026950351562499975,
+      0.0027099001562500002,
+      0.0026488071874999908,
+      0.002855527890625001,
+      0.0029521257656250077,
+      0.0027107945156250035
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.016101036828124998,
+      0.00320147459375,
+      0.003170229218750001,
+      0.003192411640625,
+      0.003266403250000001,
+      0.0027737172812499974,
+      0.002814982593749994,
+      0.0026774858281249994,
+      0.0027133297187499975,
+      0.0027732615468749958,
+      0.002827678921875,
+      0.002861603765624998,
+      0.002808477781249999,
+      0.002741918203124999,
+      0.0027802036874999964,
+      0.002820258343749993,
+      0.002790009515624997,
+      0.002821370578124996,
+      0.0028405598749999955,
+      0.0027443928281250113,
+      0.0028708949531249944,
+      0.0027908203124999975,
+      0.0028452035156250055,
+      0.002772976453125006
+     ],
+     "values": [
+      0.0027673246093749965,
+      0.0027839369062500063,
+      0.002794308296875006,
+      0.002819957421875005,
+      0.0027299620624999937,
+      0.0028011932031249964
+     ]
+    },
+    {
+     "loops": 64,
+     "warmups": [
+      0.016360943390625,
+      0.003310179125,
+      0.0032729983125000008,
+      0.003381587656249997,
+      0.0029223897343750027,
+      0.002900034531249998,
+      0.0028773038750000007,
+      0.002838576500000002,
+      0.0028676499531250024,
+      0.002706737937500002,
+      0.0027842354999999958,
+      0.0027226470468750055,
+      0.0028035378593749966,
+      0.0027545082031249987,
+      0.002805589749999997,
+      0.0027816454687499964,
+      0.0027319791562499945,
+      0.002823762906249999,
+      0.0027394836562499997,
+      0.0027900411406250047,
+      0.002815440843750003,
+      0.002828192343749994,
+      0.0027487100000000014,
+      0.0028009763437500113
+     ],
+     "values": [
+      0.0027169047968750026,
+      0.0027655050937499953,
+      0.0028167687343750025,
+      0.0027364919843750057,
+      0.0027998288437499907,
+      0.0027391455624999894
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 59.8,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/chaos.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/chaos.pyperf.json"
+  },
+  {
+   "runtime_id": "graalpy-native-community",
+   "benchmark": "go",
+   "status": "passed",
+   "error": null,
+   "name": "go",
+   "unit": "second",
+   "median": 0.013594772437499958,
+   "mean": 0.013633131013888886,
+   "stdev": 0.0001502360161202433,
+   "mad": 6.184324999997104e-05,
+   "value_count": 18,
+   "inner_loops": 1,
+   "runs": [
+    {
+     "loops": 8,
+     "warmups": [
+      0.52733677,
+      0.2114825250000001,
+      0.07890105199999997,
+      0.051990553000000106,
+      0.03637612300000004,
+      0.026156279999999976,
+      0.024978830499999993,
+      0.022498482874999975,
+      0.02115903987499998,
+      0.021144807124999998
+     ],
+     "values": []
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.12524125849999998,
+      0.025388432625000013,
+      0.022628459875000007,
+      0.021697008500000003,
+      0.021223287249999973,
+      0.020845989499999995,
+      0.020910841874999975,
+      0.019120288250000006,
+      0.019003012875000003,
+      0.018603464749999965,
+      0.018638070874999968,
+      0.019079022875000018,
+      0.018567798874999986,
+      0.01917501937499999,
+      0.018528025250000024,
+      0.018417016875000025,
+      0.016921086249999995,
+      0.016896714125000045,
+      0.01741386337500006,
+      0.01733413162499997,
+      0.016904056874999962,
+      0.017409251749999965,
+      0.016823076749999943,
+      0.01719078900000004,
+      0.01728373974999997,
+      0.016593634375000055,
+      0.014959019500000004,
+      0.013464467749999987,
+      0.013788171125000082,
+      0.013806619999999992,
+      0.013586325375000041,
+      0.01316232500000003,
+      0.013467476124999989,
+      0.012996625374999904,
+      0.01352084624999994,
+      0.013545316999999946,
+      0.013639410124999918,
+      0.013732363125000036,
+      0.013821033375000069,
+      0.01364630049999993,
+      0.013575654749999999,
+      0.013918531124999967,
+      0.013856327499999987,
+      0.013846311500000041,
+      0.014216550375000025,
+      0.013743533625000026,
+      0.013566407499999933,
+      0.013730537875000004,
+      0.013729549250000028,
+      0.013713614125000051,
+      0.013581452249999959,
+      0.013549185000000019,
+      0.013579528499999993,
+      0.013494142499999917,
+      0.013962372374999976,
+      0.01366421362499981,
+      0.013552125249999936,
+      0.013651178374999962,
+      0.013685407249999892,
+      0.013680698250000178,
+      0.013752845249999979,
+      0.013653629625000052,
+      0.013668903000000121,
+      0.013649901750000026,
+      0.013588662749999925,
+      0.013620892000000051,
+      0.01360884750000002,
+      0.013952873249999831,
+      0.013604045374999929,
+      0.013621305124999816,
+      0.013494776875000003,
+      0.013547380374999918,
+      0.01353719249999985,
+      0.013561845749999968,
+      0.013462496625000098,
+      0.013476918375000091,
+      0.013551539374999866,
+      0.013529253374999994,
+      0.013995173374999892,
+      0.013482117500000168,
+      0.013490567125000075,
+      0.013503567750000167,
+      0.013856282374999918,
+      0.013646837124999811,
+      0.013651746874999926,
+      0.013403557625000007
+     ],
+     "values": []
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.126852390875,
+      0.024449775125000017,
+      0.022080381625000006,
+      0.021345645499999982,
+      0.020863141500000015,
+      0.020686304000000044,
+      0.020318224375000027,
+      0.019460240000000018,
+      0.018813737624999993,
+      0.018867936124999984,
+      0.018851299499999974,
+      0.01856223937500001,
+      0.018501113250000034,
+      0.018919911250000032,
+      0.018448499875000024,
+      0.01866772887500001,
+      0.017294385749999974,
+      0.016715659625000046,
+      0.017174156875000013,
+      0.016704851625000017,
+      0.017147790624999937,
+      0.01721228100000005,
+      0.016667894250000037,
+      0.017158792874999995,
+      0.016584649374999927,
+      0.01697148062499998,
+      0.015665517249999983,
+      0.014291158500000067,
+      0.013695424500000053,
+      0.013561405500000068,
+      0.013233900750000083,
+      0.013429789125000036,
+      0.01340107800000001,
+      0.013063790999999991,
+      0.01349336025000003,
+      0.013081786124999994,
+      0.013367526374999938,
+      0.013604143125000023,
+      0.01361293099999994,
+      0.013872675375000032,
+      0.013625136624999978,
+      0.014125841249999938,
+      0.013758098374999972,
+      0.013742614750000048,
+      0.013792990375000036,
+      0.013814607000000034,
+      0.013876132250000062,
+      0.013762537625000015,
+      0.013646228374999958,
+      0.013654021999999988,
+      0.013615905124999994,
+      0.014047635499999989
+     ],
+     "values": []
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.12772975775,
+      0.024570575875,
+      0.021942958124999995,
+      0.021292873500000004,
+      0.020567658000000016,
+      0.020668880750000007,
+      0.020397986624999975,
+      0.01946078762500003,
+      0.018952712500000024,
+      0.018898127250000007,
+      0.018813077874999973,
+      0.018484787999999974,
+      0.018575400374999995,
+      0.019137983999999997,
+      0.018529203874999955,
+      0.019113326500000027,
+      0.016862178875000022,
+      0.016789410250000025,
+      0.017238182500000088,
+      0.017192585375000013,
+      0.016751976750000064,
+      0.01701251687499994,
+      0.016604212374999983,
+      0.016875507874999918,
+      0.016988384124999922,
+      0.01655457775000002,
+      0.015784721499999987,
+      0.013782968750000069,
+      0.013647044875000014,
+      0.013779478624999952,
+      0.01308474612499999,
+      0.01351995149999996,
+      0.013490861250000097,
+      0.013028890625000011,
+      0.01347230924999998,
+      0.013082257999999958,
+      0.013351936124999964,
+      0.01374031087499994,
+      0.013661636624999973,
+      0.014393569749999946,
+      0.013538476000000021,
+      0.01357819700000007,
+      0.01361223374999998,
+      0.013544130124999998,
+      0.013593304250000049,
+      0.013676259625000076
+     ],
+     "values": [
+      0.013607636249999944,
+      0.013558140874999958,
+      0.01403874049999998,
+      0.013478683999999963,
+      0.01362756337499993,
+      0.013494659375000051
+     ]
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.126327284875,
+      0.024283339875000004,
+      0.022249422625000015,
+      0.021132425750000017,
+      0.020549989249999984,
+      0.020242627124999968,
+      0.020238658999999992,
+      0.01931806450000001,
+      0.018921028875000023,
+      0.019146069875000005,
+      0.018718702124999986,
+      0.018592130124999995,
+      0.018583574499999977,
+      0.018653853624999994,
+      0.019044920374999996,
+      0.018656960875000017,
+      0.016932303375000013,
+      0.017364885250000017,
+      0.016833635500000055,
+      0.01713559637500006,
+      0.01720271750000002,
+      0.016700399749999928,
+      0.01703255812500004,
+      0.016633710375000055,
+      0.017013354374999956,
+      0.017097833125000017,
+      0.015404000249999994,
+      0.01415973675000004,
+      0.013174251999999997,
+      0.013597923374999987,
+      0.013453347249999914,
+      0.013010333749999936,
+      0.013371766375000038,
+      0.013390992375000077,
+      0.012945183250000047,
+      0.013391349875000014,
+      0.013440847000000034,
+      0.013560907000000011,
+      0.013575290125000028,
+      0.013579353249999926,
+      0.013752662125000037,
+      0.013582591874999994,
+      0.013537956124999972,
+      0.01353480637499993,
+      0.01404457837500006,
+      0.01364825575000006
+     ],
+     "values": [
+      0.013497810875000016,
+      0.013527673624999959,
+      0.013955465250000021,
+      0.013721280624999999,
+      0.01356558200000002,
+      0.013553769000000049
+     ]
+    },
+    {
+     "loops": 8,
+     "warmups": [
+      0.1257873125,
+      0.024604742999999984,
+      0.022086712499999994,
+      0.021186220124999988,
+      0.020577692375000012,
+      0.020483296500000026,
+      0.02032585237500001,
+      0.019427743249999962,
+      0.018984242750000047,
+      0.019171835000000026,
+      0.018527289374999978,
+      0.018558477750000024,
+      0.018751206625000016,
+      0.01920741025,
+      0.019041784250000027,
+      0.01903094687500001,
+      0.016962118624999967,
+      0.016964109125000015,
+      0.017409896750000042,
+      0.016735006375000028,
+      0.017232262125000064,
+      0.017236649375000024,
+      0.01678610687500004,
+      0.01716001837500003,
+      0.016622953624999992,
+      0.017069618499999994,
+      0.015192873374999971,
+      0.013980115125000081,
+      0.01374708949999992,
+      0.013160457250000035,
+      0.013437639375000088,
+      0.013400591124999917,
+      0.013100171124999949,
+      0.013501454499999954,
+      0.013526303000000017,
+      0.013189188125000029,
+      0.013476543500000049,
+      0.013616784625000045,
+      0.013608367999999982,
+      0.013720206624999953,
+      0.013662834499999943,
+      0.014046062124999925,
+      0.013557770749999976,
+      0.013660480249999996,
+      0.013663461125000054,
+      0.013629466249999944
+     ],
+     "values": [
+      0.013691334875000072,
+      0.013581908624999972,
+      0.013684097499999992,
+      0.013647791624999961,
+      0.013626035125000047,
+      0.013538184750000015
+     ]
+    }
+   ],
+   "metadata": {
+    "python_implementation": "graalpy",
+    "python_version": "3.13.14 (64-bit)",
+    "performance_version": "1.14.0",
+    "perf_version": "2.10.0",
+    "loops": 8,
+    "cpu_config": "idle:intel_idle",
+    "timer": "perf_counter, resolution: 1.00 us"
+   },
+   "duration_seconds": 53.2,
+   "log_path": "raw/47361922306-1-x86_64/graalpy-native-community/go.log",
+   "raw_result_path": "raw/47361922306-1-x86_64/graalpy-native-community/go.pyperf.json"
+  }
+ ]
+}

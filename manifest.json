@@ -1,0 +1,142 @@
+{
+ "schema_version": 1,
+ "generated_at_utc": "2026-12-04T15:28:45Z",
+ "baseline_id": "cpython-default",
+ "thresholds": {
+  "min_common_benchmarks": 5,
+  "min_common_fraction": 0.5,
+  "unstable_relative_stdev": 0.1
+ },
+ "runs": [
+  {
+   "run_id": "47361922306-1-x86_64",
+   "created_at_utc": "2026-12-04T15:11:40Z",
+   "architecture": "x86_64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "smoke",
+   "reliability": "exploratory",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/47361922306/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+   "suite_version": "1.14.0",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "has_comparison": true,
+   "results_path": "results/47361922306-1-x86_64.json",
+   "comparisons_path": "comparisons/47361922306-1-x86_64.json"
+  },
+  {
+   "run_id": "47361922306-1-aarch64",
+   "created_at_utc": "2026-12-04T15:11:19Z",
+   "architecture": "aarch64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "smoke",
+   "reliability": "exploratory",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/47361922306/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "ARM Neoverse-V3",
+   "suite_version": "1.14.0",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "has_comparison": true,
+   "results_path": "results/47361922306-1-aarch64.json",
+   "comparisons_path": "comparisons/47361922306-1-aarch64.json"
+  }
+ ],
+ "history": [
+  {
+   "architecture": "aarch64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "pypy-official-jit",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47361922306-1-aarch64",
+     "created_at_utc": "2026-12-04T15:11:19Z",
+     "speedup": 7.066869837107923,
+     "common": 10,
+     "selected": 10,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-V3"
+    }
+   ]
+  },
+  {
+   "architecture": "aarch64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "graalpy-native-community",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47361922306-1-aarch64",
+     "created_at_utc": "2026-12-04T15:11:19Z",
+     "speedup": 4.806044111825275,
+     "common": 10,
+     "selected": 10,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-V3"
+    }
+   ]
+  },
+  {
+   "architecture": "x86_64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "pypy-official-jit",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47361922306-1-x86_64",
+     "created_at_utc": "2026-12-04T15:11:40Z",
+     "speedup": 6.655545439328645,
+     "common": 10,
+     "selected": 10,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "Intel(R) Xeon(R) 6975P-C"
+    }
+   ]
+  },
+  {
+   "architecture": "x86_64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "graalpy-native-community",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47361922306-1-x86_64",
+     "created_at_utc": "2026-12-04T15:11:40Z",
+     "speedup": 4.824241717139769,
+     "common": 10,
+     "selected": 10,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "Intel(R) Xeon(R) 6975P-C"
+    }
+   ]
+  }
+ ]
+}

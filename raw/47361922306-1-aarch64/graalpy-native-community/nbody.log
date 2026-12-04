@@ -1,0 +1,111 @@
+$ /home/runner/work/_temp/venv/bin/python -m pyperformance run --python /home/runner/work/_temp/work/runtimes/graalpy-native-community/graalpy-community3.13-25.6.5.1-linux-aarch64/bin/graalpy --benchmarks nbody --timeout 600 --fast --output /home/runner/work/_temp/work/pyperf/graalpy-native-community/nbody.json
+Python benchmark suite 1.14.0
+
+Creating the virtual environment /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a
+# /home/runner/work/_temp/work/runtimes/graalpy-native-community/graalpy-community3.13-25.6.5.1-linux-aarch64/bin/graalpy -m venv --without-pip /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m ensurepip -v -U
+Using pip 26.1.2 from /tmp/tmpylaxq_ic/pip-26.1.2-py3-none-any.whl/pip (python 3.13)
+Looking in links: /tmp/tmpylaxq_ic
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+Processing /tmp/tmpylaxq_ic/pip-26.1.2-py3-none-any.whl
+Installing collected packages: pip
+  changing mode of /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/pip3 to 755
+  changing mode of /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/pip3.13 to 755
+Successfully installed pip-26.1.2
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip install -U 'setuptools>=18.5' wheel
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+Collecting setuptools>=18.5
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Downloading wheel-0.43.0-py3-none-any.whl.metadata (2.2 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 12.9 MB/s  0:00:00
+Downloading wheel-0.43.0-py3-none-any.whl (65 kB)
+Installing collected packages: wheel, setuptools
+  Looking for GraalPy patches for wheel
+  Patching package wheel using wheel-0.43.patch
+patching file wheel/wheelfile.py
+  Looking for GraalPy patches for setuptools
+  Patching package setuptools using setuptools.patch
+patching file setuptools/_vendor/wheel/wheelfile.py
+
+Successfully installed setuptools-84.2.1 wheel-0.43.0
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip --version
+pip 26.1.2 from /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/lib/python3.13/site-packages/pip (python 3.13)
+
+==================================================
+( 1/1) creating venv for benchmark (nbody)
+
+(trying common venv first)
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+No post-release patch repository published yet
+Collecting pyperf==2.10.0
+  Downloading pyperf-2.10.0-py3-none-any.whl.metadata (6.2 kB)
+Collecting psutil>=5.9.0 (from pyperf==2.10.0)
+  Downloading psutil-7.2.2.tar.gz (493 kB)
+  Looking for GraalPy patches for psutil
+  Loading GraalPy post-release patch repository from https://raw.githubusercontent.com/oracle/graalpython/refs/heads/github/patches/25.6.5/graalpython/lib-graalpython/patches/crates/. This can be controlled with PIP_GRAALPY_PATCHES_URL environment variable. Set to 'disabled' to disable
+  No post-release patch repository published yet
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Downloading pyperf-2.10.0-py3-none-any.whl (144 kB)
+Building wheels for collected packages: psutil
+  Building wheel for psutil (pyproject.toml): started
+  Building wheel for psutil (pyproject.toml): finished with status 'done'
+  Created wheel for psutil: filename=psutil-7.2.2-graalpy313-graalpy253_313_native-linux_aarch64.whl size=119744 sha256=24b234f6e1aedc082adb396a43bc45461fee34c819eba9ef04f736f0c2b15483
+  Stored in directory: /home/runner/.cache/pip-graalpy/wheels/21/ab/c7/412cd9696a5daed390761fc66e0e09432e64ec71308e85d211
+Successfully built psutil
+Installing collected packages: psutil, pyperf
+  Looking for GraalPy patches for pyperf
+  Patching package pyperf using pyperf-2.10.0.patch
+patching file pyperf/_runner.py
+
+Successfully installed psutil-7.2.2 pyperf-2.10.0
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip install psutil
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Requirement already satisfied: psutil in ./venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/lib/python3.13/site-packages (7.2.2)
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip freeze
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.43.0
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip freeze
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.43.0
+
+[1/1] nbody...
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -u /home/runner/work/_temp/venv/lib/python3.12/site-packages/pyperformance/data-files/benchmarks/bm_nbody/run_benchmark.py --fast --timeout=600 --output /tmp/tmpygwrmefo --inherit-environ PYPERFORMANCE_RUNID
+......
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+nbody: Mean +- std dev: 33.1 ms +- 0.5 ms
+
+Performance version: 1.14.0
+Python version: 3.13.14 (64-bit)
+Report on Linux-7.0.0-1020-azure-aarch64-with-glibc2.17
+Number of logical CPUs: 4
+Start date: 2026-12-04 15:13:27.008342
+End date: 2026-12-04 15:13:55.309557
+
+### nbody ###
+Mean +- std dev: 33.1 ms +- 0.5 ms
+
