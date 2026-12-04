@@ -4,6 +4,8 @@ A static dashboard comparing Python implementations on the official
 [`pyperformance`](https://github.com/python/pyperformance) suite, measured by GitHub Actions on
 native Linux x86-64 and ARM64 runners and published to GitHub Pages.
 
+Live site: <https://deronnax.github.io/pyperformance-arena/>
+
 **Shared-CI figures are indicative at best.** Read [docs/methodology.md](docs/methodology.md).
 
 ## Status

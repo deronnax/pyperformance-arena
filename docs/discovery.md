@@ -18,7 +18,15 @@
   for this release.
 * `smoke`: ten lightweight pure-Python benchmarks, to keep the first slice free of dependency noise.
 
-## Exercised
+## Verified on GitHub
+
+[Run 47361922306](https://github.com/deronnax/pyperformance-arena/actions/runs/47361922306)
+(`smoke`, exploratory, 2026-12-04): both architectures, CPython default built from source, PyPy and
+GraalPy: 10/10 benchmarks passed for each runtime on each architecture. `bench`, `publish`
+(creating `benchmark-data`) and `deploy` succeeded; the site is at
+<https://deronnax.github.io/pyperformance-arena/>. Duration: about 12 min (ARM64), 18 min (x86-64).
+
+## Exercised locally
 
 The local runs were made while the laptop carried other heavy work: **all their timings are void**
 and none are published. Only the functional outcomes below are retained.
@@ -39,6 +47,7 @@ and none are published. Only the functional outcomes below are retained.
 
 ## Not verified
 
-* CPython builds on x86-64.
+* CPython PGO/LTO builds on x86-64, and any timing of the PGO/LTO variants.
+* The weekly schedule, and history across several comparable runs.
 * The `full` selection with normal pyperf settings.
 * RustPython: deferred, not investigated.
