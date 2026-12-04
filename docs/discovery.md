@@ -33,6 +33,17 @@ and `pgo-lto` built and passed flag verification on both architectures; all six 
 first run (x86-64: Xeon 6975P-C, then EPYC 9V45; ARM64: Neoverse-V3, then Neoverse-N2), which
 illustrates why only same-job ratios are compared.
 
+[Run 47382380471](https://github.com/deronnax/pyperformance-arena/actions/runs/47382380471)
+(`full`, indicative, about 1 h per architecture): all 22 selected benchmarks, i.e. 28 pyperf results,
+passed on CPython, PyPy and GraalPy on both architectures; no dependency errors. Notes:
+
+* `sqlite_synth` is the only benchmark where both JIT runtimes are slower than CPython
+  (PyPy 0.61-0.76×, GraalPy 0.06-0.08×). It mostly exercises the `sqlite3` C extension.
+* The extremes (up to ~500×, GraalPy `logging_silent`; ~170×, PyPy `scimark_sor`) are likely
+  JIT runtimes removing work that the benchmark does not use. They are real measurements of the
+  official benchmark, not evidence of general speed-ups.
+* `scimark` contributes 5 results and `logging` 3, so they weigh 8 of 28 in the geometric mean.
+
 ## Exercised locally
 
 The local runs were made while the laptop carried other heavy work: **all their timings are void**
@@ -55,5 +66,4 @@ and none are published. Only the functional outcomes below are retained.
 ## Not verified
 
 * The weekly schedule, and history across several comparable runs.
-* The `full` selection with normal pyperf settings.
 * RustPython: deferred, not investigated.
