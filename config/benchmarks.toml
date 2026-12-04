@@ -1,0 +1,38 @@
+# The suite is pinned by release (requirements/runner.lock pins the wheel hash).
+[suite]
+name = "pyperformance"
+version = "1.14.0"
+revision = "2ab96f98f98274d07ebfdfd66e4f021723179706"
+pyperf_version = "2.10.0"
+homepage = "https://github.com/python/pyperformance"
+
+# Aggregates are only published for a pair when BOTH thresholds are met.
+[comparison]
+min_common_benchmarks = 5
+min_common_fraction = 0.5
+unstable_relative_stdev = 0.10
+
+# Smoke: pure-Python, lightweight upstream benchmarks with no third-party
+# dependency beyond pyperf. Run with --fast, so results are exploratory.
+[selections.smoke]
+pyperf_args = ["--fast"]
+timeout_seconds = 600
+reliability = "exploratory"
+benchmarks = [
+  "nbody", "float", "fannkuch", "spectral_norm", "richards",
+  "deltablue", "json_loads", "pidigits", "chaos", "go",
+]
+
+# Full (POC meaning: the larger fixed subset, not the whole suite). Normal pyperf
+# settings; includes benchmarks with third-party dependencies.
+[selections.full]
+pyperf_args = []
+timeout_seconds = 900
+reliability = "indicative"
+benchmarks = [
+  "nbody", "float", "fannkuch", "spectral_norm", "richards",
+  "deltablue", "json_loads", "pidigits", "chaos", "go",
+  "raytrace", "json_dumps", "regex_v8", "crypto_pyaes", "pickle_pure_python",
+  "logging", "scimark", "hexiom", "pyflate", "sqlite_synth",
+  "django_template", "nqueens",
+]

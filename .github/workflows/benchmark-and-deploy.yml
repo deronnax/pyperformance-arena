@@ -1,0 +1,153 @@
+name: Benchmark and deploy
+
+# Trusted triggers only: never add pull_request here.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: What to run
+        type: choice
+        options: [smoke, full, deploy-only]
+        default: smoke
+      include_expensive_build_variants:
+        description: Also build CPython PGO, LTO and PGO+LTO
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 3 * * 1" # weekly: fixed `full` selection, default CPython build only
+
+permissions:
+  contents: read
+
+# Never run two publications at once, never interrupt a measurement.
+concurrency:
+  group: benchmark-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  bench:
+    if: github.ref == 'refs/heads/main' && inputs.mode != 'deploy-only'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: x86_64, runner: ubuntu-24.04 }
+          - { arch: aarch64, runner: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 355
+    env:
+      MODE: ${{ inputs.mode || 'full' }}
+      EXPENSIVE: ${{ inputs.include_expensive_build_variants && '--expensive-builds' || '' }}
+      ARENA_RUNNER_LABEL: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Install toolchain and CPython build dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq build-essential pkg-config python3-venv python3-dev \
+            libssl-dev zlib1g-dev libffi-dev libbz2-dev liblzma-dev libsqlite3-dev \
+            libreadline-dev libncurses-dev uuid-dev libzstd-dev
+      # The system Python hosts the harness: actions/setup-python would export
+      # library paths that leak into the CPython source builds.
+      - name: Install the pinned harness
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --require-hashes -r requirements/runner.lock
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+      - name: Run benchmarks
+        timeout-minutes: 330 # leaves time to collect and upload a partial run
+        run: |
+          # shellcheck disable=SC2086 # EXPENSIVE is empty or a single flag
+          python -m runner run --selection "$MODE" --work "$RUNNER_TEMP/work" $EXPENSIVE
+      - name: Normalise results
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/work/state.json" ]; then
+            python -m runner collect --work "$RUNNER_TEMP/work" --data "$RUNNER_TEMP/data"
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with:
+          name: data-${{ matrix.arch }}
+          path: ${{ runner.temp }}/data
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with:
+          name: diagnostics-${{ matrix.arch }}
+          path: |
+            ${{ runner.temp }}/work/state.json
+            ${{ runner.temp }}/work/logs
+            ${{ runner.temp }}/work/pyperf
+          if-no-files-found: warn
+          retention-days: 30
+
+  publish:
+    needs: bench
+    if: ${{ !cancelled() && needs.bench.result != 'skipped' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          pattern: data-*
+          path: ${{ runner.temp }}/incoming
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --require-hashes -r requirements/runner.lock
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          mkdir -p "$RUNNER_TEMP/incoming"
+      - run: scripts/publish-results.sh "$RUNNER_TEMP/incoming"
+
+  deploy:
+    needs: [bench, publish]
+    # Also runs after a rejected or failed publication: the site then shows prior data.
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: Fetch the result history
+        run: |
+          found=0
+          git ls-remote --exit-code --heads origin benchmark-data >/dev/null || found=$?
+          if [ "$found" = 2 ]; then
+            echo "::notice::no benchmark-data branch yet; deploying the empty state"
+            exit 0
+          fi
+          [ "$found" = 0 ] || exit "$found"
+          git fetch --depth=1 origin benchmark-data
+          mkdir -p web/public/data
+          git archive FETCH_HEAD | tar -x -C web/public/data
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --require-hashes -r requirements/runner.lock
+          "$RUNNER_TEMP/venv/bin/python" -m runner aggregate --data web/public/data
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+      - name: Build the site
+        working-directory: web
+        env:
+          VITE_REPOSITORY_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          npm ci
+          npm test
+          npm run build
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: web/dist
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5

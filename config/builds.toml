@@ -1,0 +1,27 @@
+# CPython build variants. Each one is built in its own directory from the same
+# pinned source. `expensive` variants only run when explicitly requested.
+# `verify` lists strings that must appear in the *built* interpreter's metadata or
+# in the build log; otherwise the build is reported as failed, never relabelled.
+
+[cpython.default]
+label = "default"
+configure_args = []
+expensive = false
+
+[cpython.pgo]
+label = "PGO"
+configure_args = ["--enable-optimizations"]
+expensive = true
+verify = { config_args = ["--enable-optimizations"], build_log = ["-fprofile-use"] }
+
+[cpython.lto]
+label = "LTO"
+configure_args = ["--with-lto"]
+expensive = true
+verify = { config_args = ["--with-lto"], build_log = ["-flto"] }
+
+[cpython.pgo-lto]
+label = "PGO + LTO"
+configure_args = ["--enable-optimizations", "--with-lto"]
+expensive = true
+verify = { config_args = ["--enable-optimizations", "--with-lto"], build_log = ["-fprofile-use", "-flto"] }

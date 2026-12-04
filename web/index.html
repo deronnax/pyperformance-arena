@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python interpreter performance</title>
+  </head>
+  <body>
+    <header>
+      <h1>Python interpreter performance</h1>
+      <p class="sub">
+        Official <code>pyperformance</code> benchmarks on CPython, PyPy and GraalPy. RustPython is
+        not measured yet.
+      </p>
+      <nav id="tabs" aria-label="Views"></nav>
+    </header>
+    <main>
+      <form id="filters" aria-label="Filters"></form>
+      <div id="view" aria-live="polite">Loading…</div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
