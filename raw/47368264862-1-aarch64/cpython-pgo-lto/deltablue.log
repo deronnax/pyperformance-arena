@@ -1,0 +1,49 @@
+$ /home/runner/work/_temp/venv/bin/python -m pyperformance run --python /home/runner/work/_temp/work/runtimes/cpython-pgo-lto/bin/python3 --benchmarks deltablue --timeout 600 --fast --output /home/runner/work/_temp/work/pyperf/cpython-pgo-lto/deltablue.json
+Python benchmark suite 1.14.0
+
+
+==================================================
+( 1/1) creating venv for benchmark (deltablue)
+
+(trying common venv first)
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Requirement already satisfied: pyperf==2.10.0 in ./venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/lib/python3.14/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/lib/python3.14/site-packages (from pyperf==2.10.0) (7.2.2)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/bin/python -m pip install --upgrade pip
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/bin/python -m pip install psutil
+Requirement already satisfied: psutil in ./venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/lib/python3.14/site-packages (7.2.2)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/bin/python -m pip install --upgrade pip
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/bin/python -m pip freeze
+packaging==26.4
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.48.0
+
+[1/1] deltablue...
+# /home/runner/work/_temp/work/exec/venv/cpython3.14-7c0d7c77af4e-compat-31b33d68c68a/bin/python -u /home/runner/work/_temp/venv/lib/python3.12/site-packages/pyperformance/data-files/benchmarks/bm_deltablue/run_benchmark.py --fast --timeout=600 --output /tmp/tmpy32gn0_2 --inherit-environ PYPERFORMANCE_RUNID
+...........
+deltablue: Mean +- std dev: 2.67 ms +- 0.02 ms
+
+Performance version: 1.14.0
+Python version: 3.14.10 (64-bit)
+Report on Linux-7.0.0-1020-azure-aarch64-with-glibc2.39
+Number of logical CPUs: 4
+Start date: 2026-12-04 16:25:30.053318
+End date: 2026-12-04 16:25:37.370286
+
+### deltablue ###
+Mean +- std dev: 2.67 ms +- 0.02 ms
+

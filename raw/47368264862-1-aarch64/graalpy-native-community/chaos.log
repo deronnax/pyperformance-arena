@@ -1,0 +1,51 @@
+$ /home/runner/work/_temp/venv/bin/python -m pyperformance run --python /home/runner/work/_temp/work/runtimes/graalpy-native-community/graalpy-community3.13-25.6.5.1-linux-aarch64/bin/graalpy --benchmarks chaos --timeout 600 --fast --output /home/runner/work/_temp/work/pyperf/graalpy-native-community/chaos.json
+Python benchmark suite 1.14.0
+
+
+==================================================
+( 1/1) creating venv for benchmark (chaos)
+
+(trying common venv first)
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip install pyperf==2.10.0
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Requirement already satisfied: pyperf==2.10.0 in ./venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/lib/python3.13/site-packages (2.10.0)
+Requirement already satisfied: psutil>=5.9.0 in ./venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/lib/python3.13/site-packages (from pyperf==2.10.0) (7.2.2)
+Installing requirements into the virtual environment /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip install psutil
+Looking in indexes: https://pypi.org/simple, https://www.graalvm.org/python/wheels/
+Requirement already satisfied: psutil in ./venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/lib/python3.13/site-packages (7.2.2)
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip freeze
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.43.0
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -m pip freeze
+psutil==7.2.2
+pyperf==2.10.0
+setuptools==84.2.1
+wheel==0.43.0
+
+[1/1] chaos...
+# /home/runner/work/_temp/work/exec/venv/graalpy3.13-1b3559c13a4c-compat-31b33d68c68a/bin/python -u /home/runner/work/_temp/venv/lib/python3.12/site-packages/pyperformance/data-files/benchmarks/bm_chaos/run_benchmark.py --fast --timeout=600 --output /tmp/tmplqhss7u0 --inherit-environ PYPERFORMANCE_RUNID
+.......
+WARNING: the benchmark result may be unstable
+* Not enough samples to get a stable result (95% certainly of less than 1% variation)
+
+Try to rerun the benchmark with more runs, values and/or loops.
+Run 'python -m pyperf system tune' command to reduce the system jitter.
+Use pyperf stats, pyperf dump and pyperf hist to analyze results.
+Use --quiet option to hide these warnings.
+
+chaos: Mean +- std dev: 3.10 ms +- 0.11 ms
+
+Performance version: 1.14.0
+Python version: 3.13.14 (64-bit)
+Report on Linux-7.0.0-1020-azure-aarch64-with-glibc2.17
+Number of logical CPUs: 4
+Start date: 2026-12-04 16:31:07.925344
+End date: 2026-12-04 16:31:58.546786
+
+### chaos ###
+Mean +- std dev: 3.10 ms +- 0.11 ms
+

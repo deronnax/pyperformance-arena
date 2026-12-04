@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-04T15:28:45Z",
+ "generated_at_utc": "2026-12-04T16:34:27Z",
  "baseline_id": "cpython-default",
  "thresholds": {
   "min_common_benchmarks": 5,
@@ -8,6 +8,46 @@
   "unstable_relative_stdev": 0.1
  },
  "runs": [
+  {
+   "run_id": "47368264862-1-aarch64",
+   "created_at_utc": "2026-12-04T15:45:43Z",
+   "architecture": "aarch64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "smoke",
+   "reliability": "exploratory",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/47368264862/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "ARM Neoverse-N2",
+   "suite_version": "1.14.0",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "has_comparison": true,
+   "results_path": "results/47368264862-1-aarch64.json",
+   "comparisons_path": "comparisons/47368264862-1-aarch64.json"
+  },
+  {
+   "run_id": "47368264862-1-x86_64",
+   "created_at_utc": "2026-12-04T15:45:31Z",
+   "architecture": "x86_64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "smoke",
+   "reliability": "exploratory",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/47368264862/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+   "suite_version": "1.14.0",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "has_comparison": true,
+   "results_path": "results/47368264862-1-x86_64.json",
+   "comparisons_path": "comparisons/47368264862-1-x86_64.json"
+  },
   {
    "run_id": "47361922306-1-x86_64",
    "created_at_utc": "2026-12-04T15:11:40Z",
@@ -69,6 +109,16 @@
      "version": "8.1.1",
      "baseline_version": "3.14.10",
      "cpu_model": "ARM Neoverse-V3"
+    },
+    {
+     "run_id": "47368264862-1-aarch64",
+     "created_at_utc": "2026-12-04T15:45:43Z",
+     "speedup": 6.1315334424613015,
+     "common": 10,
+     "selected": 10,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-N2"
     }
    ]
   },
@@ -91,6 +141,16 @@
      "version": "25.6.5",
      "baseline_version": "3.14.10",
      "cpu_model": "ARM Neoverse-V3"
+    },
+    {
+     "run_id": "47368264862-1-aarch64",
+     "created_at_utc": "2026-12-04T15:45:43Z",
+     "speedup": 4.57770491689499,
+     "common": 10,
+     "selected": 10,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-N2"
     }
    ]
   },
@@ -113,6 +173,16 @@
      "version": "8.1.1",
      "baseline_version": "3.14.10",
      "cpu_model": "Intel(R) Xeon(R) 6975P-C"
+    },
+    {
+     "run_id": "47368264862-1-x86_64",
+     "created_at_utc": "2026-12-04T15:45:31Z",
+     "speedup": 7.037128228978631,
+     "common": 10,
+     "selected": 10,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "AMD EPYC 9V45 96-Core Processor"
     }
    ]
   },
@@ -135,6 +205,148 @@
      "version": "25.6.5",
      "baseline_version": "3.14.10",
      "cpu_model": "Intel(R) Xeon(R) 6975P-C"
+    },
+    {
+     "run_id": "47368264862-1-x86_64",
+     "created_at_utc": "2026-12-04T15:45:31Z",
+     "speedup": 4.595303898240917,
+     "common": 10,
+     "selected": 10,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "AMD EPYC 9V45 96-Core Processor"
+    }
+   ]
+  },
+  {
+   "architecture": "x86_64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "cpython-pgo",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47368264862-1-x86_64",
+     "created_at_utc": "2026-12-04T15:45:31Z",
+     "speedup": 1.0349434272945521,
+     "common": 10,
+     "selected": 10,
+     "version": "3.14.10",
+     "baseline_version": "3.14.10",
+     "cpu_model": "AMD EPYC 9V45 96-Core Processor"
+    }
+   ]
+  },
+  {
+   "architecture": "x86_64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "cpython-lto",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47368264862-1-x86_64",
+     "created_at_utc": "2026-12-04T15:45:31Z",
+     "speedup": 0.897361943237223,
+     "common": 10,
+     "selected": 10,
+     "version": "3.14.10",
+     "baseline_version": "3.14.10",
+     "cpu_model": "AMD EPYC 9V45 96-Core Processor"
+    }
+   ]
+  },
+  {
+   "architecture": "x86_64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "cpython-pgo-lto",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47368264862-1-x86_64",
+     "created_at_utc": "2026-12-04T15:45:31Z",
+     "speedup": 1.0567157578352608,
+     "common": 10,
+     "selected": 10,
+     "version": "3.14.10",
+     "baseline_version": "3.14.10",
+     "cpu_model": "AMD EPYC 9V45 96-Core Processor"
+    }
+   ]
+  },
+  {
+   "architecture": "aarch64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "cpython-pgo",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47368264862-1-aarch64",
+     "created_at_utc": "2026-12-04T15:45:43Z",
+     "speedup": 1.0553378054891356,
+     "common": 10,
+     "selected": 10,
+     "version": "3.14.10",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-N2"
+    }
+   ]
+  },
+  {
+   "architecture": "aarch64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "cpython-lto",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47368264862-1-aarch64",
+     "created_at_utc": "2026-12-04T15:45:43Z",
+     "speedup": 0.977468403318099,
+     "common": 10,
+     "selected": 10,
+     "version": "3.14.10",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-N2"
+    }
+   ]
+  },
+  {
+   "architecture": "aarch64",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "smoke",
+   "selection_id": "smoke-4e4a6c9810d2",
+   "runtime_id": "cpython-pgo-lto",
+   "baseline_id": "cpython-default",
+   "points": [
+    {
+     "run_id": "47368264862-1-aarch64",
+     "created_at_utc": "2026-12-04T15:45:43Z",
+     "speedup": 1.1201541376948763,
+     "common": 10,
+     "selected": 10,
+     "version": "3.14.10",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-N2"
     }
    ]
   }
