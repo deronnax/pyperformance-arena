@@ -1,0 +1,12 @@
+installed https://downloads.python.org/pypy/pypy3.12-v8.1.1-aarch64.tar.gz
+{
+ "implementation": "pypy",
+ "implementation_version": "8.1.1",
+ "python_language_version": "3.12.15",
+ "version_string": "3.12.15 (332f95ac5277, Dec 03 2026, 10:42:26) [PyPy 8.1.1 with GCC 14.2.1 20250110 (Red Hat 14.2.1-11)]",
+ "compiler": "",
+ "config_args": null,
+ "cflags": "-DNDEBUG -O2",
+ "ldflags": null,
+ "pydebug": false
+}
