@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-14T04:42:14Z",
+ "generated_at_utc": "2026-12-21T04:35:02Z",
  "baseline_id": "cpython-default",
  "thresholds": {
   "min_common_benchmarks": 5,
@@ -8,6 +8,48 @@
   "unstable_relative_stdev": 0.1
  },
  "runs": [
+  {
+   "run_id": "50720674379-1-x86_64",
+   "created_at_utc": "2026-12-21T03:22:53Z",
+   "architecture": "x86_64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04",
+   "machine_id": "github-hosted-shared:ubuntu-24.04",
+   "mode": "full",
+   "reliability": "indicative",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/50720674379/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+   "suite_version": "1.14.0",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "has_comparison": true,
+   "results_path": "results/50720674379-1-x86_64.json",
+   "comparisons_path": "comparisons/50720674379-1-x86_64.json"
+  },
+  {
+   "run_id": "50720674379-1-aarch64",
+   "created_at_utc": "2026-12-21T03:22:36Z",
+   "architecture": "aarch64",
+   "source": "github-hosted-actions",
+   "runner_class": "github-hosted-shared",
+   "runner_label": "ubuntu-24.04-arm",
+   "machine_id": "github-hosted-shared:ubuntu-24.04-arm",
+   "mode": "full",
+   "reliability": "indicative",
+   "complete": true,
+   "actions_run_url": "https://github.com/deronnax/pyperformance-arena/actions/runs/50720674379/attempts/1",
+   "os": "Ubuntu 24.04.5 LTS",
+   "cpu_model": "ARM Neoverse-N2",
+   "suite_version": "1.14.0",
+   "selection_id": "full-e1a0059906c8",
+   "measurement_id": "affinity=None;loops=calibrated",
+   "has_comparison": true,
+   "results_path": "results/50720674379-1-aarch64.json",
+   "comparisons_path": "comparisons/50720674379-1-aarch64.json"
+  },
   {
    "run_id": "49205672381-1-aarch64",
    "created_at_utc": "2026-12-14T03:29:51Z",
@@ -530,6 +572,16 @@
      "version": "8.1.1",
      "baseline_version": "3.14.10",
      "cpu_model": "ARM Neoverse-N2"
+    },
+    {
+     "run_id": "50720674379-1-aarch64",
+     "created_at_utc": "2026-12-21T03:22:36Z",
+     "speedup": 8.056292979863093,
+     "common": 28,
+     "selected": 28,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-N2"
     }
    ]
   },
@@ -568,6 +620,16 @@
      "run_id": "49205672381-1-aarch64",
      "created_at_utc": "2026-12-14T03:29:51Z",
      "speedup": 6.100478720551087,
+     "common": 28,
+     "selected": 28,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "ARM Neoverse-N2"
+    },
+    {
+     "run_id": "50720674379-1-aarch64",
+     "created_at_utc": "2026-12-21T03:22:36Z",
+     "speedup": 6.0794461286507575,
      "common": 28,
      "selected": 28,
      "version": "25.6.5",
@@ -616,6 +678,16 @@
      "version": "8.1.1",
      "baseline_version": "3.14.10",
      "cpu_model": "Intel(R) Xeon(R) 6973P-C"
+    },
+    {
+     "run_id": "50720674379-1-x86_64",
+     "created_at_utc": "2026-12-21T03:22:53Z",
+     "speedup": 8.54748697461547,
+     "common": 28,
+     "selected": 28,
+     "version": "8.1.1",
+     "baseline_version": "3.14.10",
+     "cpu_model": "Intel(R) Xeon(R) 6975P-C"
     }
    ]
   },
@@ -659,6 +731,16 @@
      "version": "25.6.5",
      "baseline_version": "3.14.10",
      "cpu_model": "Intel(R) Xeon(R) 6973P-C"
+    },
+    {
+     "run_id": "50720674379-1-x86_64",
+     "created_at_utc": "2026-12-21T03:22:53Z",
+     "speedup": 7.2330181776727445,
+     "common": 28,
+     "selected": 28,
+     "version": "25.6.5",
+     "baseline_version": "3.14.10",
+     "cpu_model": "Intel(R) Xeon(R) 6975P-C"
     }
    ]
   }
